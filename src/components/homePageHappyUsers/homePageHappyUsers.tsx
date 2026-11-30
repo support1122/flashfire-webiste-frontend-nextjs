@@ -123,7 +123,7 @@ export default function HomePageHappyUsers({
       name: "Anjali Shah",
       company: "Skyworks Solutions, Inc.",
       linkedinUrl: "https://www.linkedin.com/in/anjalishah6198/",
-      profileImage: "/images/thumbnail-anjali.png",
+      profileImage: "/images/anjali-thumnail.png",
       smallProfileImage: "https://pub-4518f8276e4445ffb4ae9629e58c26af.r2.dev/anjali.jpeg"
     },
     {
@@ -131,7 +131,7 @@ export default function HomePageHappyUsers({
       name: "Rijul Jain",
       company: "Wise",
       linkedinUrl: "https://www.linkedin.com/in/-rijuljain-/",
-      profileImage: "/images/thumbnail-rijul.png",
+      profileImage: "/images/rijul-thumbnail.png",
       smallProfileImage: "https://pub-4518f8276e4445ffb4ae9629e58c26af.r2.dev/rijul.jpg"
     },
     {
@@ -139,7 +139,7 @@ export default function HomePageHappyUsers({
       name: "Aryan Gupta",
       company: "IBM",
       linkedinUrl: "#",
-      profileImage: "/images/thumbnail-aryan.png",
+      profileImage: "/images/aryan-thumbnail.png",
       smallProfileImage: "https://pub-4518f8276e4445ffb4ae9629e58c26af.r2.dev/aryan.jpg"
     },
   ];
@@ -386,8 +386,11 @@ export default function HomePageHappyUsers({
                         height={1280}
                         className="w-full h-full object-cover rounded-none cursor-pointer"
                         onClick={() => setPlayingIndex(itemIndex)}
+                        fit="cover"
+                        quality={85}
+                        unoptimized
                         priority
-                        sizes="(max-width: 768px) 100vw, 330px"
+                        sizes="800px"
                       />
                     </div>
                     <button
@@ -671,8 +674,10 @@ export default function HomePageHappyUsers({
                         className="h-full w-full cursor-pointer rounded-[0.9rem] object-cover object-[center_68%] transition-transform duration-500 group-hover:scale-[1.025]"
                         onClick={() => handlePlay(index)}
                         fit="cover"
+                        quality={85}
+                        unoptimized
                         priority
-                        sizes="(max-width: 768px) 100vw, 320px"
+                        sizes="800px"
                       />
                     </div>
                     <div className="pointer-events-none absolute inset-0 z-[1] bg-black/15" aria-hidden="true" />
