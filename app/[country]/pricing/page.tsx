@@ -76,7 +76,7 @@ export default async function PricingPageEU({ params }: EUPageProps) {
       <Navbar />
       <HomePagePricingPlans />
       <HomePageOfferLetters
-        heading="60+ Offer letters received"
+        heading="100+ Offer letters received"
         enableLoopControls
         buttonOnlyScroll
       />
