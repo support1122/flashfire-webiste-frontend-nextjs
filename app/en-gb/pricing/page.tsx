@@ -84,7 +84,7 @@ export default function PricingPageUK() {
       <Navbar />
       <HomePagePricingPlans />
       <HomePageOfferLetters
-        heading="60+ Offer letters received"
+        heading="100+ Offer letters received"
         enableLoopControls
         buttonOnlyScroll
       />

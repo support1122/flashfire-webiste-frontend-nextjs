@@ -97,7 +97,7 @@ export default function PricingPageCA() {
       <h1 className="sr-only">Flashfire CA Pricing: Affordable Job Automation Plans</h1>
       <HomePagePricingPlans />
       <HomePageOfferLetters
-        heading="60+ Offer letters received"
+        heading="100+ Offer letters received"
         enableLoopControls
         buttonOnlyScroll
       />
