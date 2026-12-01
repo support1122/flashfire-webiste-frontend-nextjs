@@ -124,6 +124,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     "how-to-add-publications-on-linkedin": "How to Add Publications to LinkedIn Profile",
     // Women careers
     "best-jobs-for-women": "Best Jobs for Women: 25+ High-Paying Careers for Women in 2026",
+    // Companies & Job Status
+    "best-companies-to-work-for-in-usa": "15 Best Companies to Work For in USA (2026)",
+    "reddit-job-search-hacks": "Reddit Job Search Hacks: Tips That Actually Work in 2026",
+    "what-does-application-under-review-mean": "Application Under Review: Good or Bad Sign? (2026)",
   };
   const rawMetaTitle = post.slug ? (metaTitleMap[post.slug] ?? post.metaTitle ?? post.title) : (post.metaTitle ?? post.title);
   // Keep search-result snippets inside Google's display limits.

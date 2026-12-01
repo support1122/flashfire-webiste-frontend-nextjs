@@ -89,14 +89,6 @@ const offerLetters: OfferLetterData[] = [
     offerDate: "Jun 17, 2026",
 
   },{
-    name: "Akshad ",
-    company: " ICF",
-    linkedinUrl: "#",
-    imagePath: "/images/akshad-offer.png",
-    profileImagePath:
-      "https://pub-4518f8276e4445ffb4ae9629e58c26af.r2.dev/Akshad.png",
-    offerDate: "Jun 29, 2026",
-  },{
     name: "Aryan ",
     company: " Impact.com",
     linkedinUrl: "#",
