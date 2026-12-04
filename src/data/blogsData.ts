@@ -28,6 +28,2091 @@ export type BlogPost = {
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const blogPosts: BlogPost[] = (([] as any[]).concat([
   {
+    id: 591,
+    slug: "stem-opt-unemployment-days",
+    title: "STEM OPT unemployment days: The 90 and 150-day limits explained",
+    metaTitle: "STEM OPT Unemployment Days: 150-Day Rule Simplified (2026)",
+    metaDescription: "STEM OPT unemployment days total 150: 90 on OPT plus 60 on the extension, counted together. See how days count and what to do if you’re near the limit.",
+    excerpt: "STEM OPT unemployment days are limited to 150 in total: 90 days during initial post-completion OPT plus 60 additional days during the 24-month STEM OPT extension. These days are cumulative, not consecutive, and begin counting from the start date on your EAD. Exceeding the applicable limit can violate your F-1 status, so track every employment gap carefully.",
+    date: "Dec 4, 2026",
+    lastUpdated: "Dec 4, 2026",
+    readTime: "17 min",
+    category: "Job Search",
+    tags: ["Job Search", "STEM OPT", "Unemployment Days", "Immigration", "F-1 Students"],
+    author: {
+      name: "Riya Sharma",
+      bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
+    },
+    image: "/images/blog/stem-opt-unemployment-days.webp",
+    categoryColor: "bg-green-100 text-green-600",
+    content: `<p style='margin-bottom:12px; line-height:1.7;'>STEM OPT unemployment days are limited to 150 in total: 90 days during initial post-completion OPT plus 60 additional days during the 24-month STEM OPT extension. These days are cumulative, not consecutive, and begin counting from the start date on your EAD. Exceeding the applicable limit can violate your F-1 status, so track every employment gap carefully.</p>
+<p style='margin-bottom:12px; line-height:1.7;'><em>Disclaimer: This article provides general information, not legal advice. Consult your school's Designated School Official (DSO) or an immigration attorney about your individual circumstances.</em></p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>2026 OPT rule status</strong></p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Initial post-completion OPT limit: 90 days.</li>
+<li>Total unemployment allowance with STEM OPT: 150 days.</li>
+<li>Official change to these limits: None.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Duration-of-status rule:</strong> On November 16, 2026, the U.S. District Court for the District of Massachusetts vacated DHS's final rule that would have replaced duration-of-status admission with fixed admission periods. The existing duration-of-status framework remains in effect unless the court's decision is stayed or reversed on appeal. <a href="https://www.govinfo.gov/app/details/USCOURTS-mad-1_26-cv-13799/USCOURTS-mad-1_26-cv-13799-1/context" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">Read the court decision</a>.</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>OPT fees proposed rule:</strong> DHS published a proposal on October 8, 2026, suggesting fees of $70,000 for initial OPT and $30,000 for subsequent OPT recommendations, payable by SEVP-certified schools. This is a proposal, not an effective fee requirement. The main public comment deadline was November 9, 2026. A separate information-collection comment period remains open until December 7, 2026. <a href="https://www.govinfo.gov/content/pkg/FR-2026-10-08/html/2026-20660.htm" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">Read the Federal Register notice</a>.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Checked against the Federal Register and federal court records on December 1, 2026. Neither development changes the 90-day or 150-day unemployment limits. We re-check both before every update to this page.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How many unemployment days do you get on OPT and STEM OPT?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>You get up to 90 days of unemployment on post-completion OPT and 150 days in total if you receive the 24-month STEM OPT extension.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The limits are established under 8 CFR 214.2(f)(10)(ii)(E). The regulation counts unemployment across the initial post-completion OPT period and the subsequent STEM OPT extension.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>OPT period</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Unemployment limit</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>How it is counted</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Post-completion OPT</td><td class="p-3 border-b border-gray-200">90 days</td><td class="p-3 border-b border-gray-200">Cumulative</td></tr>
+<tr><td class="p-3 border-b border-gray-200">STEM OPT extension</td><td class="p-3 border-b border-gray-200">Additional 60 days</td><td class="p-3 border-b border-gray-200">Added to initial OPT days</td></tr>
+<tr><td class="p-3 border-b border-gray-200">New OPT at a higher degree level</td><td class="p-3 border-b border-gray-200">90 days</td><td class="p-3 border-b border-gray-200">New post-completion OPT period</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>For example, if you use 45 unemployment days during initial OPT, you have 105 days remaining across the STEM OPT extension period. You do not receive another 150 days when your STEM extension begins.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>A new post-completion OPT period following a qualifying higher degree is generally subject to its own 90-day limit.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The Department of Homeland Security confirms these limits through its <a href="https://studyinthestates.dhs.gov/sevis-help-hub/student-records/fm-student-employment/unemployment-counter" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">SEVIS Help Hub unemployment counter</a>. USCIS also explains the additional 60 days available through the STEM extension.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How OPT unemployment days are counted</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Your OPT unemployment period is counted in calendar days, weekends and holidays included, running from your EAD start date through any stretch without qualifying employment.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The convention matters: count the first day of the gap, but not the day qualifying work begins. If your EAD starts June 1 and you start work June 16, that is June 1 through June 15, so 15 days. Every example below uses this method.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Six rules govern the count:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Days start on your EAD date:</strong> Your unemployment clock starts on the employment authorization start date printed on your Employment Authorization Document (EAD), not your graduation date.</li>
+<li><strong>Days are cumulative:</strong> Every separate period without qualifying employment adds to your total.</li>
+<li><strong>Weekends and holidays count:</strong> Saturdays, Sundays, and federal holidays are included.</li>
+<li><strong>Time abroad can count:</strong> Traveling outside the United States while unemployed during approved OPT generally counts toward your unemployment allowance. Exceptions may apply when you are on employer-authorized leave or traveling as part of your employment.</li>
+<li><strong>Qualifying work stops the clock:</strong> Once you begin qualifying employment, the unemployment period stops. Keep documentation of your actual start date.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>How the cap gap affects counting</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'>The cap gap does not provide a fresh unemployment allowance. If you receive an eligible cap-gap extension while your H-1B petition is pending, your OPT unemployment limit continues to apply. The applicable 90-day or 150-day total does not reset.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The <a href="https://studyinthestates.dhs.gov/sevis-help-hub/student-records/fm-student-employment/unemployment-counter" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">SEVIS Help Hub</a> explains that SEVIS uses employer information and the actual OPT start date to calculate unemployment days.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">What counts as employment on OPT vs STEM OPT?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Initial OPT allows more employment arrangements than STEM OPT, which requires paid employment of at least 20 hours per week with an eligible E-Verify employer.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>All qualifying OPT employment has to relate directly to your field of study. STEM OPT then layers on employer, compensation, and training requirements that rule out arrangements which were fine during your initial OPT.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Type of work</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Counts on OPT?</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Counts on STEM OPT?</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Paid full-time job</td><td class="p-3 border-b border-gray-200">Yes</td><td class="p-3 border-b border-gray-200">Yes, if eligible</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Paid part-time job (20+ hours/week)</td><td class="p-3 border-b border-gray-200">Yes</td><td class="p-3 border-b border-gray-200">Yes, if eligible</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Unpaid internship or related volunteer work</td><td class="p-3 border-b border-gray-200">Yes, if legally compliant and qualifying</td><td class="p-3 border-b border-gray-200">No</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Self-employment</td><td class="p-3 border-b border-gray-200">Yes, with supporting evidence</td><td class="p-3 border-b border-gray-200">Only under strict STEM requirements</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Multiple short-term jobs</td><td class="p-3 border-b border-gray-200">Yes, if qualifying and documented</td><td class="p-3 border-b border-gray-200">Yes, if each employer qualifies</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Agency or contract work</td><td class="p-3 border-b border-gray-200">Yes, with supporting evidence</td><td class="p-3 border-b border-gray-200">Yes, if employer and arrangement qualify</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Gig work</td><td class="p-3 border-b border-gray-200">Sometimes, if it meets OPT requirements</td><td class="p-3 border-b border-gray-200">Only if it meets STEM employer requirements</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Important differences:</strong></p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Paid employment:</strong> Initial OPT can include qualifying part-time or full-time work. STEM OPT requires at least 20 hours per week for each qualifying employer.</li>
+<li><strong>Unpaid work:</strong> A related volunteer position or unpaid internship may qualify during initial OPT if it complies with labor laws and meets the applicable hours and documentation requirements. Unpaid work is not permitted for STEM OPT.</li>
+<li><strong>Self-employment:</strong> Initial OPT may allow a student to operate a properly licensed business related to their degree. STEM OPT self-employment is subject to additional requirements, including a bona fide employer-employee relationship and an eligible E-Verify employer.</li>
+<li><strong>Multiple jobs:</strong> Students may have multiple qualifying employers. During STEM OPT, each employer must meet the applicable requirements, and a separate Form I-983 is required for each employer.</li>
+<li><strong>Agency work:</strong> An agency or consulting arrangement may qualify, but the employment relationship and applicable E-Verify requirements must be satisfied.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>These distinctions come from 8 CFR 214.2(f)(10)(ii) and the <a href="https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-extension-for-stem-students-stem-opt" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">USCIS STEM OPT extension page</a>. <a href="https://www.nafsa.org/sites/default/files/ektron/uploadedFiles/Chez_NAFSA/Resource_Library_Assets/Regulatory_Information/opt_policy_guidance_042010.pdf" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">SEVP Policy Guidance 1004-03</a> remains useful for initial OPT employment types, but it predates the 24-month extension and its references to a 17-month period no longer apply.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>If you are looking for flexible work opportunities, read our guide on <a href="https://www.flashfirejobs.com/blog/how-to-get-a-part-time-job" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">how to get a part-time job</a>.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How to check your OPT unemployment days</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>You can check your unemployment days in the SEVP Portal, ask your DSO, or calculate them yourself using your EAD start date and employment history.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Counting them yourself takes about ten minutes:</p>
+<ol style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Note your EAD start date:</strong> Find the start date printed on your EAD card. This is the starting point for your unemployment calculation.</li>
+<li><strong>List every employment period:</strong> Record the start and end dates of each qualifying job, internship, or other eligible employment arrangement.</li>
+<li><strong>Identify employment gaps:</strong> Find the calendar days between qualifying employment periods and before your first qualifying job.</li>
+<li><strong>Add the days together:</strong> Include weekends and holidays when calculating each gap.</li>
+<li><strong>Compare your total with the limit:</strong> Check whether you have used 90 days on initial OPT or 150 days across initial OPT and STEM OPT.</li>
+</ol>
+<p style='margin-bottom:12px; line-height:1.7;'>Your DSO can access the SEVIS unemployment counter if your record appears incorrect. The counter displays the allowed, accrued, and remaining unemployment days.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Remember that the SEVIS counter depends on accurate employer information. If a job is missing or an employment date is incorrect, contact your DSO promptly rather than relying only on your own calculation.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Worked examples</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>These examples show how the 90-day and 150-day unemployment limits work with actual calendar dates.</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Example 1: Starting work 45 days after the EAD start date</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'>Suppose your initial OPT EAD begins on June 1, 2026, but you do not start your first qualifying job until July 16, 2026.</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>EAD start date: June 1, 2026</li>
+<li>Employment start date: July 16, 2026</li>
+<li>Unemployment days: 45</li>
+<li>Remaining initial OPT allowance: 45 days</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>You have used half of your initial 90-day unemployment allowance. If you later receive the STEM extension, those 45 days also count toward your 150-day total.</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Example 2: A gap between two jobs during STEM OPT</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'>Suppose you used 40 unemployment days during initial OPT. Your first STEM OPT job ends on September 30, 2026, and your next qualifying job begins on October 21, 2026.</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Initial OPT unemployment: 40 days</li>
+<li>Previous STEM OPT job ends: September 30, 2026</li>
+<li>New job begins: October 21, 2026</li>
+<li>Employment gap: October 1 through October 20, so 20 days</li>
+</ul>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Total unemployment: 60 days</li>
+<li>Remaining allowance: 90 days</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>The gap runs from the day after your job ends to the day before the new one starts. Added to your earlier 40 days, you are at 60 out of 150.</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Example 3: Finding work close to the 150-day limit</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'>Suppose you have already accumulated 145 unemployment days across initial OPT and STEM OPT. Your latest qualifying job starts on November 26, 2026, and your most recent gap began November 21.</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Previously accumulated unemployment: 145 days</li>
+<li>Additional unemployment: November 21 through November 25, so 5 days</li>
+<li>Total unemployment: 150 days</li>
+<li>Remaining allowance: 0 days</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>You are at the maximum. An offer letter does not stop the clock; only an actual qualifying start date does, which is why a two-week notice period or a delayed start can push you over on paper even after you have accepted a job. Tell your DSO as soon as you sign.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Reporting rules that affect your unemployment days</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>You must report employment changes within 10 days, and STEM OPT students must also submit six-month validation reports and required Form I-983 updates to keep their records accurate.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>What you owe SEVIS, and when:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>SEVP Portal updates:</strong> Report qualifying employment details, including employer information and start dates, according to your school's reporting procedures.</li>
+<li><strong>Six-month validation reports:</strong> STEM OPT students must confirm their information every six months, even when nothing has changed.</li>
+<li><strong>Form I-983 updates:</strong> Report material changes to your training plan and employment circumstances to your DSO.</li>
+<li><strong>Missing employer information:</strong> If your job does not appear in your SEVIS record, contact your DSO and provide supporting documents.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>Keep copies of offer letters, employment verification letters, pay stubs, contracts, and relevant correspondence. These records can help establish your employment dates if your unemployment counter is inaccurate.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">What happens if you go over the unemployment limit?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Going over 90 days on initial OPT or 150 days across initial OPT and STEM OPT is a violation of your F-1 status.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>What this means in practice:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Loss of F-1 status:</strong> Exceeding the permitted unemployment period can mean you are no longer maintaining the conditions of your F-1 status.</li>
+<li><strong>SEVIS record termination:</strong> Your school or SEVP may take action on your student record.</li>
+<li><strong>Immigration complications:</strong> A status violation can create problems with future immigration applications or benefits.</li>
+<li><strong>Employment authorization concerns:</strong> You should not assume you can continue working after losing the required authorization or status.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>How this plays out depends on your circumstances, and reaching the limit does not trigger a fresh grace period of any kind. Contact your DSO the moment you are within sight of the limit rather than after crossing it. Almost every option in the next section needs lead time you will not have on day 151.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Your options when you're running out of unemployment days</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>If you are approaching your unemployment limit, you should explore options before your remaining days expire.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Option</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What it takes</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Key risk</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Take qualifying work</td><td class="p-3 border-b border-gray-200">Start eligible paid employment or, on initial OPT only, qualifying related volunteer work</td><td class="p-3 border-b border-gray-200">Work must meet OPT or STEM OPT requirements</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Start a new degree program</td><td class="p-3 border-b border-gray-200">Obtain admission and coordinate a SEVIS transfer or change of education level</td><td class="p-3 border-b border-gray-200">Timing and eligibility requirements apply</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Change to another status, such as H-4</td><td class="p-3 border-b border-gray-200">Meet the requirements and file the appropriate application</td><td class="p-3 border-b border-gray-200">Approval and timing are not guaranteed</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Employer files an H-1B petition</td><td class="p-3 border-b border-gray-200">An eligible employer files a qualifying petition and requests a change of status where appropriate</td><td class="p-3 border-b border-gray-200">Filing alone does not guarantee approval or cap-gap eligibility</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Leave the United States</td><td class="p-3 border-b border-gray-200">Make arrangements to depart before violating status</td><td class="p-3 border-b border-gray-200">You may need a new immigration process to return</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>What about Day 1 CPT programs?</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'>Some students consider Day 1 CPT programs when they are running out of unemployment days. However, not every program or CPT arrangement qualifies. The school, curriculum, practical training requirements, and authorization must comply with F-1 regulations.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Improper CPT use can create serious immigration complications. Speak with your DSO and an experienced immigration attorney before enrolling or beginning employment.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">OPT unemployment days and the cap gap</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Unemployment rules keep running during the cap gap. The <a href="https://www.flashfirejobs.com/blog/h1b-cap-gap-extension" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">H1B cap gap extension</a> can extend eligible F-1 status and, in qualifying cases, OPT employment authorization while an H-1B petition is pending, but it adds no unemployment days at all.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Your limit stays at 90 days on initial OPT, or 150 across initial OPT and STEM OPT. A pending H-1B petition does nothing to pause the clock, which catches out students who assume the filing itself buys them time.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">H1B unemployment days: How H-1B is different</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>H-1B status does not have an OPT-style unemployment-day allowance. Instead, eligible H-1B workers may receive a discretionary grace period of up to 60 consecutive days, or until the end of their authorized validity period, whichever is shorter, after employment ends.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>DHS published a proposed rule on September 11, 2026 seeking to eliminate that employment-based grace period. As of December 2026 it has not taken effect and the existing provision stands. If you are weighing an H-1B offer against your remaining OPT days, our guide to <a href="https://www.flashfirejobs.com/blog/h1b-visa-laid-off" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">H1B layoffs and your options</a> covers what the grace period actually gives you.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">2026 OPT rule changes and rumors</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>The 90-day and 150-day unemployment limits have not changed, but several 2026 proposals and rules affect F-1 students. Not every widely shared immigration update is an implemented policy.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Item</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Status</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Source</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What it means for you</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Reports of a 60-day OPT unemployment limit</td><td class="p-3 border-b border-gray-200">Not an official change</td><td class="p-3 border-b border-gray-200"><a href="https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-extension-for-stem-students-stem-opt" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">USCIS</a></td><td class="p-3 border-b border-gray-200">The 90-day and 150-day limits remain applicable</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Duration-of-status final rule and 30-day grace period</td><td class="p-3 border-b border-gray-200">Final rule vacated by federal court on November 16, 2026</td><td class="p-3 border-b border-gray-200"><a href="https://www.govinfo.gov/app/details/USCOURTS-mad-1_26-cv-13799/USCOURTS-mad-1_26-cv-13799-1/context" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">Court record</a></td><td class="p-3 border-b border-gray-200">Existing duration-of-status regulations remain in effect, subject to further litigation</td></tr>
+<tr><td class="p-3 border-b border-gray-200">OPT fees proposed rule</td><td class="p-3 border-b border-gray-200">Proposed on October 8, 2026; not effective</td><td class="p-3 border-b border-gray-200"><a href="https://www.govinfo.gov/content/pkg/FR-2026-10-08/html/2026-20660.htm" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">Federal Register</a></td><td class="p-3 border-b border-gray-200">Proposed school fees are not current OPT charges</td></tr>
+<tr><td class="p-3 border-b border-gray-200">DHS review of OPT</td><td class="p-3 border-b border-gray-200">No separate proposed rule changing unemployment limits identified as of December 1, 2026</td><td class="p-3 border-b border-gray-200"><a href="https://www.federalregister.gov/" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">Federal Register</a></td><td class="p-3 border-b border-gray-200">Continue following existing unemployment requirements</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Is there really a 60-day OPT unemployment limit?</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'>No. The 60-day figure is not a replacement for the existing OPT unemployment limits. Initial post-completion OPT allows up to 90 days, and an eligible STEM OPT extension increases the total allowance to 150 days.</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>What happened to the duration-of-status rule?</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'>DHS published a final rule in July 2026 that would have changed how long F-1 and certain other nonimmigrants could remain in the United States. A federal court first paused its implementation in September and then vacated the rule on November 16, 2026. The existing framework remains in effect unless further court action changes the result.</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Are the proposed OPT fees already applicable?</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'>No. The October 2026 proposal has not become an effective fee rule. Its proposed $70,000 initial and $30,000 subsequent fees should not be confused with current OPT filing fees.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Most of the F1 OPT 90 days unemployment misinformation circulating comes from screenshots of proposals that never took effect. Check the Federal Register and court records before you act on anything you see on social media.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Common OPT unemployment mistakes</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Small reporting and calculation errors can make your unemployment total appear different from the actual number of days you have used.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Common mistake</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Correct approach</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Counting from graduation instead of the EAD start date</td><td class="p-3 border-b border-gray-200">Start counting from the EAD employment start date</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Assuming only weekdays count</td><td class="p-3 border-b border-gray-200">Include every calendar day</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Not reporting a new job</td><td class="p-3 border-b border-gray-200">Update your employment information within the required reporting period</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Assuming volunteer work qualifies on STEM OPT</td><td class="p-3 border-b border-gray-200">Remember that STEM OPT requires paid employment</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Waiting until day 89 to look for work</td><td class="p-3 border-b border-gray-200">Start searching well before your remaining allowance runs out</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Trusting unofficial immigration rumors</td><td class="p-3 border-b border-gray-200">Verify changes through USCIS, DHS, and the Federal Register</td></tr>
+</tbody>
+</table>
+</div>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Running low on days? Speed up your job search with FlashFire</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>When your unemployment clock is running, application volume and application quality both matter, and doing them by hand costs days you do not have. The FlashFire AI job application platform finds matching roles, tailors your resume with the ATS keywords each posting calls for, submits applications, and tracks everything in one dashboard. Once interviews start landing, <a href="https://www.flashfirejobs.com/interview-buddy" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">interview buddy</a> helps you prepare for them.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Run your resume through the <a href="https://www.flashfirejobs.com/resume-optimizer" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">resume optimizer</a> first, or <a href="https://www.flashfirejobs.com/pricing" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">see plans and pricing</a> to get the search running today.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Frequently asked questions</h2>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How many unemployment days do I get on STEM OPT?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>You can accumulate up to 150 unemployment days across initial post-completion OPT and the 24-month STEM OPT extension. The initial OPT period allows 90 days, while the STEM extension adds another 60 days. Any unemployment days used during initial OPT count toward the combined allowance.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Do OPT unemployment days reset with the STEM extension?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>No. Your unemployment days do not reset when your STEM OPT extension begins. Instead, you receive an additional 60 days, increasing the total allowance from 90 to 150 days. For example, if you used 50 days during initial OPT, you have 100 days remaining during the combined OPT and STEM OPT period.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">When do OPT unemployment days start counting?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>OPT unemployment days start counting from the employment start date printed on your approved EAD. They do not start from your graduation date, commencement ceremony, or the date you receive your diploma. If your first qualifying job begins after your EAD start date, the intervening calendar days generally count as unemployment.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Do weekends count as OPT unemployment days?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Yes. OPT unemployment days are calculated using calendar days, not business days. Saturdays, Sundays, and holidays count whenever you are not engaged in qualifying employment. For example, a 14-day gap between two qualifying jobs generally uses 14 unemployment days, regardless of how many weekdays fall within that period.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Does volunteer work count as employment on OPT?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Qualifying volunteer work or an unpaid internship related to your degree may count during initial post-completion OPT if it complies with labor laws, meets the applicable 20-hour weekly requirement, and can be documented. However, unpaid volunteer work does not qualify as employment during the 24-month STEM OPT extension, which requires paid employment.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How do I check my OPT unemployment days?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>You can check your unemployment counter through the SEVIS Portal's employment information or ask your DSO to review your SEVIS record. You can also calculate your days using your EAD start date and employment history. Keep copies of employment letters and pay stubs to support your calculation if your record contains errors.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What happens if I exceed 90 days of unemployment on OPT?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Exceeding the 90-day unemployment limit during initial post-completion OPT can violate your F-1 status. Depending on your circumstances, this may result in SEVIS record termination and complications with future immigration benefits. Contact your DSO immediately if you are approaching or have exceeded the limit. Do not assume an additional grace period applies.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Did USCIS change the OPT unemployment limit to 60 days?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>No. As of December 1, 2026, USCIS has not replaced the 90-day initial OPT limit or the 150-day combined STEM OPT limit with a 60-day rule. The additional 60 days refers to the allowance provided by the STEM extension, not a new overall unemployment limit.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Do unemployment days count during the cap gap?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Yes. Eligible students with a cap-gap extension remain subject to their existing unemployment allowance. Initial OPT students have a 90-day limit, while eligible STEM OPT students have a combined 150-day limit. The cap gap does not reset the unemployment clock or provide additional unemployment days.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Does H-1B have unemployment days?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>No. H-1B status does not have a separate unemployment-day allowance like OPT. Instead, eligible workers may receive a discretionary grace period of up to 60 consecutive days after employment ends, or until their authorized validity period expires, whichever is shorter.</p>`,
+  },
+  {
+    id: 590,
+    slug: "h1b-transfer-premium-processing-time",
+    title: "H1B transfer premium processing time: how the 15-day clock works",
+    metaTitle: "H1B Transfer Premium Processing Time: 15 Days? The Truth",
+    metaDescription: "H1B transfer premium processing time is 15 business days from receipt for a $2,965 fee, and an RFE pauses the clock. See real timelines and when it’s worth it.",
+    excerpt: "The H1B transfer premium processing time is 15 business days after USCIS receives a properly filed Form I-907 with the required fee. Within this period, USCIS must take qualifying action, such as approving or denying the petition or issuing a request for evidence (RFE). An RFE pauses the clock until USCIS receives your response. The current fee is $2,965.",
+    date: "Dec 4, 2026",
+    lastUpdated: "Dec 4, 2026",
+    readTime: "15 min",
+    category: "Job Search",
+    tags: ["Job Search", "H-1B Visa", "H-1B Transfer", "Premium Processing", "Immigration"],
+    author: {
+      name: "Riya Sharma",
+      bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
+    },
+    image: "/images/blog/h1b-transfer-premium-processing-time.webp",
+    categoryColor: "bg-green-100 text-green-600",
+    content: `<p style='margin-bottom:12px; line-height:1.7;'>The H1B transfer premium processing time is 15 business days after USCIS receives a properly filed Form I-907 with the required fee. Within this period, USCIS must take qualifying action, such as approving or denying the petition or issuing a request for evidence (RFE). An RFE pauses the clock until USCIS receives your response. The current fee is $2,965.</p>
+<p style='margin-bottom:12px; line-height:1.7;'><em>Disclaimer: This article provides general information, not legal advice. Processing rules and fees can change, so check USCIS or consult an immigration attorney about your circumstances.</em></p>
+<p style='margin-bottom:12px; line-height:1.7;'><em><strong>Status checked December 2026.</strong></em><em> Premium processing time for H-1B petitions: 15 business days. Form I-907 fee: $2,965. No H-1B premium processing suspension is in effect. We re-check the USCIS premium processing page before every update.</em></p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">What premium processing means for an H1B transfer</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Premium processing is a paid service using Form I-907 that requires USCIS to take action on your H-1B transfer petition within 15 business days.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>When an employer files an H-1B transfer, the petition normally enters regular processing. Premium processing gives the employer an option to request faster adjudication without waiting through the standard processing queue.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Three things to know before your employer files:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>What counts as action:</strong> USCIS can issue an approval notice, denial notice, request for evidence (RFE), or notice of intent to deny (NOID). Opening an investigation for fraud or misrepresentation also qualifies under USCIS guidance.</li>
+<li><strong>No guaranteed approval:</strong> Premium processing speeds up the decision-making process. It does not improve your eligibility or increase your chances of approval.</li>
+<li><strong>Two filing options:</strong> Your employer can submit Form I-907 with the initial Form I-129 petition or request premium processing after filing the transfer petition.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>The service is available for eligible H-1B petitions, including transfers to new employers.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>According to <a href="https://www.uscis.gov/forms/all-forms/how-do-i-request-premium-processing" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">USCIS premium processing guidance</a>, the processing period begins when USCIS receives a properly completed Form I-907 at the correct filing address.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How the USCIS H1B transfer premium processing clock works</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>The clock starts when USCIS receives a properly filed premium processing request with the required fee. It counts business days rather than calendar days and pauses when USCIS issues an RFE or NOID.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Understanding the clock helps you estimate when to expect an update.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Event</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Effect on the clock</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Petition and I-907 filed together</td><td class="p-3 border-b border-gray-200">Clock starts upon receipt</td></tr>
+<tr><td class="p-3 border-b border-gray-200">I-907 added later</td><td class="p-3 border-b border-gray-200">New clock starts upon receipt</td></tr>
+<tr><td class="p-3 border-b border-gray-200">RFE issued</td><td class="p-3 border-b border-gray-200">Clock pauses</td></tr>
+<tr><td class="p-3 border-b border-gray-200">RFE response received</td><td class="p-3 border-b border-gray-200">New 15-day period starts</td></tr>
+<tr><td class="p-3 border-b border-gray-200">NOID issued</td><td class="p-3 border-b border-gray-200">Clock pauses</td></tr>
+<tr><td class="p-3 border-b border-gray-200">NOID response received</td><td class="p-3 border-b border-gray-200">New 15-day period starts</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Weekends and federal holidays</td><td class="p-3 border-b border-gray-200">Not counted</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>Older guides still say 15 calendar days. That was the earlier standard, and it is the most common mistake in H1B visa transfer premium processing advice online. The current requirement is 15 business days under 8 CFR § 106.4, which works out to roughly three calendar weeks.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>For example, if USCIS receives your properly filed premium processing request on Wednesday, December 2, 2026, and counts that receipt date as day one, the 15th business day falls on Tuesday, December 22, 2026. The actual timeline can change if USCIS issues an RFE or NOID.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Real H1B transfer premium processing timelines</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>In calendar terms, 15 business days usually means approximately three weeks, while an RFE can add several weeks or longer depending on how quickly the employer prepares and submits the response.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The following examples use actual 2026 calendar dates and illustrate how the clock works. They are examples, not promises of USCIS decision dates.</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Example 1: Approved without an RFE</strong></p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>December 2, 2026: USCIS receives Form I-129 and Form I-907.</li>
+<li>December 2: Business day 1.</li>
+<li>December 22: Business day 15.</li>
+<li>Expected action deadline: December 22, 2026.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>If USCIS approves the petition on December 15, the case is completed before the deadline.</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Example 2: RFE issued, followed by approval</strong></p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>December 2, 2026: USCIS receives the premium processing request.</li>
+<li>December 9: USCIS issues an RFE, stopping the clock.</li>
+<li>December 24: USCIS receives the employer's complete RFE response.</li>
+<li>December 24: The new 15-business-day period begins.</li>
+<li>December 25 and January 1: Federal holidays are excluded.</li>
+<li>January 15, 2027: The 15th business day.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>USCIS must take qualifying action within the restarted timeframe. The RFE response does not guarantee approval.</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Example 3: Upgrading a pending regular transfer</strong></p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>November 16, 2026: Employer files the regular H-1B transfer petition.</li>
+<li>December 2: Employer files Form I-907 with the required fee.</li>
+<li>December 2: Premium processing clock begins.</li>
+<li>December 22: The 15th business day.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>The employer does not have to withdraw the original transfer petition and submit a new one simply to request premium processing. The existing case can be upgraded.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>What premium processing buys is not speed in the abstract. It is a date you can plan around, which matters when a lease, a flight, or an I-94 expiration is sitting on the other side of it.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">2026 delays to watch for</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>The most common source of confusion is the gap between filing and receipt. Your employer mailing the petition does not start anything. The clock starts when USCIS receives a properly filed request, and any lag in between is time nobody is counting.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Three things to track:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Delayed receipt notices:</strong> Keep proof of delivery and confirm that USCIS has accepted the filing. The premium processing period does not begin merely because the employer mailed the documents.</li>
+<li><strong>Changing clock start dates:</strong> Use the official USCIS receipt information to establish when the properly completed premium processing request was received.</li>
+<li><strong>Case status updates:</strong> Check your receipt number through <a href="https://egov.uscis.gov/casestatus/landing.do" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">USCIS Case Status Online</a>, and ask your employer to forward the I-797 receipt notice the day it arrives rather than at the end of the week.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>When should you contact USCIS?</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'>Contact USCIS if your receipt notice is missing, your case status does not reflect an expected update, or the premium processing deadline has passed without qualifying action. Your employer or immigration attorney can also submit an appropriate case inquiry.</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>What about the $100,000 H-1B fee?</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'>It does not apply to an ordinary in-country transfer, and it has no effect on your premium processing clock. The fee was aimed at certain new petitions filed from abroad. A federal court vacated the policy implementing it in June 2026, and as of December 2026 it is not being collected, though the litigation continues. If you are changing employers while already in the United States in H-1B status, this is not your issue.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>For the full picture on transfers after a job change, see our guide to <a href="https://www.flashfirejobs.com/blog/h1b-visa-laid-off" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">H1B layoffs and your options</a>.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Regular vs. premium processing for an H1B transfer</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Regular processing for H-1B transfers can take several months, while premium processing requires USCIS to take qualifying action within 15 business days.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The main difference is the time you have to wait for an immigration decision.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Factor</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Regular processing</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Premium processing</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Timeframe</td><td class="p-3 border-b border-gray-200">Varies; can take months</td><td class="p-3 border-b border-gray-200">15 business days</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Additional cost</td><td class="p-3 border-b border-gray-200">No premium fee</td><td class="p-3 border-b border-gray-200">$2,965</td></tr>
+<tr><td class="p-3 border-b border-gray-200">RFE handling</td><td class="p-3 border-b border-gray-200">Depends on case progress</td><td class="p-3 border-b border-gray-200">Clock pauses and restarts</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Refund if late</td><td class="p-3 border-b border-gray-200">No premium refund</td><td class="p-3 border-b border-gray-200">Premium fee generally refunded</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Best for</td><td class="p-3 border-b border-gray-200">Applicants without urgent deadlines</td><td class="p-3 border-b border-gray-200">Time-sensitive transfers</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>Regular H-1B transfer processing times depend on the petition type and USCIS workload. There is no single guaranteed timeline for every case.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>USCIS publishes its own estimate, and it moves:</p>
+<ol style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Visit the <a href="https://egov.uscis.gov/processing-times" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">USCIS Processing Times tool</a>.</li>
+<li>Select Form I-129.</li>
+<li>Select the relevant H-1B petition category.</li>
+<li>Choose the office shown on your receipt notice.</li>
+<li>Review the estimated processing time and inquiry date.</li>
+</ol>
+<p style='margin-bottom:12px; line-height:1.7;'>The published estimate changes as USCIS updates its processing data. Check the tool on the date you plan to file rather than relying on an older estimate.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How much premium processing costs and who pays</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>The premium processing fee for an H-1B transfer is <strong>$2,965</strong>, in addition to the regular H-1B petition filing fees. The amount applies to both paper and online Form I-907 filings under the current USCIS fee schedule.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Your employer generally pays when premium processing serves its business purposes. You cannot be required to cover an employer business expense if that payment drops your compensation below the required wage. Where the upgrade is genuinely for your benefit, such as your own travel plans, a voluntary payment may be permissible. If an employer presents it as your cost by default, that is worth raising with an attorney.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Do you need premium processing to start your new job?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Usually, no. H-1B portability allows eligible workers to begin employment with a new employer once USCIS receives a properly filed, nonfrivolous transfer petition, or on the requested start date, whichever is later.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Eligibility is the catch. You generally need to have been lawfully admitted in H-1B status, to have maintained that status, and to have a qualifying petition filed before your authorized stay expires. Miss any of those and portability does not apply, however quickly the petition moves.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Some employees still prefer to wait for approval, particularly when:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>They plan to travel internationally.</li>
+<li>Their current I-94 is close to expiring.</li>
+<li>Their immigration history involves complications.</li>
+<li>Their green card or other immigration plans depend on the outcome.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>Portability gives you permission to work under specific conditions. It is not an approval, and it can evaporate if the petition is later denied. That is the risk people are buying out of when they pay for premium processing.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">When premium processing is worth it</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Premium processing is worth considering when waiting several months for a regular H-1B transfer decision creates a significant employment, immigration, or travel concern.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Situation</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Worth it?</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Why</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">You need to travel soon</td><td class="p-3 border-b border-gray-200">Often</td><td class="p-3 border-b border-gray-200">A decision may provide greater clarity before travel, although it does not guarantee visa reentry</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Your I-94 is expiring</td><td class="p-3 border-b border-gray-200">Often</td><td class="p-3 border-b border-gray-200">A faster decision may reduce uncertainty around your status</td></tr>
+<tr><td class="p-3 border-b border-gray-200">You were laid off and are in the grace period</td><td class="p-3 border-b border-gray-200">Often</td><td class="p-3 border-b border-gray-200">Faster adjudication can provide greater certainty, but filing deadlines still matter</td></tr>
+<tr><td class="p-3 border-b border-gray-200">You are relying on portability with some risk</td><td class="p-3 border-b border-gray-200">Often</td><td class="p-3 border-b border-gray-200">An earlier decision reduces the period of uncertainty</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Green card timing depends on it</td><td class="p-3 border-b border-gray-200">Sometimes</td><td class="p-3 border-b border-gray-200">Faster adjudication may help with related immigration planning</td></tr>
+<tr><td class="p-3 border-b border-gray-200">You are in no rush</td><td class="p-3 border-b border-gray-200">Usually not</td><td class="p-3 border-b border-gray-200">Regular processing may save the additional fee</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>If you were laid off, premium processing does not extend your 60-day grace period or restore status you have already lost. It only tells you sooner whether the transfer worked. Review your filing timeline with an attorney before deciding whether the upgrade is worth $2,965 in your situation.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How to upgrade a pending H1B transfer to premium processing</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Your employer can request premium processing for a pending H-1B transfer by filing Form I-907 and providing the existing petition's receipt information. The 15-business-day clock starts when USCIS receives the properly completed premium processing request.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The upgrade takes five steps:</p>
+<ol style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Get the receipt number:</strong> Obtain the Form I-797 receipt notice for your pending H-1B transfer petition.</li>
+<li><strong>Complete Form I-907:</strong> Your employer or authorized representative prepares the premium processing request using the correct petition details.</li>
+<li><strong>Choose the filing method:</strong> Follow the latest USCIS instructions for paper or eligible online filing. Do not assume every pending petition can be upgraded through the online account.</li>
+<li><strong>Pay the fee:</strong> Submit the current $2,965 premium processing fee using the payment method USCIS requires.</li>
+<li><strong>Track the case:</strong> Monitor the premium processing request and the underlying H-1B petition using the receipt information.</li>
+</ol>
+<p style='margin-bottom:12px; line-height:1.7;'>Before submitting Form I-907, verify the latest filing address, payment instructions, and form edition on the <a href="https://www.uscis.gov/i-907" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">USCIS Form I-907 page</a>.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">What if USCIS misses the 15 business days?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>If USCIS does not take the required qualifying action within the applicable premium processing timeframe, it generally refunds the premium processing fee while continuing to process the petition. However, the refund does not mean that your underlying H-1B transfer will be approved.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Under 8 CFR § 106.4, USCIS must refund the fee when it misses the applicable deadline, subject to specified exceptions, and the case continues on an expedited basis. Cases opened for fraud investigation follow different rules. Have your employer confirm why the deadline passed before counting on the refund.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Requests for evidence on H1B transfers</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>A request for evidence stops the premium processing clock, and a new 15-business-day period starts when USCIS receives the employer's response.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>An RFE means USCIS needs additional information before making a decision. It does not automatically mean your H-1B transfer will be denied.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Common RFE topics include:</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Common RFE topic</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>How to prevent it</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Specialty occupation</td><td class="p-3 border-b border-gray-200">Provide detailed job duties and qualification requirements</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Maintenance of status</td><td class="p-3 border-b border-gray-200">Submit relevant I-94 records and status documents</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Employer-employee relationship</td><td class="p-3 border-b border-gray-200">Provide evidence of employer control and supervision</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Third-party worksite</td><td class="p-3 border-b border-gray-200">Include client contracts and worksite details</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Wage level</td><td class="p-3 border-b border-gray-200">Provide accurate salary and position information</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Missing documents</td><td class="p-3 border-b border-gray-200">Review the filing checklist before submission</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>The employer should respond quickly and completely. The clock only restarts when USCIS receives the response, not when the employer begins preparing it.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>A complete response can help avoid additional requests, although USCIS may still issue another RFE or deny the petition.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Is premium processing ever suspended?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Yes, though not right now. USCIS has suspended H-1B premium processing twice in the past decade to manage backlogs. As of December 2026, no suspension is in effect for H-1B petitions.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Previous examples include:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>2015:</strong> USCIS temporarily suspended premium processing for certain H-1B extension-of-stay petitions from May 26 through July 27, 2015.</li>
+<li><strong>2017:</strong> USCIS suspended premium processing for all H-1B petitions beginning April 3, 2017. It resumed the service in phases, with all remaining H-1B categories restored by October 2017.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>These suspensions were introduced to manage application volumes and processing backlogs.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>To check whether premium processing is available:</p>
+<ol style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Visit the <a href="https://www.uscis.gov/forms/all-forms/how-do-i-request-premium-processing" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">USCIS Premium Processing page</a>.</li>
+<li>Review the eligible classifications.</li>
+<li>Check the USCIS Newsroom and Alerts sections for temporary restrictions.</li>
+<li>Confirm availability before submitting Form I-907.</li>
+</ol>
+<p style='margin-bottom:12px; line-height:1.7;'>Check the alerts page on the day you file. Suspensions have been announced with little notice before.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Changing jobs on an H-1B? Find your next role faster</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Premium processing speeds up immigration paperwork, but finding the right employer and securing a suitable job can take much longer. Each application also needs a resume tailored to the specific position.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The FlashFire AI job application platform finds matching roles, tailors your resume with the ATS keywords each posting calls for, submits applications, and keeps everything visible in one <a href="https://www.flashfirejobs.com/job-tracker" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">job tracker</a>. That leaves your time for the parts that actually need you, like interviews and conversations with prospective sponsors.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Run your resume through the <a href="https://www.flashfirejobs.com/resume-optimizer" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">resume optimizer</a> first, or <a href="https://www.flashfirejobs.com/pricing" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">see plans and pricing</a> to get started.</p>
+<p style='margin-bottom:12px; line-height:1.7;'><em>FlashFire does not file immigration petitions, sponsor visas, or provide legal advice. We do not guarantee interviews or job offers.</em></p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Frequently asked questions</h2>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What is the current H1B transfer premium processing time?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>The current H1B transfer premium processing time is 15 business days. USCIS must take qualifying action within this period after receiving a properly completed Form I-907 and the required fee. An RFE or NOID pauses the clock until USCIS receives the response.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Is H1B premium processing 15 calendar days or business days?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>H-1B premium processing currently takes 15 business days, not 15 calendar days. Weekends and federally observed holidays are excluded. This means the actual waiting period is generally around three calendar weeks, assuming USCIS does not issue an RFE or NOID.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">When does the premium processing clock start?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>The premium processing clock starts when USCIS receives a properly completed Form I-907 at the correct filing address with the required fee. If the employer files Form I-907 separately for a pending transfer, the clock starts when USCIS receives that request.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Does an RFE stop the premium processing clock?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Yes. When USCIS issues a request for evidence, the premium processing clock stops. A new 15-business-day period begins when USCIS receives the employer's response. The additional waiting time depends on how quickly the employer prepares and submits the requested evidence.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How much is H1B transfer premium processing in 2026?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>The H-1B premium processing fee is $2,965 as of December 1, 2026. This fee is separate from the regular Form I-129 filing fees and other applicable charges. Always check the current USCIS fee schedule before submitting Form I-907.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Can I upgrade my H1B transfer to premium processing later?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Yes. Your employer can upgrade a pending H-1B transfer by submitting Form I-907, providing the existing receipt information, and paying the required fee. USCIS starts a new 15-business-day processing period when it receives the properly filed premium processing request.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What happens if USCIS doesn't respond in 15 business days?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>If USCIS fails to take qualifying action within the required timeframe, it generally refunds the premium processing fee and continues processing the petition on an expedited basis. The refund does not guarantee approval of the H-1B transfer.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Do I need premium processing to start my new job?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Usually, no. Eligible H-1B workers can generally start working for a new employer once USCIS receives a qualifying, nonfrivolous transfer petition, or on the requested start date, whichever is later. However, your immigration history and status must meet portability requirements.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How long does a regular H1B transfer take?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Regular H-1B transfer processing can take several months, depending on the USCIS workload, service center, and petition category. Check the USCIS Processing Times tool for the latest estimate. Premium processing offers a faster 15-business-day timeframe for qualifying action.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Can my employer make me pay for premium processing?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>It depends on the circumstances. Employers generally cannot require H-1B workers to pay employer business expenses if doing so would reduce their wages below the required wage. Department of Labor guidance specifically addresses premium processing fees as employer business expenses in applicable circumstances. Voluntary payments primarily benefiting the employee may be treated differently.</p>`,
+  },
+  {
+    id: 589,
+    slug: "how-to-get-a-job-after-being-fired",
+    title: "How to get a job after being fired: 9 steps and interview scripts",
+    metaTitle: "How to Get a Job After Being Fired: 9 Steps to Bounce Back",
+    metaDescription: "To get a job after being fired, file for benefits, prepare a short honest answer, line up references and apply fast. See 9 steps and interview scripts now.",
+    excerpt: "To get a job after being fired, start by securing your final pay and benefits and filing for unemployment if you are eligible. Prepare a short, honest explanation of what happened, line up references from earlier roles, and ask your network for referrals. Then apply steadily. Most people who are fired are working again within months.",
+    date: "Dec 4, 2026",
+    lastUpdated: "Dec 4, 2026",
+    readTime: "26 min",
+    category: "Job Search",
+    tags: ["Job Search", "Fired", "Job Loss", "Career Recovery", "Career Tips"],
+    author: {
+      name: "Riya Sharma",
+      bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
+    },
+    image: "/images/blog/how-to-get-a-job-after-being-fired.webp",
+    categoryColor: "bg-green-100 text-green-600",
+    content: `<p style='margin-bottom:12px; line-height:1.7;'>To get a job after being fired, start by securing your final pay and benefits and filing for unemployment if you are eligible. Prepare a short, honest explanation of what happened, line up references from earlier roles, and ask your network for referrals. Then apply steadily. Most people who are fired are working again within months.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">What to do in the first 72 hours after being fired</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Before you start applying, lock down your final pay, benefits, and exit terms. These are the things that are hardest to fix once you have signed or walked out the door. The next three days are better spent on paperwork than on applications.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Task</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Why it matters</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Confirm final pay and unused PTO rules</td><td class="p-3 border-b border-gray-200">Check when your last paycheck will arrive and whether unused vacation time must be paid under your state's laws or company policy.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Ask about health coverage and COBRA</td><td class="p-3 border-b border-gray-200">Understand when your employer-sponsored insurance ends and whether you can continue coverage.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Review any severance offer before signing</td><td class="p-3 border-b border-gray-200">Check payment terms, benefits, confidentiality clauses, and any release of legal claims.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Ask what the company will tell reference checkers</td><td class="p-3 border-b border-gray-200">Find out whether HR confirms only your employment dates and job title or shares additional information.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Get copies of performance reviews you are entitled to</td><td class="p-3 border-b border-gray-200">Keep permitted records that help you understand your employment history and document your achievements.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">File for unemployment</td><td class="p-3 border-b border-gray-200">Apply promptly if you may qualify. Being fired does not automatically make you ineligible.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Update LinkedIn quietly</td><td class="p-3 border-b border-gray-200">Adjust your employment dates and profile without feeling pressured to announce your termination.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Take a day to reset</td><td class="p-3 border-b border-gray-200">Give yourself time to process what happened before making important career decisions.</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>Under federal law, employers generally do not have to provide a final paycheck immediately, although some states require faster payment. COBRA may allow eligible employees to continue their health coverage, generally for up to 18 months, but they usually pay the full premium. You generally have 60 days to elect coverage after the applicable notice or coverage-loss date.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Check the <a href="https://www.dol.gov/general/topic/wages/lastpaycheck" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">U.S. Department of Labor's final paycheck guidance</a> and <a href="https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-health-coverage-workers" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">COBRA information</a>.</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>State rules on final pay and severance vary, so check your state labor department.</strong></p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Can you get a job after being fired?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Yes. Most people who are fired find new work, and learning how to find a job after being fired is mostly about handling one question well. A termination does not disqualify you from anything. What matters is whether you can explain it briefly, show what changed, and then get the conversation back to the role you are applying for. How you frame it depends on the kind of exit you had.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Type of exit</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>How it affects your search</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>How to describe it</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Laid off</td><td class="p-3 border-b border-gray-200">Usually easier to explain because the decision was based on business needs rather than individual performance.</td><td class="p-3 border-b border-gray-200">"My position was eliminated during a company restructuring."</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Fired for performance</td><td class="p-3 border-b border-gray-200">Employers may ask about your results, responsibilities, and ability to meet expectations.</td><td class="p-3 border-b border-gray-200">"I wasn't meeting all the expectations of the role, and I've worked on improving those areas."</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Fired for poor fit</td><td class="p-3 border-b border-gray-200">You may need to explain why the responsibilities or working environment were not a good match.</td><td class="p-3 border-b border-gray-200">"The position wasn't the right fit for my strengths, and I've become clearer about the roles where I can contribute."</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Fired for misconduct or a policy violation</td><td class="p-3 border-b border-gray-200">Employers may have additional concerns depending on the seriousness of the incident and the role.</td><td class="p-3 border-b border-gray-200">Give an accurate, brief explanation, acknowledge your responsibility where appropriate, and explain what has changed.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Resigned in lieu of termination</td><td class="p-3 border-b border-gray-200">Your employer may still describe the separation differently, depending on its records and policies.</td><td class="p-3 border-b border-gray-200">"I left the position after discussing the circumstances with my employer."</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>You do not owe an interviewer every detail. You do owe them an accurate label: never call a firing a layoff or a restructuring. That is the one misstep that turns a survivable answer into a credibility problem.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The goal is to provide an honest explanation without allowing the conversation to become entirely about your previous employer.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How to get a job after being fired: 9 steps</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Getting another job after termination requires a structured approach. These nine steps can help you rebuild confidence, strengthen your application, and improve your chances of finding a suitable opportunity.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">1. Take a short reset before you apply</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Take a little time to process the experience, but set a specific date to restart your job search.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Applying in the first week while you are still angry tends to show, in cover letters and in phone screens. Give yourself a few days before you start.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Think about what happened, identify what you could improve, and decide what kind of workplace you want next.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Ask yourself:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>What expectations did I struggle to meet?</li>
+<li>Were the responsibilities different from what I expected?</li>
+<li>Did I receive enough training and feedback?</li>
+<li>What skills should I strengthen before my next role?</li>
+<li>What kind of management style helps me perform well?</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>Write down your answers and set a realistic date to begin applying.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>A short reset can help you return to the job market with a clearer direction rather than making decisions out of frustration.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">2. Find out what your former employer will say</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Contact HR to understand what employment information your former company shares during reference checks.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Many employers limit verification to employment dates and job title. That is a company policy, not a legal requirement, and plenty of employers share more. Find out which kind yours is before an interviewer does.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Send HR a polite email asking:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>What information does the company disclose during employment verification?</li>
+<li>Does the company confirm the reason for separation?</li>
+<li>Can a former manager provide a professional reference?</li>
+<li>Is there a written reference or employment verification policy?</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>You can also ask whether the company would agree to a neutral or mutually agreed reference statement.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Harvard Business Review's <a href="https://hbr.org/2017/12/how-toapplyfor-a-new-job-after-youve-been-fired" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">guidance on applying for a new job after being fired</a> emphasizes preparing for questions about your previous role rather than avoiding the subject.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Knowing what your former employer may disclose helps you prepare consistent answers before interviews begin.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">3. Negotiate your exit terms if you can</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>If your termination is recent, discuss whether your employer is willing to negotiate certain separation terms.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Depending on the circumstances, you may be able to negotiate:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>An agreed reference statement:</strong> Ask whether HR can confirm your employment history without providing unnecessary negative commentary.</li>
+<li><strong>Resignation in lieu of termination:</strong> In some situations, an employer may agree to record a voluntary resignation instead. Understand that this does not automatically change unemployment eligibility or other legal consequences.</li>
+<li><strong>Severance terms:</strong> Review the amount, payment schedule, benefit continuation, and any restrictions included in the agreement.</li>
+<li><strong>Employment records:</strong> Request copies of documents you are legally entitled to receive.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>None of this is something your employer has to agree to. A calm, specific conversation while the separation is still being processed is how people get it anyway, and the window closes fast.</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Speak to an employment lawyer before signing a severance agreement</strong>, especially if it includes a release of claims, restrictive covenants, or other terms you do not understand.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">4. File for unemployment benefits</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Apply for unemployment benefits even if you were fired, because eligibility depends on your state's rules and the circumstances of your termination.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>A common misconception is that only people who lose their jobs through layoffs can receive unemployment benefits. That is not necessarily true.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>State agencies generally distinguish between termination for performance-related reasons and disqualifying misconduct. For example, an employee who struggled to meet performance expectations may still qualify, while someone discharged for certain intentional workplace misconduct may be denied.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The U.S. Department of Labor explains that each state determines individual eligibility under its unemployment insurance program.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Filing takes about an hour:</p>
+<ol style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Find your state's unemployment insurance website.</li>
+<li>Review the eligibility requirements.</li>
+<li>Gather your employment dates, wage information, and termination details.</li>
+<li>Submit your application.</li>
+<li>Respond to requests for additional information.</li>
+<li>Continue meeting your state's work-search and reporting requirements.</li>
+</ol>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">5. Write your 30-second story</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Prepare a short explanation of your termination before speaking with recruiters or hiring managers.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>You should be able to explain what happened without sounding defensive, blaming your former manager, or sharing unnecessary details.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Use this formula:</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Fact + ownership + lesson + pivot to the new role</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'>For example:</p>
+<p style='margin-bottom:12px; line-height:1.7;'>"My previous role ended because I wasn't meeting some of the performance expectations. I took that experience seriously and worked on improving my planning and communication skills. I'm now looking for a position where I can apply my experience and contribute effectively."</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Say it out loud until it stops sounding rehearsed, which usually takes more repetitions than people expect. Recording yourself or running it past an <a href="https://www.flashfirejobs.com/interview-buddy" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">interview buddy</a> is faster than discovering the stiff version in a real screen. Situation-specific scripts are in the next section.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">6. Update your resume</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Update your resume to highlight your skills, measurable achievements, and experience rather than focusing on why your previous job ended.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>You do not need to mention that you were fired on your resume. Include your job title, employer, employment dates, and relevant accomplishments as you normally would.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Keep dates accurate, lead with measurable achievements, match your skills to each job description, and leave the reason for leaving off the page entirely. A short gap needs no explanation on the resume itself, though you should have one ready if an interviewer asks.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>If rewriting bullets from scratch is the part that stalls you, a <a href="https://www.flashfirejobs.com/resume-bullet-generator" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">resume bullet generator</a> will give you drafts to edit down.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">7. Line up the right references</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Choose professional references who can speak positively and accurately about your abilities.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>If your most recent manager is unlikely to provide a supportive reference, you can approach people from previous roles.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Consider contacting:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Former managers from earlier positions.</li>
+<li>Colleagues who worked closely with you.</li>
+<li>Clients or customers who can discuss your work.</li>
+<li>Project leaders who supervised your contributions.</li>
+<li>Mentors who understand your professional strengths.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>Ask permission before sharing anyone's contact information.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>You can say:</p>
+<p style='margin-bottom:12px; line-height:1.7;'>"Hi, I'm exploring new opportunities and wanted to ask whether you'd be comfortable serving as a professional reference. I enjoyed working with you and believe you could speak to my skills and contributions."</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Choose references who can discuss specific achievements rather than simply confirming that you worked together.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">8. Network for referrals first</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Reach out to former colleagues, professional contacts, alumni, and industry connections before relying entirely on online applications.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>A referral can help you reach someone who understands your experience beyond what appears on your resume. It may also give you an opportunity to discuss your qualifications before questions about your previous employment arise.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Try these approaches:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Contact former colleagues through LinkedIn.</li>
+<li>Reconnect with people from previous projects.</li>
+<li>Join professional groups related to your industry.</li>
+<li>Attend networking events and virtual career sessions.</li>
+<li>Ask trusted contacts whether their companies are hiring.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>Keep your message simple:</p>
+<p style='margin-bottom:12px; line-height:1.7;'>"Hi, I'm currently exploring opportunities in [industry or role]. I'm particularly interested in positions involving [relevant skills]. If you hear about a suitable opening, I'd appreciate it if you could share it with me."</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Avoid making your termination the main subject of every networking conversation. Focus on your experience, career direction, and the value you can bring to a new team.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">9. Apply steadily and consider bridge roles</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Create a consistent application routine instead of applying randomly whenever you feel motivated.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Start by identifying roles that match your skills and experience. A <a href="https://www.flashfirejobs.com/salary-estimator" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">salary estimator</a> helps you set a range you can state confidently, which matters more than usual after a firing, when the instinct is to undersell yourself. Then tailor your resume to each posting rather than sending the same file everywhere.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>If finding a full-time position takes longer than expected, consider temporary alternatives.</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Contract work:</strong> Helps you continue building professional experience.</li>
+<li><strong>Temporary positions:</strong> Can provide income while you search for permanent employment.</li>
+<li><strong>Part-time jobs:</strong> Offer flexibility and help you rebuild your work routine.</li>
+<li><strong>Freelance projects:</strong> Allow you to demonstrate current skills and build a portfolio.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>A bridge role is not a step down from your career goals. It keeps income coming in, fills the gap on your resume with something real, and removes the desperation that interviewers can hear. Our guide to getting a part-time job covers where to look.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How to answer "Why did you leave your last job?" after being fired</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Answer in two or three sentences: state the fact briefly, take responsibility without over-explaining, and move to what you learned and why you fit the new role.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Hiring managers may ask why you left your previous position to understand your employment history, professional judgment, and ability to handle challenges.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Your answer should follow this structure:</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Fact + ownership + lesson + pivot to the new role</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'>Here are five original interview scripts for different situations.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Five interview scripts for explaining why you were fired</h3>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>1. Fired for performance</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'>"I was let go because I wasn't meeting some of the performance expectations for the position. I recognize that there were areas where I needed to improve, particularly around prioritization and time management. I've worked on those skills, and I'm confident I can bring a more organized approach to this role."</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>2. Poor fit with the role</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'>"The position turned out to be different from what I initially expected, and my strengths weren't fully aligned with its requirements. The experience helped me understand the type of responsibilities where I perform best. This opportunity interests me because it better matches my experience in [relevant skill or area]."</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>3. Conflict with a manager</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'>"My previous role ended after some differences in working styles with my manager. Looking back, I could have communicated my concerns more effectively. I've learned to address disagreements earlier and focus on finding practical solutions."</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>4. Minor policy violation</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'>"My employment ended following a policy violation. I understand why workplace policies matter, and I take responsibility for my actions. I've learned from the situation and made sure I understand the expectations before moving forward."</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>5. Attendance issues</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'>"My previous employer ended my employment because of attendance concerns. I understand that consistent attendance is important to team performance. I've addressed the circumstances that contributed to the issue and am prepared to meet the expectations of my next role."</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Only use a script that accurately reflects your circumstances. Do not claim to have corrected an issue if it remains unresolved.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What not to say vs. what to say instead</h3>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What not to say</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Say this instead</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">"My boss was terrible and never appreciated my work."</td><td class="p-3 border-b border-gray-200">"We had different expectations, and I learned the importance of discussing concerns early."</td></tr>
+<tr><td class="p-3 border-b border-gray-200">"I was fired because I couldn't do anything right."</td><td class="p-3 border-b border-gray-200">"I struggled with certain performance expectations, but I understand where I needed to improve."</td></tr>
+<tr><td class="p-3 border-b border-gray-200">"The company had no idea what it was doing."</td><td class="p-3 border-b border-gray-200">"The role wasn't the right fit for my strengths and working style."</td></tr>
+<tr><td class="p-3 border-b border-gray-200">"It was just a small mistake, and they overreacted."</td><td class="p-3 border-b border-gray-200">"My employment ended following a policy issue. I understand the importance of following workplace expectations."</td></tr>
+<tr><td class="p-3 border-b border-gray-200">"I kept missing work because I had too much going on."</td><td class="p-3 border-b border-gray-200">"My previous employer had concerns about my attendance, and I've taken steps to address them."</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>Practice your response before interviews so you do not become defensive when the question comes up.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The firing question usually lands in the first screening call, not the final round. Our guide to <a href="https://www.flashfirejobs.com/blog/phone-screen-interview-questions" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">phone screen interview questions</a> covers what else comes up there.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">"Have you ever been fired?" on job applications</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Answer honestly if an application asks directly whether you have ever been fired. A lie that surfaces later can cost you the offer, or the job after you have started.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Applications word this differently. Some ask about termination outright, some only want dates and work history, and the wording decides what you owe them:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>If there is a yes/no question:</strong> Answer truthfully. Do not select "No" if the question clearly includes your previous termination.</li>
+<li><strong>If there is a short text box:</strong> Provide a brief explanation without discussing every detail. For example, "My previous employment ended because I did not meet certain performance expectations. I learned from the experience and have worked to improve in those areas."</li>
+<li><strong>If "Will discuss in interview" is an option:</strong> You can use it when the application permits that response and you are prepared to explain the circumstances later.</li>
+<li><strong>If the application does not ask:</strong> You generally do not need to volunteer the information.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>Most importantly, keep your answers consistent. If you explain your termination differently in an application, phone screen, and final interview, employers may question your credibility.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Should you mention being fired in your cover letter?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Usually, no. Save the explanation for an interview unless the application specifically asks you to address your termination.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Your cover letter should focus on why you are interested in the position and how your experience matches the employer's requirements.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Use the limited space to highlight:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Relevant professional experience.</li>
+<li>Skills that match the job description.</li>
+<li>Specific accomplishments.</li>
+<li>Your interest in the company.</li>
+<li>The value you can bring to the position.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>If the employer specifically requests an explanation of your previous termination, answer briefly and professionally.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Avoid turning your cover letter into an apology. Your application should demonstrate why you are qualified for the next opportunity.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">What background checks and references may reveal</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Most background checks verify employment dates and job titles, but what a former employer shares depends on its policies and applicable state laws.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>A new employer may conduct different types of screening depending on the position, industry, and responsibilities.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Check type</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What it may show</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What to do</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Employment verification</td><td class="p-3 border-b border-gray-200">Previous employer, job title, and employment dates. Some employers may also confirm additional separation information.</td><td class="p-3 border-b border-gray-200">Provide accurate employment details and prepare an honest explanation.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Reference calls</td><td class="p-3 border-b border-gray-200">Feedback about your responsibilities, performance, reliability, and professional behavior.</td><td class="p-3 border-b border-gray-200">Choose references who can speak positively about your work.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Criminal record</td><td class="p-3 border-b border-gray-200">Relevant criminal records, depending on the screening process and applicable laws.</td><td class="p-3 border-b border-gray-200">Review the information for accuracy and understand your rights.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Credit check</td><td class="p-3 border-b border-gray-200">Credit history for certain positions where permitted by law.</td><td class="p-3 border-b border-gray-200">Understand what information may be requested and review any report for errors.</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>Being fired does not automatically appear as a separate entry in every background check. Employment verification and reference checks are different processes, and employers do not all share the same information.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>There are also important legal protections.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Under the Fair Credit Reporting Act (FCRA), when an employer uses a third-party background reporting company and considers rejecting you based on its report, it generally must provide a copy of the report and a summary of your rights before taking adverse action. You have an opportunity to review and dispute inaccurate information.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>See the <a href="https://www.ftc.gov/business-guidance/resources/background-checks-what-employers-need-know" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">FTC's background check guidance</a>.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>State laws can also affect employment records and disclosures. For example:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>California:</strong> Eligible current and former employees generally have the right to inspect and obtain copies of personnel records relating to performance or grievances. Employers generally must respond within 30 calendar days of a written request.</li>
+<li><strong>Texas:</strong> Employers may disclose truthful information about a former employee's job performance to prospective employers under Texas Labor Code Chapter 103, subject to the law's conditions and protections.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>Two states, two different frameworks. Look up your own before you assume anything about what your former employer can or will say.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How to handle being fired on your resume</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>List your previous job like any other position, with your employment dates, title, and achievements. Do not write the reason you left.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>A termination does not mean you must remove the experience from your professional history.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Use these guidelines when updating your resume:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Use accurate dates:</strong> Months and years are generally more transparent than listing years alone. Follow any specific employment-history requirements in the application.</li>
+<li><strong>Do not automatically remove a short job:</strong> If the position adds relevant experience, consider including it. However, you can leave less relevant short-term work off a targeted resume when a complete employment history is not requested.</li>
+<li><strong>Address employment gaps:</strong> You do not need to explain every gap on your resume. If you completed freelance projects, training, certifications, or other relevant activities, include them where appropriate.</li>
+<li><strong>Focus on achievements:</strong> Highlight projects, responsibilities, measurable results, and transferable skills.</li>
+<li><strong>Keep formatting simple:</strong> Use standard headings, readable fonts, and relevant keywords to support ATS compatibility.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>Your resume should help recruiters understand what you can contribute, not make them focus on your previous termination.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Read our guide on <a href="https://www.flashfirejobs.com/en-us/blog/check-if-resume-is-ats-friendly" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">how to check if your resume is ATS-friendly</a> for more practical tips.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Fired for performance vs. misconduct: what changes?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Being fired for performance and being terminated for misconduct can have different consequences for unemployment eligibility, references, and future hiring.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Understanding the distinction helps you prepare a more accurate explanation.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Topic</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Fired for performance</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Fired for misconduct</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Unemployment eligibility</td><td class="p-3 border-b border-gray-200">You may qualify if you were unable to meet expectations but did not engage in disqualifying misconduct.</td><td class="p-3 border-b border-gray-200">Benefits may be denied for certain work-related misconduct, depending on state law.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">References</td><td class="p-3 border-b border-gray-200">Employers may discuss performance under their applicable policies and laws.</td><td class="p-3 border-b border-gray-200">Employers may disclose relevant policy violations where permitted.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">How to explain it</td><td class="p-3 border-b border-gray-200">Discuss the expectations you struggled with and what you learned.</td><td class="p-3 border-b border-gray-200">Be factual, accept appropriate responsibility, and explain what has changed.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Background check risk</td><td class="p-3 border-b border-gray-200">Employment verification may confirm your previous job and dates.</td><td class="p-3 border-b border-gray-200">Criminal records may be relevant if the incident involved criminal charges or convictions.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">How long it affects your search</td><td class="p-3 border-b border-gray-200">There is no fixed period. Your explanation, references, and subsequent experience can influence hiring decisions.</td><td class="p-3 border-b border-gray-200">There is no universal time limit. The seriousness and relevance of the incident may matter to future employers.</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>Misconduct in this context is not a criminal term. It covers workplace policy violations with no connection to criminal law, which is why a misconduct firing does not necessarily show up on a background check. Poor performance, meanwhile, rarely disqualifies you from unemployment on its own.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How to get a job after being fired: what Reddit says</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Common themes on Reddit include keeping the explanation short, finding references from other roles, and recognizing that people can find new employment within weeks or months of termination.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Discussions in career communities provide useful first-hand experiences, although they are anecdotes rather than representative employment statistics.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Here are a few examples:</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Theme</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What people report</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Finding work quickly</td><td class="p-3 border-b border-gray-200">In an August 17, 2023, discussion in r/jobs, one person reported finding another job about a month after being fired, while others described searches lasting several months.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Rebuilding confidence</td><td class="p-3 border-b border-gray-200">In a January 22, 2026, r/careerguidance discussion, a recently fired worker described feeling overwhelmed and worried about losing employment benefits.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Using a structured routine</td><td class="p-3 border-b border-gray-200">In a March 18, 2026, discussion, a commenter described setting daily application and networking hours to maintain momentum during unemployment.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Finding opportunities through connections</td><td class="p-3 border-b border-gray-200">In the August 2023 discussion, a commenter mentioned using LinkedIn recruiters and recruiting agencies to explore new positions.</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>You can explore these conversations:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><a href="https://www.reddit.com/r/jobs/comments/17q9koy/how_long_were_you_unemployed/" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">How long were you unemployed after being fired? – r/jobs, November 8, 2023</a></li>
+<li><a href="https://www.reddit.com/r/jobs/comments/17q9koy/how_long_were_you_unemployed/" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">Got fired today... What next? – r/careerguidance, January 22, 2026</a></li>
+<li><a href="https://www.reddit.com/r/careerguidance/comments/1rww5sh/got_fired_what_next/" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">Got fired, what next? – r/careerguidance, March 18, 2026</a></li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>The broader takeaway is that there is no single timeline for finding another job. Your industry, experience, location, financial situation, and application strategy all influence the process.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Treat these as company, not as data. Useful for calibrating what is normal, not for deciding what to file or sign.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Common mistakes after being fired</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Avoid these mistakes because they can make an already difficult job search more challenging.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Mistake</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Fix</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Badmouthing your old employer</td><td class="p-3 border-b border-gray-200">Keep explanations professional and focus on your experience and lessons learned.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Lying about the reason for termination</td><td class="p-3 border-b border-gray-200">Give an honest, concise explanation that matches your employment history.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Waiting months to start searching</td><td class="p-3 border-b border-gray-200">Take a short break, then establish a realistic job-search schedule.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Applying to every available position</td><td class="p-3 border-b border-gray-200">Prioritize roles that match your skills, experience, and career goals.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Posting angrily about your former employer online</td><td class="p-3 border-b border-gray-200">Keep your professional profiles positive and avoid emotional public comments.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Signing severance without reading it</td><td class="p-3 border-b border-gray-200">Review the terms carefully and consult an employment lawyer if necessary.</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>One termination does not have to define your professional reputation. How you respond, communicate, and prepare for your next opportunity matters.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Was your firing illegal?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>If you believe you were fired because of discrimination, retaliation, or another unlawful reason, you may have legal options with strict filing deadlines.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>In the United States, employers generally cannot terminate employees for unlawful discriminatory reasons or certain legally protected activities.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Possible warning signs include:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Discrimination:</strong> You were terminated because of a protected characteristic, such as race, religion, sex, national origin, age, or disability.</li>
+<li><strong>Retaliation:</strong> You were fired after reporting discrimination, participating in an investigation, or exercising another legally protected right.</li>
+<li><strong>Protected leave:</strong> Your termination may be connected to taking legally protected leave, such as qualifying leave under the Family and Medical Leave Act.</li>
+<li><strong>Whistleblowing:</strong> You experienced termination after reporting certain unlawful activities or workplace violations protected by applicable whistleblower laws.</li>
+</ul>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How long do you have to file an EEOC complaint?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>For many federal employment discrimination claims, the Equal Employment Opportunity Commission (EEOC) requires a charge to be filed within:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>180 calendar days:</strong> The general filing deadline.</li>
+<li><strong>300 calendar days:</strong> When a qualifying state or local agency enforces a law prohibiting discrimination on the same basis.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>Different rules apply to certain claims, including age discrimination and federal employment. Federal employees generally have a separate process and usually must contact an EEO counselor within 45 days.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Visit the <a href="https://www.eeoc.gov/how-file-charge-employment-discrimination" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">EEOC's official filing guidance</a> to understand the applicable deadlines.</p>
+<p style='margin-bottom:12px; line-height:1.7;'><em>Do not wait until your job search is over to investigate a possible legal claim. This article is not legal advice; speak to an employment lawyer about your circumstances.</em></p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Look after yourself during the search</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>A job search after a firing takes longer than most people budget for, and the hardest part is usually keeping a routine when nothing external requires one. A few things that help:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Maintain a daily routine:</strong> Set regular hours for applications, networking, and interview preparation.</li>
+<li><strong>Set small weekly goals:</strong> Focus on achievable targets rather than measuring success only by job offers.</li>
+<li><strong>Stay connected:</strong> Spend time with friends, family, former colleagues, and supportive professional contacts.</li>
+<li><strong>Use available support:</strong> Check whether you still have access to an Employee Assistance Program (EAP) or other support services.</li>
+<li><strong>Celebrate progress:</strong> Recognize improvements in your resume, interview skills, and networking efforts.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>You do not have to figure out your entire career immediately. Focus on the next practical step and build momentum gradually.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Get back to work faster with FlashFire</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Momentum is what carries you through this, but tailoring applications by hand every day eats the hours you would rather spend on networking and interview prep. The FlashFire AI job application platform uses <a href="https://www.flashfirejobs.com/ai-job-matching" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">AI job matching</a> to surface relevant roles, tailors your resume with the ATS keywords each posting calls for, and submits and tracks everything from one dashboard.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Run your current resume through the <a href="https://www.flashfirejobs.com/resume-optimizer" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">resume optimizer</a> to see where it stands, or <a href="https://www.flashfirejobs.com/pricing" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">see plans and pricing</a> to get the search running this week.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Frequently asked questions</h2>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How do I get a job after being fired?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Start by understanding your termination, securing your final pay and benefits, and applying for unemployment if eligible. Prepare a short explanation for interviews, update your resume, and contact professional references. Then focus on suitable openings, networking, and consistent applications rather than letting your previous termination define your career.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How do I explain being fired in an interview?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Be honest and keep your explanation brief. State why your employment ended, acknowledge your responsibility where appropriate, and explain what you learned. Then connect your experience to the new position. Avoid blaming your former employer, providing unnecessary personal details, or making excuses.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Will a new employer find out I was fired?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A new employer may discover your termination through employment verification, reference calls, or other permitted screening processes. However, not every employer discloses the reason for separation. Some companies only confirm employment dates and job titles, while others may share additional information under their policies and applicable laws.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Should I lie about being fired?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>No. Lying about your employment history or providing a false reason for leaving can damage your credibility if the information is discovered. Answer direct application questions honestly and prepare a professional explanation. You do not need to volunteer unnecessary details when an employer has not asked about your termination.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Can I get unemployment if I was fired?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Yes, you may qualify for unemployment benefits after being fired. Eligibility depends on your state's laws and the reason for termination. Poor performance does not automatically disqualify you, but certain types of intentional workplace misconduct may affect eligibility. Apply through your state unemployment agency to receive an official determination.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How long does it take to find a job after being fired?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>There is no fixed timeline for finding another job after termination. Some people find employment within a few weeks, while others need several months. Your industry, experience, location, salary expectations, and job-search strategy all influence the process. Networking, relevant applications, and interview preparation can help you move forward.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Should I list a job I was fired from on my resume?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>You can include a job you were fired from just like any other position. List your accurate employment dates, job title, responsibilities, and achievements. You do not need to mention the termination on your resume. However, provide complete employment history if an application specifically requests it.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What can my former employer legally say about me?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>What a former employer can disclose depends on federal and state laws, company policies, and the circumstances. Employers may be able to confirm employment dates, job titles, performance information, and other relevant details. Some states provide legal protections for employers sharing truthful employment information. Check your state's rules before assuming a former employer can only verify dates.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Is it better to resign than be fired?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>It depends on your circumstances and the terms your employer is willing to offer. Resigning may help you avoid a formal termination in certain situations, but it does not automatically improve your unemployment eligibility or eliminate other consequences. Before agreeing to resign, understand the financial, legal, and employment implications.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How do I get a job after being terminated for misconduct?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Start by understanding the reason for termination and addressing the behavior or issue that led to it. Prepare an honest explanation, take responsibility where appropriate, and identify professional references who can speak to your other strengths. Target employers and roles where your experience is relevant, and demonstrate how you have changed since the incident.</p>`,
+  },
+  {
+    id: 588,
+    slug: "h1b-visa-laid-off",
+    title: "H1B visa laid off: your options, timeline and what's changing",
+    metaTitle: "H1B Visa Laid Off? Your Urgent 2026 Survival Plan",
+    metaDescription: "Laid off on H1B visa? You may have up to 60 days to find a new employer, change status or leave. See your options, a day-by-day plan and 2026 rule changes.",
+    excerpt: "If you are on an H1B visa and get laid off, you generally have up to 60 days, or until your I-94 expires if sooner, to find a new employer, change immigration status, or leave the United States. A new employer can file an H-1B transfer, and eligible workers can often start working once USCIS receives the properly filed petition.",
+    date: "Dec 4, 2026",
+    lastUpdated: "Dec 4, 2026",
+    readTime: "18 min",
+    category: "Job Search",
+    tags: ["Job Search", "H-1B Visa", "Layoffs", "Immigration", "Visa Sponsorship"],
+    author: {
+      name: "Riya Sharma",
+      bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
+    },
+    image: "/images/blog/h1b-visa-laid-off.webp",
+    categoryColor: "bg-green-100 text-green-600",
+    content: `<p style='margin-bottom:12px; line-height:1.7;'>If you are on an H1B visa and get laid off, you generally have up to 60 days, or until your I-94 expires if sooner, to find a new employer, change immigration status, or leave the United States. A new employer can file an H-1B transfer, and eligible workers can often start working once USCIS receives the properly filed petition.</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Disclaimer:</strong> This article provides general information, not legal advice. Speak to an immigration attorney as soon as possible after a layoff.</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Status checked December 2026.</strong> The 60-day grace period under 8 CFR 214.1(l)(2) still applies. The DHS proposal to eliminate it is not final. The $100,000 H-1B fee is not being collected under a court order. We re-check all three before every update.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Laid off on H1B: What to do in the first 7 days</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>In the first week, confirm your last day of employment, check your I-94, talk to an immigration attorney, and start your job search.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>An H1B layoff is harder than most because your job and your legal right to stay in the country are the same thing. The first week is when you have the most options, and they narrow from there. Work through this checklist as soon as you have a termination notice.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Task</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Why it matters</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Get your termination date in writing</td><td class="p-3 border-b border-gray-200">Establishes the date used to calculate your grace period.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Download your I-94</td><td class="p-3 border-b border-gray-200">Confirms your authorized period of stay and expiration date.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Collect pay stubs and I-797 notices</td><td class="p-3 border-b border-gray-200">Helps verify employment history and immigration status.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Ask about severance and your last payroll date</td><td class="p-3 border-b border-gray-200">Clarifies your final compensation and employment arrangements.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Speak with an immigration attorney</td><td class="p-3 border-b border-gray-200">Helps identify the safest immigration option for your circumstances.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Check your H-4 family's status</td><td class="p-3 border-b border-gray-200">Your spouse and children's immigration status may also be affected.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Start applying for jobs</td><td class="p-3 border-b border-gray-200">Finding an employer willing to file an H-1B petition takes time.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Contact your professional network</td><td class="p-3 border-b border-gray-200">Referrals can help you reach employers with open positions faster.</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Your first-week priority:</strong> Do not wait until the final weeks of your grace period to start looking for another employer.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">What happens to your H-1B status after a layoff?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Your H-1B status depends on your qualifying employment, but you may receive a discretionary grace period of up to 60 days to take your next immigration step.</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Visa stamp vs. status:</strong> Your H-1B visa stamp allows you to request admission at a U.S. port of entry. Your immigration status is determined by your admission or approved change of status and the applicable authorization. An unexpired visa stamp does not independently authorize you to remain or work after employment ends.</li>
+<li><strong>The 60-day grace period:</strong> Under 8 CFR 214.1(l)(2), you may receive up to 60 consecutive calendar days or until your authorized validity period ends, whichever comes first. It is discretionary and available once during each authorized validity period. You cannot work during this period without separate authorization.</li>
+<li><strong>Employer withdrawal:</strong> Your employer can ask USCIS to withdraw its H-1B petition once your employment ends. Withdrawal closes that petition. It does not close every path available to you.</li>
+<li><strong>2026 DHS proposal:</strong> On September 11, 2026, DHS proposed eliminating the discretionary grace period. The proposal is not final, and the public comment period closed November 10, 2026. The existing rule remains effective.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>Sources: <a href="https://content.govdelivery.com/accounts/USDHSCIS/bulletins/33e5356" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">USCIS termination guidance</a> and <a href="https://www.govinfo.gov/content/pkg/FR-2026-09-11/html/2026-18631.htm" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">Federal Register, September 11, 2026</a>.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Your H1B laid off options</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>After an H-1B layoff, your main options are finding a new H-1B employer, changing to another immigration status, applying for a compelling circumstances EAD if eligible, or leaving the United States.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Option</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What's filed</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Can you work?</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Main consideration</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">H-1B transfer</td><td class="p-3 border-b border-gray-200">New employer files Form I-129</td><td class="p-3 border-b border-gray-200">Often after proper filing under portability rules</td><td class="p-3 border-b border-gray-200">Requires a qualifying employer and petition</td></tr>
+<tr><td class="p-3 border-b border-gray-200">H-4</td><td class="p-3 border-b border-gray-200">Form I-539</td><td class="p-3 border-b border-gray-200">Generally no, unless separately EAD-eligible</td><td class="p-3 border-b border-gray-200">Requires an eligible H-1B spouse</td></tr>
+<tr><td class="p-3 border-b border-gray-200">F-1</td><td class="p-3 border-b border-gray-200">Form I-539 or applicable process</td><td class="p-3 border-b border-gray-200">Only with separate F-1 employment authorization</td><td class="p-3 border-b border-gray-200">Requires a qualifying study program</td></tr>
+<tr><td class="p-3 border-b border-gray-200">B-2</td><td class="p-3 border-b border-gray-200">Form I-539</td><td class="p-3 border-b border-gray-200">No</td><td class="p-3 border-b border-gray-200">Bridge option with approval risks</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Compelling circumstances EAD</td><td class="p-3 border-b border-gray-200">Form I-765</td><td class="p-3 border-b border-gray-200">Yes, after EAD authorization</td><td class="p-3 border-b border-gray-200">Strict eligibility requirements</td></tr>
+<tr><td class="p-3 border-b border-gray-200">O-1 or departure</td><td class="p-3 border-b border-gray-200">Appropriate petition or consular process</td><td class="p-3 border-b border-gray-200">Depends on approval and authorization</td><td class="p-3 border-b border-gray-200">Requires separate eligibility</td></tr>
+</tbody>
+</table>
+</div>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">1. Find a new H-1B employer (transfer)</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>An H-1B transfer is often the most direct option after a layoff because it allows you to continue working in the United States under a new qualifying employer.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Your prospective employer must file Form I-129 with USCIS and meet the applicable Labor Condition Application requirements.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Under H-1B portability rules, eligible workers can generally begin working once USCIS receives a properly filed, nonfrivolous change-of-employer petition, rather than waiting for final approval. Whether you qualify turns on your immigration history, the filing date, and other requirements, so confirm it with an attorney before your start date rather than after.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">2. Change to H-4 as a dependent spouse</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>You may change to H-4 if your spouse maintains qualifying H-1B status and you meet the dependent eligibility requirements.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>H-4 status carries no automatic employment authorization. Certain H-4 spouses can qualify for an EAD where the principal H-1B spouse has an approved I-140 or meets specific AC21 conditions, but that is a separate application with its own timeline.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">3. Change to F-1 student status</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>You can consider changing to F-1 status if you qualify for admission to an eligible academic program. You generally need an accepted school, a valid Form I-20, and the appropriate change-of-status filing or other applicable process.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>F-1 status does not automatically allow unrestricted employment. Work authorization depends on applicable rules, such as CPT or OPT eligibility.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">4. Change to B-2 visitor status (a bridge)</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A B-2 change of status may give you additional time to remain in the United States while exploring your next immigration option.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>You generally file Form I-539 before your applicable grace period expires. However, a pending application does not authorize employment, and approval is not guaranteed.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">5. Apply for a compelling circumstances EAD</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A compelling circumstances EAD may help certain H-1B workers with an approved I-140 continue working temporarily after losing their jobs.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>USCIS generally requires an approved employment-based I-140, qualifying nonimmigrant status or an authorized grace period when filing, an unavailable immigrant visa under the applicable Visa Bulletin, and evidence of compelling circumstances. Approval is discretionary. This is not a general work permit available to everyone who experiences an H-1B layoff.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">6. Other paths, such as O-1, or leaving and returning later</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>If you have an extraordinary ability profile, you may qualify for an O-1 visa. Other immigration categories may also apply depending on your qualifications and circumstances.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Alternatively, you can leave the United States and pursue a new employer-sponsored petition from abroad.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Source: <a href="https://content.govdelivery.com/accounts/USDHSCIS/bulletins/33e5356" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">USCIS options following termination of employment</a>.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Is the B-2 bridge still a safe option?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>A B-2 change of status can buy time, but it carries more risk than it did a year ago. Reports through 2026 describe USCIS officers challenging these applications more often. Four things to weigh:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>How it works:</strong> You file Form I-539 before your applicable grace period expires, requesting a change from H-1B to B-2 status.</li>
+<li><strong>Employment restriction:</strong> You cannot work while in B-2 status, including while your change-of-status application is pending.</li>
+<li><strong>Possible denial:</strong> USCIS may question your purpose of stay, financial support, or maintenance of status.</li>
+<li><strong>Legal uncertainty:</strong> A pending, timely filed, nonfrivolous application can generally provide a period of authorized stay while pending, but it does not mean you have B-2 status or employment authorization.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>In a June 29, 2026, <a href="https://www.forbes.com/sites/stuartanderson/2026/06/29/immigration-officials-make-life-harder-for-laid-off-h-1b-visa-holders/" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">Forbes report</a>, immigration attorney Vic Goel described increased Requests for Evidence (RFEs) and Notices of Intent to Deny (NOIDs) involving B-2 bridge applications. Some notices reportedly questioned whether applicants could interview or seek employment while in visitor status.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Treating B-2 as a safe default is the mistake the reporting points to. It is a calculated risk, and worth taking only with an attorney who has filed these recently.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Getting fired on H1B vs. being laid off</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>For immigration purposes, getting fired and being laid off generally lead to the same grace-period rules and immigration options, although the circumstances can matter in later filings.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Topic</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Laid off</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Fired</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Grace period</td><td class="p-3 border-b border-gray-200">Up to 60 days, subject to discretion</td><td class="p-3 border-b border-gray-200">Up to 60 days, subject to discretion</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Return transportation</td><td class="p-3 border-b border-gray-200">Employer generally must offer reasonable return transportation if it dismisses you</td><td class="p-3 border-b border-gray-200">Generally applies when the employer dismisses you</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Later petitions</td><td class="p-3 border-b border-gray-200">A new employer may file an H-1B petition</td><td class="p-3 border-b border-gray-200">A new employer may file an H-1B petition</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Background questions</td><td class="p-3 border-b border-gray-200">Explain the position elimination accurately</td><td class="p-3 border-b border-gray-200">Explain the termination honestly if asked</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>Being fired rather than laid off does not disqualify you from another H-1B petition. What can affect later filings is the underlying conduct: fraud, employment violations, or immigration compliance problems.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">H1B approved but laid off: What happens?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>An approved H-1B petition does not protect you if the qualifying employment ends, because your ability to maintain H-1B status depends on meeting the applicable employment requirements.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Scenario</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What happens</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What to do</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Cap petition approved, but laid off before the start date</td><td class="p-3 border-b border-gray-200">Your ability to activate H-1B status depends on whether qualifying employment begins and your existing status</td><td class="p-3 border-b border-gray-200">Ask an attorney whether another employer can file a qualifying petition</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Transfer approved, but the new employer withdraws the offer</td><td class="p-3 border-b border-gray-200">You may not have qualifying employment with the new petitioner</td><td class="p-3 border-b border-gray-200">Confirm your current status and remaining authorized stay</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Extension approved, then laid off</td><td class="p-3 border-b border-gray-200">Your approved extension does not guarantee continued status after employment ends</td><td class="p-3 border-b border-gray-200">Calculate your grace period and explore alternatives</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Petition pending at the time of layoff</td><td class="p-3 border-b border-gray-200">The pending petition does not automatically protect you if the underlying job disappears</td><td class="p-3 border-b border-gray-200">Review the filing, withdrawal and employment timeline with an attorney</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>If you were on F-1 status when your cap-subject petition was approved, your cap gap eligibility and work authorization need separate review. The approval on its own does not keep your employment authorization alive once the qualifying job disappears.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">H1B laid off while abroad</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>If you are laid off while outside the United States, you generally cannot use the U.S. grace period as a way to remain in the country because you are already abroad.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>What changes when you are outside the country:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Existing visa stamp:</strong> An unexpired H-1B visa stamp does not guarantee admission after your employment ends. CBP determines admissibility at the port of entry.</li>
+<li><strong>New employer petition:</strong> A prospective employer may file a new H-1B petition for you, subject to applicable eligibility and filing requirements.</li>
+<li><strong>Visa stamping:</strong> If your existing stamp is no longer usable or you need a new one, you may need consular processing. Appointment delays and administrative processing can affect your return date.</li>
+<li><strong>The $100,000 fee:</strong> This fee has been subject to litigation. A federal district court vacated the implementing policy on June 8, 2026, and the First Circuit declined to pause that ruling on July 24, 2026. As of December 1, 2026, the fee is not being collected under the court order, although litigation remains ongoing.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>A September 2026 <a href="https://oiss.yale.edu/news/presidential-proclamation-extends-h-1b-100000-fee-policy-fee-remains-blocked-by-court-order" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">presidential action</a> extended the fee policy through September 21, 2027. The court order blocking collection still stands over it, and the litigation is live, so check both before you book consular travel.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Laid off with a green card in process</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>An H-1B layoff can affect your employment-based green card process differently depending on whether your PERM, I-140, or I-485 has been filed or approved.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Green card stage</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What a layoff means</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Possible next step</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">PERM pending</td><td class="p-3 border-b border-gray-200">The employer-sponsored job opportunity may no longer exist</td><td class="p-3 border-b border-gray-200">Discuss restarting the process with a new employer</td></tr>
+<tr><td class="p-3 border-b border-gray-200">I-140 pending</td><td class="p-3 border-b border-gray-200">The original employer may withdraw the petition</td><td class="p-3 border-b border-gray-200">A new employer may need to begin a new sponsorship process</td></tr>
+<tr><td class="p-3 border-b border-gray-200">I-140 approved under 180 days</td><td class="p-3 border-b border-gray-200">Withdrawal may result in automatic revocation, depending on the circumstances</td><td class="p-3 border-b border-gray-200">Review whether a new I-140 is necessary</td></tr>
+<tr><td class="p-3 border-b border-gray-200">I-140 approved for 180 days or more</td><td class="p-3 border-b border-gray-200">Approval generally remains valid after withdrawal, subject to other revocation grounds</td><td class="p-3 border-b border-gray-200">Retain priority date and seek a new qualifying job offer</td></tr>
+<tr><td class="p-3 border-b border-gray-200">I-485 pending under 180 days</td><td class="p-3 border-b border-gray-200">AC21 portability is generally not available yet</td><td class="p-3 border-b border-gray-200">Review alternative sponsorship options</td></tr>
+<tr><td class="p-3 border-b border-gray-200">I-485 pending for 180 days or more</td><td class="p-3 border-b border-gray-200">You may qualify for AC21 portability</td><td class="p-3 border-b border-gray-200">Move to a same or similar occupational classification and file the appropriate Supplement J</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>Where you sit in this table can change your options entirely, and the 180-day marks are the hinge. Confirm your exact stage with an immigration attorney before you accept a new offer or let a petition be withdrawn.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Source: <a href="https://www.uscis.gov/sites/default/files/document/memos/2017-11-11-PM-602-0152-Guidance-Beneficiary-Standing-Matter-of-V-S-G.pdf" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">USCIS AC21 guidance</a>.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">What your employer must do after an H-1B layoff</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>An employer that ends an H-1B worker's employment has certain legal responsibilities, including offering reasonable return transportation and notifying USCIS about the employment termination.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Your former employer still owes you the following:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Return transportation:</strong> If the employer dismisses you before the end of your authorized H-1B employment, it generally must offer to pay reasonable transportation costs to your last place of foreign residence.</li>
+<li><strong>Petition withdrawal:</strong> The employer should notify USCIS of the termination and request withdrawal of the H-1B petition.</li>
+<li><strong>Final wages:</strong> You must receive wages owed under applicable federal and state employment laws.</li>
+<li><strong>Employer fees:</strong> Certain H-1B petition and labor condition application costs are employer business expenses and cannot simply be shifted to the employee.</li>
+<li><strong>Benching:</strong> While the employment relationship continues, an employer generally cannot stop paying the required H-1B wage just because there is no work. If you were unpaid for weeks before the layoff, raise it with an attorney, because it may be a separate wage claim.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>You can review the <a href="https://www.dol.gov/agencies/whd/fact-sheets/62i-h1b-nonproductive-time" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">DOL H-1B wage requirements</a> and <a href="https://www.uscis.gov/working-in-the-united-states/temporary-workers" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">USCIS employer responsibilities</a>.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Severance, garden leave and your last day</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Your grace period generally starts from your actual employment termination date, which may differ from your last day physically working if you are on paid notice or garden leave.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>If you stop reporting to the office on December 1 but stay on payroll through December 15, your clock may start on the later date. Two weeks matters when you only have sixty days.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Get the official separation date in writing before you sign anything, and confirm with an attorney how it sets your deadline.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">What happens to your H-4 spouse and children?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Your family's H-4 status generally depends on your underlying H-1B status, so their immigration options must be considered alongside yours.</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>H-4 status:</strong> Your spouse and children may also be affected by the principal H-1B worker's employment termination and grace-period timeline.</li>
+<li><strong>H-4 EAD:</strong> An eligible spouse's employment authorization depends on continuing to meet the H-4 EAD requirements. An EAD card in hand does not mean the authorization behind it survives the principal worker losing qualifying status, and the expiration date printed on it is not the answer.</li>
+<li><strong>Independent immigration options:</strong> If your spouse has their own H-1B, F-1, or another qualifying status, they may have an independent path to remain in the United States.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>An immigration attorney should review the family's documents together rather than treating the primary worker's case in isolation.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Practical steps: Money, insurance and benefits</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>An H-1B layoff affects more than your immigration status. You should also prepare financially in case your job search takes longer than expected.</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Health insurance:</strong> Check whether you qualify for COBRA continuation coverage or another available health insurance option. Review premiums and enrollment deadlines.</li>
+<li><strong>Unemployment benefits:</strong> Eligibility for unemployment insurance depends on state law and individual circumstances. H-1B workers should not assume they automatically qualify or are automatically excluded.</li>
+<li><strong>Emergency savings:</strong> Prepare a budget covering rent, utilities, groceries, insurance, and immigration expenses.</li>
+<li><strong>Lease and relocation:</strong> Review your lease termination conditions and estimate moving expenses if you need to leave the United States.</li>
+<li><strong>Travel planning:</strong> Keep your passport, visa documents, I-797 notices, and employment records accessible.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>Runway is leverage. The more months you can cover, the less likely you are to take the first offer that comes with sponsorship attached.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">What people say about H1B layoffs on Reddit</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Common themes in H1B layoffs Reddit discussions include panic during the first week, racing the 60-day clock, uncertainty about B-2 bridge applications, and the importance of starting a job search immediately.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Theme</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What people commonly discuss</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">The 60-day deadline</td><td class="p-3 border-b border-gray-200">Workers worry about finding a sponsor before their grace period expires</td></tr>
+<tr><td class="p-3 border-b border-gray-200">H-1B transfers</td><td class="p-3 border-b border-gray-200">Applicants share experiences with employers, filing timelines, and premium processing</td></tr>
+<tr><td class="p-3 border-b border-gray-200">B-2 bridge</td><td class="p-3 border-b border-gray-200">Discussions highlight uncertainty about pending applications and possible RFEs</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Financial pressure</td><td class="p-3 border-b border-gray-200">Workers discuss severance, insurance, rent, and relocation expenses</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Job referrals</td><td class="p-3 border-b border-gray-200">Many emphasize networking and contacting former colleagues early</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>These are anecdotal accounts, not legal guidance or verified data. Useful for knowing you are not the only one working through this, not for deciding what to file.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How to find a new job fast on an H-1B</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Finding an employer willing to file a transfer is now the whole job search. Six things that shorten it:</p>
+<ol style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Target experienced H-1B employers:</strong> Research the official <a href="https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">USCIS H-1B Employer Data Hub</a> and Department of Labor disclosure data to identify employers with previous H-1B filings. Past sponsorship does not guarantee future sponsorship.</li>
+<li><strong>Ask for referrals first:</strong> Contact former colleagues, managers, recruiters, and professional connections.</li>
+<li><strong>Be transparent about your transfer requirement:</strong> Tell recruiters early that you need an employer willing to file an H-1B change-of-employer petition.</li>
+<li><strong>Discuss premium processing:</strong> Ask whether the employer is willing to use premium processing when appropriate. It can speed up USCIS adjudication but does not guarantee approval.</li>
+<li><strong>Apply in focused daily batches:</strong> Prioritize roles that match your skills, experience, salary expectations, and sponsorship requirements. Volume without targeting burns the clock, so <a href="https://www.flashfirejobs.com/ai-job-matching" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">AI job matching</a> is worth more here than it is in an ordinary search.</li>
+<li><strong>Prepare your documents:</strong> Keep your updated resume, I-797 notices, passport details, pay stubs, and employment history in one folder you can send within the hour. An <a href="https://www.flashfirejobs.com/ai-resume-summary-generator" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">AI resume summary generator</a> will get the top of your resume ready fast, and a <a href="https://www.flashfirejobs.com/job-tracker" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">job tracker</a> keeps your filings and applications on the same timeline as your grace period.</li>
+</ol>
+<p style='margin-bottom:12px; line-height:1.7;'>For additional strategies, read our guide on <a href="https://www.flashfirejobs.com/blog/how-to-get-a-job-faster" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">how to get a job faster</a>.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Laid off on H1B? Move fast with FlashFire</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>After a layoff on H1B, time is the one thing you cannot get more of, and every application still needs a resume tailored to that specific posting. The FlashFire AI job application platform finds matching roles, pushes new openings to you through <a href="https://www.flashfirejobs.com/ai-job-alerts" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">AI job alerts</a>, tailors your resume with the ATS keywords each role calls for, and submits and tracks everything from one dashboard.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Start by running your current resume through the <a href="https://www.flashfirejobs.com/resume-optimizer" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">resume optimizer</a>, or <a href="https://www.flashfirejobs.com/pricing" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">see plans and pricing</a> if you want the full search running by this week.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Frequently asked questions</h2>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What happens if I get laid off on an H1B visa?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>If you get laid off on an H-1B visa, you may receive a discretionary grace period of up to 60 days or until your I-94 expires, whichever comes first. During this period, you can seek a new H-1B employer, apply for another eligible immigration status, or prepare to leave the United States.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How long can I stay in the US after an H1B layoff?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>You can generally remain in the United States for up to 60 days after employment ends, subject to USCIS discretion and your authorized validity period. If your I-94 expires sooner, the shorter period applies. Speak to an immigration attorney to confirm your exact deadline.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Can I change to a B-2 visa after an H1B layoff?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Yes. You may apply for a change from H-1B to B-2 status by filing Form I-539 before your applicable grace period expires. However, approval is not guaranteed, and you cannot work while in B-2 status or while the application is pending.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Is getting fired on H1B different from being laid off?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Generally, no. Both situations can qualify for the same discretionary grace period of up to 60 days. However, the reason for termination may matter in future immigration filings or employment-related disputes.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What if my H1B was approved but I was laid off?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>An approved H-1B petition does not guarantee continued status if the qualifying job ends. Your next steps depend on whether you had started employment, whether you were previously maintaining H-1B status, and whether another employer can file a qualifying petition.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What happens if I'm laid off while outside the US?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>You generally cannot use the domestic 60-day grace period to remain in the United States if you are already abroad. You may need a new employer petition and, depending on your circumstances, a valid visa stamp before returning.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Does an H1B layoff affect my green card?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>It can. The impact depends on whether your PERM, I-140, or I-485 is pending or approved. Certain workers with an approved I-140 or an I-485 pending for at least 180 days may have options to preserve their green card process or change employers.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Does my employer have to pay for my flight home?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Generally, yes, if your H-1B employer dismisses you before your authorized employment period ends. The employer must offer to pay reasonable transportation costs to your last place of foreign residence. This obligation generally does not apply when you voluntarily resign.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Can I get unemployment benefits on an H1B?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Unemployment benefit eligibility depends on the state, your work history, and applicable immigration and employment requirements. H-1B workers should contact their state unemployment agency and an immigration attorney before applying.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What happens to my H-4 spouse if I'm laid off?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Your H-4 spouse's status generally depends on your underlying H-1B status. Your employment termination may affect their ability to remain in the United States and their employment authorization. Your family should review alternative immigration options together.</p>`,
+  },
+  {
+    id: 587,
+    slug: "h1b-cap-gap-extension",
+    title: "H1B Cap Gap extension 2026: New April 1 rule explained",
+    metaTitle: "H1B Cap Gap Extension 2026: New April 1 Rule Explained",
+    metaDescription: "The H1B cap gap extension keeps eligible F-1 status and OPT work permission until April 1 or the H-1B start date. See eligibility, I-9 and travel rules.",
+    excerpt: "The H1B cap gap extension automatically extends an eligible F-1 student's status and, when applicable, OPT or STEM OPT employment authorization while a qualifying cap-subject H-1B change-of-status petition is pending or approved. Under the rule effective January 17, 2025, the extension can last until April 1 of the relevant fiscal year or the approved H-1B start date, whichever comes first.",
+    date: "Dec 4, 2026",
+    lastUpdated: "Dec 4, 2026",
+    readTime: "19 min",
+    category: "Job Search",
+    tags: ["Job Search", "H-1B Visa", "Cap Gap", "Immigration", "F-1 Students"],
+    author: {
+      name: "Riya Sharma",
+      bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
+    },
+    image: "/images/blog/h1b-cap-gap-extension.webp",
+    categoryColor: "bg-green-100 text-green-600",
+    content: `<p style='margin-bottom:12px; line-height:1.7;'>The H1B cap gap extension automatically extends an eligible F-1 student's status and, when applicable, OPT or STEM OPT employment authorization while a qualifying cap-subject H-1B change-of-status petition is pending or approved. Under the rule effective January 17, 2025, the extension can last until April 1 of the relevant fiscal year or the approved H-1B start date, whichever comes first.</p>
+<p style='margin-bottom:12px; line-height:1.7;'><em>Disclaimer: This article provides general information, not legal advice. Consult your school's designated school official (DSO) or an immigration attorney about your individual circumstances.</em></p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">What is the H1B cap gap extension?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>The cap gap extension bridges the gap between the end of your F-1 OPT and the start of your H-1B status, so you do not have to stop working or leave the United States in between, provided you meet the eligibility requirements.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The gap exists because the H-1B fiscal year begins October 1, while an international student's OPT or STEM OPT employment authorization may expire months earlier.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>For example, imagine your OPT EAD expires on June 30, 2026, and your employer files a qualifying H-1B petition requesting an October 1, 2026, start date. Without cap-gap protection, your OPT employment authorization would end before your H-1B status begins.</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Why the gap exists:</strong> Post-completion OPT or STEM OPT may expire before the requested H-1B employment start date.</li>
+<li><strong>Automatic extension:</strong> Eligible students receive the extension under the immigration regulations without filing a separate cap-gap application with USCIS.</li>
+<li><strong>Updated I-20:</strong> Although the extension is automatic, you should request an updated Form I-20 from your DSO showing the cap-gap notation.</li>
+<li><strong>Employment protection:</strong> If your qualifying petition is filed while your OPT or STEM OPT employment authorization is still valid, your employment authorization can continue during the extension.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>USCIS and the Department of Homeland Security's Study in the States guidance both limit the F1 cap gap to students whose employers file a timely H-1B petition requesting a change of status. Plenty of H-1B petitions fall outside it.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">What changed: October 1 became April 1</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Since January 17, 2025, the cap gap runs until April 1 of the fiscal year for which H-1B status is requested, instead of generally ending on September 30, which gives eligible students additional protection when H-1B petitions take longer to process.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Previously the extension generally ended September 30, immediately before the new H-1B fiscal year began on October 1. A student whose petition was still pending on that date could lose the benefit through no fault of their own. The current rule closes that window.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Before vs. after the April 1 rule</h3>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Rule detail</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Previous rule</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Current rule</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Extension end date</td><td class="p-3 border-b border-gray-200">September 30</td><td class="p-3 border-b border-gray-200">April 1 of the relevant fiscal year or approved H-1B start date, whichever comes first</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Applies from</td><td class="p-3 border-b border-gray-200">Earlier cap-gap framework</td><td class="p-3 border-b border-gray-200">January 17, 2025</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Pending H-1B petition</td><td class="p-3 border-b border-gray-200">Extension generally ended September 30</td><td class="p-3 border-b border-gray-200">Eligible status and employment authorization can continue until April 1</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Approved petition with a later start date</td><td class="p-3 border-b border-gray-200">Generally ended September 30</td><td class="p-3 border-b border-gray-200">Ends on the approved petition's validity start date if earlier than April 1</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Example for the FY 2027 H-1B cycle:</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'>Suppose your OPT EAD expires on June 30, 2026. Your employer files a qualifying H-1B change-of-status petition on April 15, 2026, requesting an October 1, 2026, start date.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>If the petition remains pending after October 1, your eligible cap-gap extension can continue until April 1, 2027, unless an earlier terminating event occurs. If USCIS approves the petition with an October 1, 2026, start date, your F-1 status and applicable employment authorization transition to H-1B status on that date instead.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Some university websites still mention September 30 or October 1 as the cap-gap end date. Check when the guidance was last updated and compare it with the current USCIS regulation.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Who is eligible for a cap gap extension?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>You are usually eligible for a cap gap extension if you are maintaining F-1 status on OPT, STEM OPT, or during your applicable post-completion grace period, and a cap-subject employer timely files a qualifying H-1B change-of-status petition on your behalf.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Meeting these conditions is necessary but not sufficient. USCIS still has to receive a properly filed, nonfrivolous petition that satisfies the applicable requirements.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Cap gap eligibility checklist</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Confirm each of these with your DSO and your employer's immigration attorney:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Valid F-1 status:</strong> You must be maintaining F-1 status when your employer files the H-1B petition.</li>
+<li><strong>OPT, STEM OPT, or grace period:</strong> You must be on valid post-completion OPT, STEM OPT, or within the applicable grace period when the qualifying petition is filed.</li>
+<li><strong>Cap-subject H-1B petition:</strong> Your employer must file a petition subject to the annual H-1B numerical cap.</li>
+<li><strong>Change-of-status request:</strong> The petition must request a change from F-1 to H-1B status rather than consular notification.</li>
+<li><strong>Timely filing:</strong> USCIS must receive the petition within the applicable filing period and before your F-1 status or grace period expires.</li>
+<li><strong>October 1 start date:</strong> The petition must request an H-1B employment start date in the fiscal year for which the H-1B status is requested, generally October 1 for a regular cap case.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>Selection in the lottery does not create cap gap eligibility on its own. Your employer has to actually file the qualifying petition, and the April 1 date runs off the fiscal year and the petition's requested start date, not off your registration date.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">OPT cap gap vs. grace period cap gap</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>If your employer files the H-1B petition while you are on OPT or STEM OPT, you may continue working under the extended employment authorization. If the petition is filed during your grace period, your F-1 status can be extended, but your employment authorization cannot be revived.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>This distinction catches people out. An OPT cap gap extension and a grace period cap gap extension look identical on paper, but only one of them lets you keep your job.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>When the petition is filed</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>F-1 status extended?</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Can you work?</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">During valid post-completion OPT</td><td class="p-3 border-b border-gray-200">Yes, if eligible</td><td class="p-3 border-b border-gray-200">Yes, under the cap-gap extension</td></tr>
+<tr><td class="p-3 border-b border-gray-200">During valid STEM OPT</td><td class="p-3 border-b border-gray-200">Yes, if eligible</td><td class="p-3 border-b border-gray-200">Yes, under the cap-gap extension</td></tr>
+<tr><td class="p-3 border-b border-gray-200">During the 60-day grace period</td><td class="p-3 border-b border-gray-200">Yes, if eligible</td><td class="p-3 border-b border-gray-200">No</td></tr>
+<tr><td class="p-3 border-b border-gray-200">After the grace period ends</td><td class="p-3 border-b border-gray-200">Generally no</td><td class="p-3 border-b border-gray-200">No</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Example 1: Petition filed during OPT</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'>Your OPT EAD expires on July 15, 2026. Your employer files a qualifying H-1B petition on April 20, 2026, requesting an October 1 start date.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>If the other eligibility conditions are met, your F-1 status and OPT employment authorization can continue under cap-gap protection.</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Example 2: Petition filed during the grace period</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'>Your OPT expires on July 15, 2026, but your employer files the qualifying petition on August 10, 2026, while you are still within your 60-day grace period.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>You may receive the F-1 status extension, but you cannot work because your OPT employment authorization already expired.</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Example 3: Petition filed after the grace period</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'>If your applicable grace period has already ended before USCIS receives the H-1B petition, you generally cannot qualify for the cap-gap extension through that filing.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Everything turns on one thing: what your status and employment authorization looked like on the day USCIS received the petition.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Cap gap timeline for the current H-1B season</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>The FY 2027 H-1B cap season began with registration in March 2026, followed by petition filing from April 1. Eligible F-1 students whose OPT or applicable grace period expires before their H-1B start date may receive cap-gap protection.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The following dates reflect the FY 2027 cycle, as of November 2026.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Date</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What happens</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">March 4–19, 2026</td><td class="p-3 border-b border-gray-200">Initial H-1B registration period</td></tr>
+<tr><td class="p-3 border-b border-gray-200">By March 31, 2026</td><td class="p-3 border-b border-gray-200">USCIS intended to notify selected registrants</td></tr>
+<tr><td class="p-3 border-b border-gray-200">April 1, 2026</td><td class="p-3 border-b border-gray-200">Earliest date selected employers could file FY 2027 H-1B petitions</td></tr>
+<tr><td class="p-3 border-b border-gray-200">April 1–June 30, 2026</td><td class="p-3 border-b border-gray-200">Initial selection filing period</td></tr>
+<tr><td class="p-3 border-b border-gray-200">April–September 2026</td><td class="p-3 border-b border-gray-200">Cap gap begins for eligible students when their existing F-1 employment authorization or applicable status period expires</td></tr>
+<tr><td class="p-3 border-b border-gray-200">October 1, 2026</td><td class="p-3 border-b border-gray-200">FY 2027 H-1B employment can begin for approved petitions with this start date</td></tr>
+<tr><td class="p-3 border-b border-gray-200">April 1, 2027</td><td class="p-3 border-b border-gray-200">Latest automatic cap-gap extension end date for qualifying FY 2027 petitions, unless an earlier event ends it</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>The registration and petition filing dates come from USCIS announcements. Importantly, April 1 is the earliest petition filing date, not the date every student's cap gap begins.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How to get your cap gap I-20</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>The cap gap extension is automatic, but you should ask your DSO for an updated I-20 showing the extension so you have documentation of your continued F-1 status and, where applicable, employment authorization.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Follow these steps:</p>
+<ol style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Get the H-1B receipt notice:</strong> Ask your employer or immigration attorney for the USCIS Form I-797 receipt notice confirming that the H-1B petition was received.</li>
+<li><strong>Submit your school's cap-gap request:</strong> Complete your university's cap-gap request form and provide the required H-1B receipt notice and supporting documents.</li>
+<li><strong>Wait for your DSO to check SEVIS:</strong> Your DSO reviews your immigration record and verifies the qualifying H-1B filing.</li>
+<li><strong>Receive your updated I-20:</strong> Your school issues an updated Form I-20 with the cap-gap information, including the applicable extension dates.</li>
+<li><strong>Share the updated I-20 with your employer:</strong> Give your employer the updated document to support employment verification and Form I-9 reverification, if applicable.</li>
+</ol>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What if SEVIS does not show the extension?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Contact your DSO right away. They can review your record, route corrections through the appropriate SEVIS channels, and check whether your petition information was entered correctly.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>One thing the updated I-20 is not: approval of your H-1B petition. It documents an automatic extension and nothing more.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Cap gap and Form I-9: what your employer needs </h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Your employer can generally keep you on during the cap gap by updating Form I-9 with acceptable cap gap documentation and recording the applicable employment authorization end date. Bring this section to your HR contact; many have never processed a cap gap I-9 before.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Form I-9 verifies an employee's identity and authorization to work in the United States. An expired OPT EAD does not automatically mean that an employee must stop working if a valid cap-gap employment authorization extension applies.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Documents that typically establish cap-gap work authorization</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Under USCIS employer guidance, the commonly used document combination includes:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>The expired Employment Authorization Document (EAD), Form I-766.</li>
+<li>An updated Form I-20 showing the cap-gap extension and continued employment authorization.</li>
+<li>The H-1B receipt notice, Form I-797, confirming the petition filing.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>USCIS employer guidance also recognizes that an expired EAD and cap-gap I-20 may be sufficient while the receipt notice is not yet available. Employers should check the current M-274 Handbook for Employers and I-9 Central instructions before completing verification.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What is the authorized-until date?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>For an FY 2027 qualifying petition, the cap-gap extension may continue until April 1, 2027, or the approved H-1B start date, whichever comes first.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>However, the actual date recorded for employment verification should reflect the employee's applicable documentation and any earlier termination of the extension.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">When must the employer reverify?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Employers must reverify employment authorization by the applicable expiration date. If the employee receives a new cap-gap I-20 reflecting a continued extension, the employer should review the updated documentation and complete reverification as required.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What if the H-1B petition is denied?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>If USCIS denies, rejects, or revokes the qualifying petition, the cap-gap employment authorization ends. The employer must stop employing the individual under that authorization and update Form I-9 as required.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Once the cap gap benefit terminates, an expired EAD is just an expired EAD. It cannot support continued employment on its own.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">What ends a cap gap extension?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Your cap gap extension ends on April 1, on the approved H-1B start date, or earlier if a qualifying terminating event occurs, such as petition rejection, denial, withdrawal, or revocation.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Event</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What happens to your status and work authorization?</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">H-1B petition approved</td><td class="p-3 border-b border-gray-200">Cap gap ends when H-1B status takes effect, generally October 1 for FY 2027 cases.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">H-1B petition denied</td><td class="p-3 border-b border-gray-200">Cap-gap benefits terminate. You generally receive a 60-day grace period to depart or take another appropriate immigration action, subject to exceptions.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">H-1B petition rejected</td><td class="p-3 border-b border-gray-200">The automatic extension terminates. A rejection may mean the petition was not properly filed.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">H-1B petition withdrawn</td><td class="p-3 border-b border-gray-200">Cap-gap protection terminates when the withdrawal takes effect.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">H-1B petition revoked</td><td class="p-3 border-b border-gray-200">Cap-gap protection terminates. The reason for revocation may affect any available grace period.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">You travel abroad</td><td class="p-3 border-b border-gray-200">A pending change-of-status request is generally considered abandoned.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">You exceed your unemployment limit</td><td class="p-3 border-b border-gray-200">You may fail to maintain F-1 status, affecting your eligibility for cap-gap protection.</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>A qualifying denial, rejection, or revocation generally provides a 60-day grace period running from the notification date. That protection falls away in cases involving status violations, fraud, or misrepresentation, and the period is not identical across every type of termination, so confirm yours with an attorney rather than working from this table alone.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Can you travel during the cap gap?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Travel outside the United States during the cap gap can create serious immigration complications, particularly if your H-1B petition includes a pending change-of-status request.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Talk to your DSO and an immigration attorney before you book anything. Four issues come up most often:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Abandonment of change of status:</strong> If you leave the United States while your change-of-status request is pending, USCIS generally considers that request abandoned. Your employer may still pursue the H-1B petition for consular processing, but the original change-of-status benefit is affected.</li>
+<li><strong>H-1B visa stamping:</strong> If you need to return in H-1B status after your petition is approved, you may need to obtain an H-1B visa stamp at a U.S. consulate, unless an applicable visa exemption applies.</li>
+<li><strong>Return in F-1 status:</strong> Returning in F-1 status during cap gap involves separate requirements, including valid travel documentation and applicable OPT authorization. Do not assume an expired EAD and cap-gap I-20 automatically guarantee reentry.</li>
+<li><strong>Consular processing and the $100,000 fee:</strong> As of November 30, 2026, court orders have blocked enforcement of the agency policies implementing the supplemental $100,000 H-1B payment. However, the presidential proclamations and related litigation remain relevant. The applicability of any payment or entry restriction must be checked against the latest court orders and USCIS guidance before filing or traveling.</li>
+</ul>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Unemployment and reporting rules during the cap gap</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>OPT and STEM OPT unemployment limits and reporting requirements continue to apply during the cap gap. Receiving an extension does not erase previously accumulated unemployment days or remove your responsibility to maintain accurate employment records.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The limits that still apply:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Post-completion OPT:</strong> You generally cannot accumulate more than 90 days of unemployment during the authorized OPT period.</li>
+<li><strong>STEM OPT:</strong> The combined unemployment limit for the initial OPT and STEM OPT periods is 150 days.</li>
+<li><strong>SEVP Portal updates:</strong> Report changes to your employer, employment information, or address through the SEVP Portal, where applicable, within the required reporting period.</li>
+<li><strong>DSO reporting:</strong> Contact your DSO about changes in employment, interruptions, or other information that could affect your F-1 status.</li>
+<li><strong>STEM OPT reporting:</strong> Students on STEM OPT must continue meeting employer reporting requirements, including six-month validation reports and applicable annual self-evaluations.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>For STEM OPT, remember that your employer must continue meeting the training and supervision requirements. A cap-gap extension does not remove these obligations.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Check your accumulated unemployment days and reporting history with your DSO. An H-1B filing does not paper over a status violation that already happened.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Common cap gap problems and fixes</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Students sometimes encounter documentation problems, delayed SEVIS updates, or unexpected changes in their H-1B petition status. Understanding the likely cause can help you resolve these issues before they affect your employment or immigration status.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Problem</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Likely cause</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What to do</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">SEVIS does not show the extension</td><td class="p-3 border-b border-gray-200">Petition information has not been entered or updated correctly</td><td class="p-3 border-b border-gray-200">Contact your DSO and ask them to review the SEVIS record.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Employer filed for consular notification</td><td class="p-3 border-b border-gray-200">The petition does not request a change of status</td><td class="p-3 border-b border-gray-200">Discuss the consequences with your immigration attorney.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Petition rejected for a filing error</td><td class="p-3 border-b border-gray-200">Incorrect information, missing documents, or filing problems</td><td class="p-3 border-b border-gray-200">Ask the employer's attorney to review the rejection and available refiling options immediately.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">OPT expires before the petition is filed</td><td class="p-3 border-b border-gray-200">The filing may occur after your employment authorization or grace period expires</td><td class="p-3 border-b border-gray-200">Contact your DSO and attorney to discuss alternative immigration options.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">You want to change employers during cap gap</td><td class="p-3 border-b border-gray-200">Your existing H-1B petition is connected to a specific sponsoring employer</td><td class="p-3 border-b border-gray-200">Obtain legal advice before changing employment or making changes to the petition.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">H-1B approved with a later start date</td><td class="p-3 border-b border-gray-200">The approved petition specifies a different validity start date</td><td class="p-3 border-b border-gray-200">Check the approval notice and confirm the correct transition date with your DSO.</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Important:</strong> Do not assume that a rejected petition can be treated like a pending petition. A rejection can terminate cap-gap protection, and refiling may not restore eligibility if your F-1 status or grace period has already expired.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Not selected in the H-1B Lottery?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>If you were not selected in the H-1B lottery, the cap gap extension does not apply through that unselected registration. However, you may still have other immigration options depending on your qualifications, employment, and remaining F-1 authorization.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Consider these possibilities:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>STEM OPT extension:</strong> With a qualifying STEM degree and an E-Verify employer, you may be eligible for the 24-month STEM OPT extension, which buys you two more lottery cycles.</li>
+<li><strong>Cap-exempt employers:</strong> Certain universities, qualifying nonprofits affiliated with higher education institutions, nonprofit research organizations, and government research organizations can sponsor H-1B petitions outside the annual cap. These roles are often posted through institutional job boards rather than the major aggregators, so <a href="https://www.flashfirejobs.com/precision-targeting" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">precision targeting</a> on specific employers tends to work better than broad searching here.</li>
+<li><strong>Other visa categories:</strong> Depending on your qualifications, an O-1 visa or another employment-based immigration category may be worth discussing with an immigration attorney.</li>
+<li><strong>Further education:</strong> You may consider another qualifying academic program if you meet the applicable F-1 requirements.</li>
+<li><strong>Next H-1B lottery:</strong> You may participate in a future H-1B registration cycle if you remain eligible and an employer is willing to sponsor you.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>Your next step depends on your current status, how much OPT authorization is left, and your individual eligibility. Start looking well before your work authorization expires, because most of these paths need lead time. Setting up <a href="https://www.flashfirejobs.com/ai-job-alerts" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">AI job alerts</a> for cap-exempt employers is a low-effort way to keep options moving while you decide.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Looking for cap-exempt or H-1B-ready roles? Try FlashFire</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Whether you are waiting on a petition or planning for the next cycle, the job search does not pause while the paperwork moves. Every application still needs a resume tailored to that specific posting.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The FlashFire <a href="https://www.flashfirejobs.com/job-search" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">AI job application</a> platform finds matching roles, tailors your resume with the ATS keywords each one calls for, and submits and tracks everything from a single dashboard. Run your current resume through the <a href="https://www.flashfirejobs.com/resume-optimizer" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">resume optimizer</a> first, or <a href="https://www.flashfirejobs.com/pricing" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">see plans and pricing</a> to get started.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Frequently asked questions</h2>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What is the H1B cap gap extension?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>The H1B cap gap extension is an automatic immigration benefit for eligible F-1 students whose employers file qualifying cap-subject H-1B change-of-status petitions. It extends their F-1 status and, when applicable, OPT employment authorization until April 1 of the relevant fiscal year or the approved H-1B start date, whichever comes first.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How long does the cap gap extension last?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Under the current rule, the cap gap extension can last until April 1 of the fiscal year for which H-1B status is requested or the approved petition's validity start date, whichever comes first. For FY 2027, the latest possible extension date is April 1, 2027, unless an earlier event terminates it.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Can I work during the cap gap?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Yes, if your qualifying H-1B petition was filed while you had valid OPT or STEM OPT employment authorization. Your work authorization can continue automatically during the cap gap. However, if your employer files the petition during your grace period, your F-1 status may extend, but you cannot work.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Is the cap gap extension automatic?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Yes. Eligible students receive the extension automatically under the immigration regulations when their employers properly file qualifying H-1B change-of-status petitions. You do not need to submit a separate cap-gap application to USCIS. However, you should request an updated Form I-20 from your DSO as proof of the extension.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How do I get a cap gap I-20?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Request a cap-gap I-20 from your school's international student office. Your DSO will generally ask for the H-1B receipt notice, your existing I-20, and other supporting information. The DSO checks your SEVIS record and issues an updated I-20 showing the applicable cap-gap extension.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What happens if my H-1B is denied during the cap gap?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>If USCIS denies your qualifying H-1B petition, your cap-gap extension terminates. You generally receive a 60-day grace period from the denial notification date to depart the United States or pursue another appropriate immigration option. Exceptions apply, particularly when the denial involves a status violation, fraud, or misrepresentation.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Can I travel during the cap gap?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Travel during the cap gap can affect your pending change-of-status request. Leaving the United States while USCIS is processing the request generally results in abandonment of that request. You may need to pursue consular processing and obtain an H-1B visa stamp before returning. Consult your DSO and immigration attorney before traveling.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How do employers update Form I-9 for the cap gap?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Employers generally use the expired EAD, updated cap-gap I-20, and H-1B receipt notice as supporting documentation for continued employment authorization, following applicable USCIS instructions. They must record the appropriate expiration date and reverify employment authorization when required.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Does the cap gap apply if I'm in my 60-day grace period?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Yes. If your employer timely files a qualifying cap-subject H-1B change-of-status petition while you are maintaining F-1 status during your applicable 60-day grace period, your F-1 status may be extended. However, the cap gap does not restore expired OPT employment authorization, so you cannot work.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Does the cap gap apply to cap-exempt H-1B petitions?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Generally, no. The cap gap extension is designed for qualifying H-1B petitions subject to the annual numerical cap. Cap-exempt employers, such as qualifying universities and certain nonprofit research organizations, can generally file H-1B petitions outside the annual lottery process.</p>`,
+  },
+  {
+    id: 586,
+    slug: "one-way-video-interview",
+    title: "One way video interview: how it works, questions and tips",
+    metaTitle: "One Way Video Interview: 25 Questions and Proven Tips",
+    metaDescription: "A one way video interview means recording answers to preset questions with no one live. See how it works, 25 common questions, Spark Hire tips and examples.",
+    excerpt: "A one way video interview is a recorded interview where you answer preset questions on camera without speaking to a live interviewer. You usually get a short time to think and a time limit for each answer, sometimes with retakes. Recruiters watch your recordings later, so prepare as you would for a live interview and keep every answer focused.",
+    date: "Dec 4, 2026",
+    lastUpdated: "Dec 4, 2026",
+    readTime: "20 min",
+    category: "Job Search",
+    tags: ["Job Search", "Video Interview", "One Way Interview", "Interview Preparation", "Interview Questions"],
+    author: {
+      name: "Riya Sharma",
+      bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
+    },
+    image: "/images/blog/one-way-video-interview.webp",
+    categoryColor: "bg-green-100 text-green-600",
+    content: `<p style='margin-bottom:12px; line-height:1.7;'>A one way video interview is a recorded interview where you answer preset questions on camera without speaking to a live interviewer. You usually get a short time to think and a time limit for each answer, sometimes with retakes. Recruiters watch your recordings later, so prepare as you would for a live interview and keep every answer focused.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">What is a one way video interview?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>A one way interview, also called an asynchronous or on-demand video interview, lets employers send the same questions to multiple candidates, who record their answers on their own time. Unlike traditional interviews, there is no recruiter or hiring manager on the other end asking questions in real time.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Employers use this format to screen candidates, evaluate communication skills, and compare responses before inviting selected applicants to live interviews. It almost always sits between the resume screen and the live round, which means the invite itself is a signal your application cleared the first filter; our <a href="https://www.flashfirejobs.com/job-status-tracker" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">job status tracker</a> helps you see where each application stands in that sequence.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>You may receive an invitation through platforms such as Spark Hire or HireVue. The employer typically decides which questions to ask, how much time you get, and whether you can record multiple takes.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">One way interview vs. Live video interview</h3>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Factor</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>One way video interview</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Live video interview</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Who's present</td><td class="p-3 border-b border-gray-200">Only you during recording</td><td class="p-3 border-b border-gray-200">You and the interviewer</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Scheduling</td><td class="p-3 border-b border-gray-200">Complete it before the deadline</td><td class="p-3 border-b border-gray-200">Attend a scheduled appointment</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Question format</td><td class="p-3 border-b border-gray-200">Preset questions</td><td class="p-3 border-b border-gray-200">Questions asked in real time</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Retakes</td><td class="p-3 border-b border-gray-200">Sometimes allowed</td><td class="p-3 border-b border-gray-200">Not applicable to live responses</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Follow-up questions</td><td class="p-3 border-b border-gray-200">Usually unavailable</td><td class="p-3 border-b border-gray-200">You can ask and answer follow-ups</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Who reviews it and when</td><td class="p-3 border-b border-gray-200">Recruiters watch recordings later</td><td class="p-3 border-b border-gray-200">Interviewer evaluates you during the conversation</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>The biggest difference is flexibility. A one way interview lets you record answers when convenient, but you must communicate your qualifications without immediate feedback or follow-up questions.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How a one way interview works: step by step</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>A one way video interview usually follows seven steps:</p>
+<ol style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>You receive an email invitation:</strong> The employer sends an interview link and a submission deadline. Check the sender, company name, and job details before opening it.</li>
+<li><strong>You open the interview link:</strong> Access the interview using a computer, smartphone, or tablet, depending on the platform's requirements.</li>
+<li><strong>You test your camera and microphone:</strong> Most platforms provide equipment checks and sometimes a practice question before the actual interview.</li>
+<li><strong>You read or watch each question:</strong> Questions generally appear one at a time, along with instructions about preparation time.</li>
+<li><strong>You record your answers:</strong> Respond within the time limit set by the employer.</li>
+<li><strong>You retake answers if permitted:</strong> Some employers allow multiple attempts, while others require a single recording.</li>
+<li><strong>You submit your interview:</strong> Once submitted, your recordings become available to the recruiting team for review.</li>
+</ol>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Typical one way video interview settings</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>The following are practical preparation ranges, not fixed industry rules. Employers configure these settings differently.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Setting</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Typical Range</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What it means for you</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Think time</td><td class="p-3 border-b border-gray-200">15–60 seconds</td><td class="p-3 border-b border-gray-200">Time to organize your response</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Answer time</td><td class="p-3 border-b border-gray-200">30 seconds–3 minutes</td><td class="p-3 border-b border-gray-200">Maximum time available to answer</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Retakes</td><td class="p-3 border-b border-gray-200">0–3 attempts</td><td class="p-3 border-b border-gray-200">Number of recordings permitted</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Number of questions</td><td class="p-3 border-b border-gray-200">3–10 questions</td><td class="p-3 border-b border-gray-200">Total responses you may need to record</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Deadline</td><td class="p-3 border-b border-gray-200">3–7 days</td><td class="p-3 border-b border-gray-200">Time available to complete the interview</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>Some employers allow unlimited preparation time, while others use strict countdowns. Always read the instructions before beginning.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">One way video interview platforms you might see</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Employers use several one way video interview platforms, and each looks a little different, but the process is similar. Most allow candidates to record responses independently while giving recruiters tools to review and compare submissions.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Here are six platforms you may encounter:</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Platform</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What candidates should know</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Spark Hire</td><td class="p-3 border-b border-gray-200">Supports browser-based and mobile one-way interviews, practice recordings, and employer-controlled think time and retakes.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">HireVue</td><td class="p-3 border-b border-gray-200">Offers on-demand video interviews, practice opportunities, and different response formats depending on the employer's setup.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Willo</td><td class="p-3 border-b border-gray-200">Browser-based candidate assessments that support video, audio, and text responses across devices.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">VidCruiter</td><td class="p-3 border-b border-gray-200">Provides prerecorded video interviews alongside live interviewing and structured assessment tools.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Hireflix</td><td class="p-3 border-b border-gray-200">Specializes in asynchronous interviews with customizable questions, answer times, and retakes.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">myInterview (Radancy)</td><td class="p-3 border-b border-gray-200">myInterview was acquired by Radancy in September 2025. Its technology is now part of Radancy's broader talent acquisition platform.</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Important:</strong> The platform does not necessarily determine your interview questions. The employer usually controls the assessment and decides what to evaluate.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Spark Hire one way interview: what to expect</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>In a Spark Hire one way interview, the employer sets your questions, think time, answer time, and retakes, and you record through your browser or a supported mobile device.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>According to Spark Hire's candidate help center, updated in July 2026, the process includes an invitation, equipment checks, practice recordings, individual questions, and final submission.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Here is what you should know:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>How the invite works:</strong> You receive an email containing a unique interview link. Depending on the invitation method, you may need to verify your email address before continuing.</li>
+<li><strong>Supported devices and browsers:</strong> Spark Hire supports Windows and Mac computers, Android devices, and iOS devices. Its current guidance recommends the latest Chrome version for Windows, Mac, and Android, and Safari for iOS. Firefox is also supported on desktop.</li>
+<li><strong>Practice questions:</strong> You can test your camera and microphone and record a practice video. Practice recordings are not saved or shared with the employer.</li>
+<li><strong>What happens if you lose connection:</strong> Previously submitted responses are saved. Spark Hire recommends refreshing the page, restarting your device, or trying another supported browser if recording fails.</li>
+<li><strong>How to contact support:</strong> Use the support options provided in the interview experience or visit the <a href="https://candidates.sparkhire.com/" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">Spark Hire Candidate Help Center</a>.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>One important detail: you cannot necessarily restart an answer after submitting it. Check your remaining attempts before recording and review your response before clicking Submit.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">One way video interview questions: 20 common examples</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Most one way video interview questions cover introductions, motivation, behavioral experiences, situational judgment, and role-specific skills because employers want comparable responses from candidates.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Use these 20 questions to prepare before your recording.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">1. Introduction questions</h3>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Question</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What they're looking for</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Suggested answer length</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">1. Tell me about yourself.</td><td class="p-3 border-b border-gray-200">Background, experience, and communication</td><td class="p-3 border-b border-gray-200">60 seconds</td></tr>
+<tr><td class="p-3 border-b border-gray-200">2. Walk me through your resume.</td><td class="p-3 border-b border-gray-200">Career progression and relevant skills</td><td class="p-3 border-b border-gray-200">60–90 seconds</td></tr>
+<tr><td class="p-3 border-b border-gray-200">3. What are your greatest strengths?</td><td class="p-3 border-b border-gray-200">Self-awareness and job-related abilities</td><td class="p-3 border-b border-gray-200">45–60 seconds</td></tr>
+<tr><td class="p-3 border-b border-gray-200">4. What is one area you're working to improve?</td><td class="p-3 border-b border-gray-200">Honesty and willingness to develop</td><td class="p-3 border-b border-gray-200">45–60 seconds</td></tr>
+</tbody>
+</table>
+</div>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">2. Motivation questions</h3>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Question</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What they're looking for</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Suggested answer length</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">5. Why do you want this role?</td><td class="p-3 border-b border-gray-200">Interest in the position</td><td class="p-3 border-b border-gray-200">45–60 seconds</td></tr>
+<tr><td class="p-3 border-b border-gray-200">6. Why do you want to work for our company?</td><td class="p-3 border-b border-gray-200">Company research and motivation</td><td class="p-3 border-b border-gray-200">60 seconds</td></tr>
+<tr><td class="p-3 border-b border-gray-200">7. What motivates you professionally?</td><td class="p-3 border-b border-gray-200">Career interests and work values</td><td class="p-3 border-b border-gray-200">45 seconds</td></tr>
+<tr><td class="p-3 border-b border-gray-200">8. Where do you see yourself in five years?</td><td class="p-3 border-b border-gray-200">Career direction and ambition</td><td class="p-3 border-b border-gray-200">45–60 seconds</td></tr>
+</tbody>
+</table>
+</div>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">3. Behavioral questions</h3>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Question</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What they're looking for</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Suggested answer length</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">9. Tell me about a challenging situation you handled.</td><td class="p-3 border-b border-gray-200">Problem-solving abilities</td><td class="p-3 border-b border-gray-200">60–90 seconds</td></tr>
+<tr><td class="p-3 border-b border-gray-200">10. Describe a time you worked under pressure.</td><td class="p-3 border-b border-gray-200">Time management and composure</td><td class="p-3 border-b border-gray-200">60–90 seconds</td></tr>
+<tr><td class="p-3 border-b border-gray-200">11. Tell me about a disagreement with a coworker.</td><td class="p-3 border-b border-gray-200">Conflict resolution</td><td class="p-3 border-b border-gray-200">60–90 seconds</td></tr>
+<tr><td class="p-3 border-b border-gray-200">12. Describe a mistake you made and what you learned.</td><td class="p-3 border-b border-gray-200">Accountability and growth</td><td class="p-3 border-b border-gray-200">60 seconds</td></tr>
+</tbody>
+</table>
+</div>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">4. Situational questions</h3>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Question</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What they're looking for</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Suggested answer length</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">13. What would you do if you missed an important deadline?</td><td class="p-3 border-b border-gray-200">Prioritization and communication</td><td class="p-3 border-b border-gray-200">60 seconds</td></tr>
+<tr><td class="p-3 border-b border-gray-200">14. How would you handle an unhappy customer?</td><td class="p-3 border-b border-gray-200">Customer service and empathy</td><td class="p-3 border-b border-gray-200">60–90 seconds</td></tr>
+<tr><td class="p-3 border-b border-gray-200">15. What would you do if you disagreed with your manager?</td><td class="p-3 border-b border-gray-200">Professional judgment</td><td class="p-3 border-b border-gray-200">60 seconds</td></tr>
+<tr><td class="p-3 border-b border-gray-200">16. How would you manage multiple urgent tasks?</td><td class="p-3 border-b border-gray-200">Organization and decision-making</td><td class="p-3 border-b border-gray-200">60 seconds</td></tr>
+</tbody>
+</table>
+</div>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">5. Role-Specific questions</h3>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Question</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What they're looking for</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Suggested answer length</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">17. What skills make you suitable for this position?</td><td class="p-3 border-b border-gray-200">Relevant technical and transferable skills</td><td class="p-3 border-b border-gray-200">60 seconds</td></tr>
+<tr><td class="p-3 border-b border-gray-200">18. Which tools or software have you used in your previous roles?</td><td class="p-3 border-b border-gray-200">Practical experience</td><td class="p-3 border-b border-gray-200">45–60 seconds</td></tr>
+<tr><td class="p-3 border-b border-gray-200">19. What professional achievement are you most proud of?</td><td class="p-3 border-b border-gray-200">Results and measurable contributions</td><td class="p-3 border-b border-gray-200">60–90 seconds</td></tr>
+<tr><td class="p-3 border-b border-gray-200">20. How would you contribute to our team?</td><td class="p-3 border-b border-gray-200">Role understanding and potential value</td><td class="p-3 border-b border-gray-200">60 seconds</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>Practice speaking these through naturally rather than memorizing complete answers; memorized delivery is obvious on camera. Each response should connect your experience to a specific line in the job description. If you're drafting from scratch, an <a href="https://www.flashfirejobs.com/ai-interview-answer-generator" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">AI interview answer generator</a> will give you a structured first version to rework in your own words.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Spark Hire video interview questions: what employers actually ask</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>There is no fixed list of Spark Hire one way interview questions. Each employer writes its own or picks from a question library, so expect standard interview questions tailored to the role rather than anything specific to the platform.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Here are five common examples employers may use in a Spark Hire video interview:</p>
+<ol style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Tell me about yourself.</strong> Highlight your professional background, strongest skills, and relevant experience.</li>
+<li><strong>Why are you interested in this position?</strong> Connect your career goals with the responsibilities of the role.</li>
+<li><strong>Describe a time you solved a difficult problem.</strong> Explain the situation, your actions, and the result.</li>
+<li><strong>How do you handle feedback?</strong> Give an example of how constructive feedback improved your performance.</li>
+<li><strong>What makes you the right candidate for this job?</strong> Focus on two or three qualifications that match the job requirements.</li>
+</ol>
+<p style='margin-bottom:12px; line-height:1.7;'>These are common practice examples, not verified questions from any specific employer's Spark Hire interview. You generally cannot see the actual questions in advance unless the employer shares them separately.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">One way video interview example answers</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>A good one way video interview example shows you the shape of an answer, not the words to repeat. Here are three you can adapt to your own experience, each with a target length.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Example 1: Tell me about yourself (60 Seconds)</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>"I'm a marketing professional with three years of experience in digital marketing, content development, and campaign management. In my previous role, I worked on SEO campaigns, managed social media content, and analyzed performance data to improve audience engagement.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>One achievement I'm particularly proud of is helping increase organic website traffic by 35% through keyword research and content optimization. I'm now looking for an opportunity where I can apply my analytical and creative skills while taking on greater responsibility. That's what attracted me to this position."</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Why it works:</strong> It introduces relevant experience, includes a measurable achievement, and explains the candidate's career direction.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Example 2: Why do you want this role? (45 seconds)</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>"I'm interested in this position because it combines the technical skills I've developed with the opportunity to solve meaningful business problems. I've followed your company's work in product development and appreciate its focus on improving customer experiences.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>My experience with project coordination and data analysis matches several responsibilities in the job description. I believe this role would allow me to contribute immediately while continuing to develop professionally."</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Why it works:</strong> It connects the candidate's skills, company research, and career interests instead of giving a generic answer.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Example 3: Describe a time you solved a problem (90 seconds)</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>"In my previous role, our team experienced repeated delays in completing weekly reports because information came from several different departments.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>My responsibility was to identify the cause and help improve the reporting process. I spoke with the departments involved, identified duplicated tasks, and created a standardized reporting template with clear submission deadlines.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>As a result, we reduced the time spent preparing reports by approximately 30% and improved the consistency of the information we shared with management. This experience taught me the importance of identifying the root cause before implementing a solution.</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Why it works:</strong> It follows the STAR method; Situation, Task, Action, Result; explains the candidate's individual contribution, and finishes with a measurable outcome.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Recording these out loud a few times is the only way to find out whether 90 seconds is enough. Practicing with an <a href="https://www.flashfirejobs.com/interview-buddy" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">interview buddy</a> gives you a reaction to answers that otherwise go into an empty room.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How to prepare for a one way interview</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Preparation matters because you cannot rely on an interviewer to guide the conversation or clarify your answers.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Use this checklist before starting your recording.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Area</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What to Do</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Tech test</td><td class="p-3 border-b border-gray-200">Check your webcam, microphone, and recording permissions.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Internet</td><td class="p-3 border-b border-gray-200">Use a stable internet connection and avoid unnecessary downloads.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Lighting</td><td class="p-3 border-b border-gray-200">Place a light source in front of you rather than behind you.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Camera</td><td class="p-3 border-b border-gray-200">Position your camera at eye level.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Background</td><td class="p-3 border-b border-gray-200">Choose a clean, neutral, distraction-free setting.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Sound</td><td class="p-3 border-b border-gray-200">Record in a quiet room and test for background noise.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Outfit</td><td class="p-3 border-b border-gray-200">Wear professional clothing appropriate for the role.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Notes</td><td class="p-3 border-b border-gray-200">Keep a few keywords near the camera, not a complete script.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Practice recordings</td><td class="p-3 border-b border-gray-200">Record yourself answering common questions and review your delivery.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Timing</td><td class="p-3 border-b border-gray-200">Practice keeping answers within 45–90 seconds when appropriate.</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>Keep a few keywords near your camera, but never a full script. Reading flattens your delivery and pulls your eyes off the lens; reviewers notice both, even when they can't say why.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Tips while you record your answers</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Once the interview begins, focus on delivering clear and relevant answers rather than trying to sound perfect.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Follow these seven tips:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Use think time wisely:</strong> Identify two or three main points before recording.</li>
+<li><strong>Look at the camera:</strong> Maintain eye contact with the camera lens instead of constantly watching yourself on screen.</li>
+<li><strong>Lead with your answer:</strong> State your main point first, then explain it with an example.</li>
+<li><strong>Watch the timer:</strong> Leave enough time to finish your thought without rushing.</li>
+<li><strong>End each answer cleanly:</strong> Summarize the outcome or explain what you learned.</li>
+<li><strong>Use retakes only when needed:</strong> Avoid repeating an answer simply because you made a minor mistake.</li>
+<li><strong>Maintain positive energy:</strong> Smile naturally, speak clearly, and show enthusiasm for the opportunity.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>What if time runs out mid-answer?</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'>If the platform automatically stops recording, do not panic. If you can retake the answer, shorten your response and prioritize the most important information. If retakes are unavailable, submit what you have rather than abandoning the interview.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Common one way video interview mistakes</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Small recording mistakes can distract recruiters from your qualifications. Avoid these common problems:</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Mistake</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>How to Fix It</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Reading from a script</td><td class="p-3 border-b border-gray-200">Use short keywords and speak naturally.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Rambling past the timer</td><td class="p-3 border-b border-gray-200">Organize your answer into two or three points.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Poor lighting</td><td class="p-3 border-b border-gray-200">Place a light source in front of your face.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Noisy room</td><td class="p-3 border-b border-gray-200">Choose a quiet space and silence notifications.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Looking at yourself</td><td class="p-3 border-b border-gray-200">Focus on the camera lens.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Using every retake</td><td class="p-3 border-b border-gray-200">Submit when your answer is clear and relevant.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Waiting until the deadline</td><td class="p-3 border-b border-gray-200">Complete the interview early to avoid technical or scheduling problems.</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>A common mistake is treating a one way interview like a casual recording. Remember that recruiters are evaluating your professional communication, examples, and suitability for the position.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Are one way interviews scored by AI?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Some platforms use AI to help organize, transcribe, summarize, or analyze interview recordings, but many employers review the videos themselves, and laws in certain locations regulate how AI can be used in hiring.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The technology and evaluation process vary by platform and employer.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>AI-related functions may include:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Transcribing recorded responses into text.</li>
+<li>Summarizing candidate answers for recruiters.</li>
+<li>Organizing interview information for easier review.</li>
+<li>Supporting candidate screening and evaluation workflows.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>None of this means every recording gets an automated personality or facial-expression score. Don't assume a platform uses a particular scoring method unless the employer or vendor says so; and if it matters to you, ask.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Important US laws to know</h3>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Illinois artificial intelligence video interview act</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'>Under the Illinois Artificial Intelligence Video Interview Act (820 ILCS 42), employers using AI analysis of recorded video interviews for positions based in Illinois must:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Notify applicants before the interview that AI may analyze their videos.</li>
+<li>Explain how the AI works and the general characteristics it evaluates.</li>
+<li>Obtain the applicant's consent before using AI analysis.</li>
+<li>Limit video sharing to people whose expertise or technology is necessary to evaluate applicants.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>Applicants can also request deletion of their interview videos. Employers must delete the videos and instruct recipients to delete their copies within 30 days of receiving the request.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Read the <a href="https://ilga.gov/documents/legislation/ilcs/documents/082000420K5.htm" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">Illinois Artificial Intelligence Video Interview Act</a>.</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>New York city automated employment decision tools law</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'>New York City's Local Law 144 regulates certain automated employment decision tools. Employers and employment agencies using covered tools must arrange an independent bias audit within one year of use, make the audit information publicly available, and provide required notices to candidates.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The law generally requires notice at least 10 business days before using a covered tool.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Read the <a href="https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">NYC Department of Consumer and Worker Protection guidance</a>.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>You can ask the employer whether AI is involved in reviewing your interview and how your recording will be stored and used.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Asking for accommodations</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>If you have a disability, you can ask the employer for a reasonable accommodation, such as additional preparation time, an alternative interview format, or a live interview instead.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Under the Americans with Disabilities Act (ADA), employers generally must provide reasonable accommodations during the application and interview process unless doing so would create an undue hardship.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>You do not need to assume that a one way video interview is your only option. Contact the recruiter before the deadline, explain the accommodation you need, and ask about available alternatives.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Read the <a href="https://www.eeoc.gov/laws/guidance/job-applicants-and-ada" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">EEOC guidance on job applicants and the ADA</a>.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">One way video interview software for employers</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>One way video interview software is built for the hiring side, not the candidate side; but knowing what the recruiter sees tells you what they're comparing. These platforms collect standardized responses, let several reviewers score the same recording, and cut scheduling work. If you're hiring rather than applying, the comparison below covers the main options.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Popular one way interview software</h3>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Platform</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Best For</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Key Features</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Pricing Model</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Spark Hire</td><td class="p-3 border-b border-gray-200">Small and growing hiring teams</td><td class="p-3 border-b border-gray-200">One-way and live interviews, customizable questions, retakes, AI-enabled features</td><td class="p-3 border-b border-gray-200">Public starting price; varies by company size</td></tr>
+<tr><td class="p-3 border-b border-gray-200">HireVue</td><td class="p-3 border-b border-gray-200">Enterprise recruitment</td><td class="p-3 border-b border-gray-200">On-demand and live interviews, structured assessments, multiple response formats</td><td class="p-3 border-b border-gray-200">Custom pricing</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Willo</td><td class="p-3 border-b border-gray-200">Flexible candidate screening</td><td class="p-3 border-b border-gray-200">Video, audio and text responses, assessments, AI summaries, integrations</td><td class="p-3 border-b border-gray-200">Public Lite pricing and enterprise quotes</td></tr>
+<tr><td class="p-3 border-b border-gray-200">VidCruiter</td><td class="p-3 border-b border-gray-200">Structured recruitment</td><td class="p-3 border-b border-gray-200">Prerecorded and live interviews, scheduling, structured assessments</td><td class="p-3 border-b border-gray-200">Quote-based</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Hireflix</td><td class="p-3 border-b border-gray-200">Dedicated asynchronous interviewing</td><td class="p-3 border-b border-gray-200">Custom questions, branding, retakes, automated invitations and team reviews</td><td class="p-3 border-b border-gray-200">Public tiered pricing</td></tr>
+<tr><td class="p-3 border-b border-gray-200">myInterview (Radancy)</td><td class="p-3 border-b border-gray-200">Enterprise talent acquisition workflows</td><td class="p-3 border-b border-gray-200">AI-powered candidate screening and recruiter workflow capabilities</td><td class="p-3 border-b border-gray-200">Contact Radancy</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'><em>Pricing checked against vendor websites on November 30, 2026; packages change often, so confirm before you buy. Spark Hire publishes video interview pricing starting at $299 per month billed monthly, or $249 per month billed annually. Hireflix publishes annual-billing plans from $75 per month for companies under 50 employees. Willo prices in British pounds, with its Lite plan listed at £49 per live role (roughly $62 at current rates). </em></p>
+<p style='margin-bottom:12px; line-height:1.7;'>Official pricing pages: <a href="https://www.sparkhire.com/pricing/" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">Spark Hire</a>, <a href="https://hireflix.com/pricing" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">Hireflix</a>, <a href="https://www.willo.video/pricing" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">Willo</a>, and <a href="https://vidcruiter.com/pricing/" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">VidCruiter</a>.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Pros and Cons of One Way Video Interviews for Employers</h3>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Pros</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Cons</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Screen more candidates without scheduling individual calls.</td><td class="p-3 border-b border-gray-200">Candidates may feel disconnected from the hiring team.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Compare responses to standardized questions.</td><td class="p-3 border-b border-gray-200">Limited opportunities for follow-up questions.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Allow recruiters to review recordings at convenient times.</td><td class="p-3 border-b border-gray-200">Technical problems can interrupt the candidate experience.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Enable multiple hiring managers to review responses.</td><td class="p-3 border-b border-gray-200">Poorly designed questions can disadvantage qualified candidates.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Reduce scheduling and coordination work.</td><td class="p-3 border-b border-gray-200">Long or repetitive assessments can increase candidate drop-off.</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>LinkedIn's Talent Blog also highlights the benefits of consistent candidate comparisons and collaborative reviews, while recognizing the lack of human connection as a major drawback.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Employer best practices</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Organizations can make the process more effective by:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Asking three to five focused questions rather than overwhelming candidates.</li>
+<li>Providing reasonable think and answer times.</li>
+<li>Allowing retakes where appropriate.</li>
+<li>Explaining how recordings will be reviewed and whether AI is involved.</li>
+<li>Sharing deadlines, technical requirements, and accommodation options before the interview.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>A well-designed interview should assess relevant skills without creating unnecessary barriers for applicants.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">What happens after a one way interview?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Recruiters usually review recordings within a few days to two weeks, then invite strong candidates to a live interview. However, the timeline depends on the company's hiring process, the number of applicants, and the availability of decision-makers.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>After submitting your interview, you may experience one of three outcomes:</p>
+<ol style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Invitation to the next round:</strong> The employer is interested and wants to assess your qualifications through a live interview.</li>
+<li><strong>Request for additional information:</strong> The recruiter may ask about your availability, experience, or specific skills.</li>
+<li><strong>No immediate response:</strong> The hiring team may still be reviewing recordings or coordinating feedback.</li>
+</ol>
+<p style='margin-bottom:12px; line-height:1.7;'>If you haven't heard anything after five business days and the employer gave no timeline, send a short follow-up. Our <a href="https://www.flashfirejobs.com/ai-follow-up-emails" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">AI follow-up emails</a> tool can draft one that doesn't read as pushy, and the template below works if you'd rather write it yourself.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>For more information, read our guide on <a href="https://www.flashfirejobs.com/blog/how-long-does-it-take-to-get-an-interview" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">How Long Does It Take to Get an Interview?</a>.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Follow-up email after a one way video interview</h3>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Subject: Following up on my video interview — [Job Title] </strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'>Hi,</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Thank you for the opportunity to complete the video interview for the [Job Title] position. I'm excited about the opportunity and wanted to check whether there are any updates regarding the next steps.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>I appreciate your time and consideration and look forward to hearing from you.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Best regards,<br>[Your Name]</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Get more interview invites with FlashFire</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>You only get a one way interview invite if your resume cleared the screen first, which makes the resume the real bottleneck. The FlashFire AI job application platform finds matching roles, tailors your resume with the ATS keywords each posting calls for, and submits and tracks every application from one dashboard. Run your current resume through the <a href="https://www.flashfirejobs.com/resume-optimizer" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">resume optimizer</a> to see what's holding it back, or <a href="https://www.flashfirejobs.com/pricing" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">see plans and pricing</a> to get started.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Frequently asked questions</h2>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What is a one way video interview?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A one way video interview is a recorded interview where candidates answer preset questions using a camera. There is no live interviewer. Employers review the submitted recordings later to assess candidates.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How long should answers be in a one way interview?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Most answers should take around 45–90 seconds, depending on the question and time limit. Keep simple answers short and use more time for behavioral questions that require examples.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Can you retake answers in a one way video interview?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Yes, if the employer allows multiple attempts. The number of retakes depends on the platform settings. Some interviews allow only one recording per question.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What questions are asked in a Spark Hire interview?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Employers may ask questions about your background, skills, career goals, work experience, and problem-solving abilities. Spark Hire provides the interview platform, but the employer decides which questions to ask.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Can I use notes in a one way video interview?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Yes, unless the employer's instructions say otherwise. Keep a few keywords or important points near your camera instead of reading complete answers from a script.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Do one way video interviews use AI?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Some platforms offer AI features such as transcription, response summaries, and assessment support. However, not every employer uses AI to evaluate recorded interviews. Check the employer's interview instructions if you have concerns.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How long does it take to hear back after a one way video interview?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>It can take a few days to two weeks, depending on the company's hiring process. If you haven't received an update after five business days and no timeline was provided, send a polite follow-up email.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What should I wear for a one way video interview?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Wear professional clothing appropriate for the position. Choose solid colors, keep your appearance neat, and avoid distracting patterns or accessories.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What is the best one way video interview software?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Spark Hire, HireVue, Willo, VidCruiter, and Hireflix are the one way video interview platforms candidates encounter most often. For employers, the right choice depends on hiring volume, budget, integrations, and assessment needs; there's no single best option across all three.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Can I ask for a live interview instead?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Yes. You can contact the recruiter and explain why you would prefer a live interview. If you need an alternative because of a disability, you can also request reasonable accommodation under the ADA.</p>`,
+  },
+  {
+    id: 585,
+    slug: "resume-with-projects-section",
+    title: "Resume with projects section: Format, placement and 12 examples",
+    metaTitle: "Resume With Projects Section: 12 Proven Examples by Field",
+    metaDescription: "A resume with a projects section lists 2 to 4 relevant projects with a title, your role, tools and results. See 12 examples by field, including capstones.",
+    excerpt: "A resume with a projects section lists 2 to 4 relevant projects that prove the skills, tools, and results a job posting asks for. Each entry includes a project title, your role, dates, tools, and 2 or 3 achievement-focused bullets. Students and career changers place projects above work experience. Experienced professionals place them below it.",
+    date: "Dec 4, 2026",
+    lastUpdated: "Dec 4, 2026",
+    readTime: "18 min",
+    category: "Job Search",
+    tags: ["Job Search", "Resume Writing", "Resume Projects", "Resume Examples", "Career Tips"],
+    author: {
+      name: "Riya Sharma",
+      bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
+    },
+    image: "/images/blog/resume-with-projects-section.webp",
+    categoryColor: "bg-green-100 text-green-600",
+    content: `<p style='margin-bottom:12px; line-height:1.7;'>A resume with a projects section lists 2 to 4 relevant projects that prove the skills, tools, and results a job posting asks for. Each entry includes a project title, your role, dates, tools, and 2 or 3 achievement-focused bullets. Students and career changers place projects above work experience. Experienced professionals place them below it.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">When should your resume have a projects section?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Add a projects section when your projects show skills your work history doesn't, such as for students, career changers, or people with employment gaps. Projects demonstrate practical experience even when you haven't held a full-time position in your target field. If you're switching industries and aren't sure which skills transfer, a <a href="https://www.flashfirejobs.com/career-advisor" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">career advisor</a> can help you decide what to lead with.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Situation</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Add a projects section?</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Why</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Student or new grad</td><td class="p-3 border-b border-gray-200">Yes</td><td class="p-3 border-b border-gray-200">Demonstrates practical and academic skills</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Career changer</td><td class="p-3 border-b border-gray-200">Yes</td><td class="p-3 border-b border-gray-200">Shows relevant skills in a new field</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Employment gap</td><td class="p-3 border-b border-gray-200">Yes, if relevant</td><td class="p-3 border-b border-gray-200">Highlights recent, productive work</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Freelancer or consultant</td><td class="p-3 border-b border-gray-200">Yes</td><td class="p-3 border-b border-gray-200">Showcases client work and deliverables</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Technical or creative role</td><td class="p-3 border-b border-gray-200">Usually</td><td class="p-3 border-b border-gray-200">Provides evidence of hands-on ability</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Experienced professional with a strong work history</td><td class="p-3 border-b border-gray-200">Optional</td><td class="p-3 border-b border-gray-200">Work accomplishments may already demonstrate project skills</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Pro Tip:</strong> Don't add projects just to make your resume longer. Choose work that demonstrates a skill, solves a problem, or produces an outcome relevant to your target position.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">What counts as a project on a resume?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Any piece of work with a clear goal, your own contribution, and a result can count as a project. It doesn't have to come from a paid job or an established company.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Project type</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Example</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Best for</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Academic</td><td class="p-3 border-b border-gray-200">Customer behavior analysis</td><td class="p-3 border-b border-gray-200">Students</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Capstone</td><td class="p-3 border-b border-gray-200">Supply chain optimization study</td><td class="p-3 border-b border-gray-200">Graduates</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Personal</td><td class="p-3 border-b border-gray-200">Portfolio website</td><td class="p-3 border-b border-gray-200">Career changers</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Freelance</td><td class="p-3 border-b border-gray-200">Small business website redesign</td><td class="p-3 border-b border-gray-200">Freelancers</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Volunteer</td><td class="p-3 border-b border-gray-200">Nonprofit fundraising campaign</td><td class="p-3 border-b border-gray-200">Entry-level candidates</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Work project</td><td class="p-3 border-b border-gray-200">Internal process improvement</td><td class="p-3 border-b border-gray-200">Professionals</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Open source</td><td class="p-3 border-b border-gray-200">Software documentation contribution</td><td class="p-3 border-b border-gray-200">Developers</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Research</td><td class="p-3 border-b border-gray-200">Renewable energy efficiency study</td><td class="p-3 border-b border-gray-200">Researchers</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Hackathon</td><td class="p-3 border-b border-gray-200">Real-time expense tracking app</td><td class="p-3 border-b border-gray-200">Developers</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Competition</td><td class="p-3 border-b border-gray-200">Business strategy case challenge</td><td class="p-3 border-b border-gray-200">Students</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>You can include individual assignments, independent experiments, client deliverables, and team projects. However, make sure you can explain your contribution rather than taking credit for the entire team's work.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">What to include in each project entry</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Every project entry should explain what you created, what you contributed, which tools you used, and what changed because of your work. Keep the structure consistent so recruiters can quickly identify the most important information.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Element</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What to write</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Example</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Project title</td><td class="p-3 border-b border-gray-200">Clear project name</td><td class="p-3 border-b border-gray-200">Sales Forecast Dashboard</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Your role</td><td class="p-3 border-b border-gray-200">Actual responsibility</td><td class="p-3 border-b border-gray-200">Data Analyst</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Dates</td><td class="p-3 border-b border-gray-200">Month and year</td><td class="p-3 border-b border-gray-200">Jan–Mar 2026</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Organization or context</td><td class="p-3 border-b border-gray-200">Employer, school, or client</td><td class="p-3 border-b border-gray-200">Academic project</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Tools and skills</td><td class="p-3 border-b border-gray-200">Relevant technologies</td><td class="p-3 border-b border-gray-200">Python, SQL, Tableau</td></tr>
+<tr><td class="p-3 border-b border-gray-200">2 or 3 bullets</td><td class="p-3 border-b border-gray-200">Actions and contributions</td><td class="p-3 border-b border-gray-200">Cleaned and analyzed sales data</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Result</td><td class="p-3 border-b border-gray-200">Measurable outcome</td><td class="p-3 border-b border-gray-200">Reduced reporting time by 20%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Link (if any)</td><td class="p-3 border-b border-gray-200">Portfolio or repository</td><td class="p-3 border-b border-gray-200">GitHub portfolio</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Recommended format:</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'>Project title | Role | Organization or context | Dates</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Example:</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Sales Forecast Dashboard | Data Analyst | Academic Project | Jan–Mar 2026</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Cleaned and analyzed 15,000 sales records using Python and SQL to identify seasonal purchasing trends.</li>
+<li>Developed a Tableau dashboard to visualize monthly revenue, product performance, and regional demand.</li>
+<li>Automated recurring reports, reducing manual reporting time by 20%.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>Only use figures you can substantiate. If you don't have a measurable business result, describe the completed deliverable, research finding, or improvement instead.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Project section formats: 3 ways to structure it</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>The project section of a resume can stand alone, sit under a job in your experience section, or be folded into a combined Relevant Experience section. The best format depends on where you completed the work and how much it contributes to your qualifications.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Format</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Best for</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Pros</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Cons</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Standalone Projects section</td><td class="p-3 border-b border-gray-200">Students and career changers</td><td class="p-3 border-b border-gray-200">Highlights independent work</td><td class="p-3 border-b border-gray-200">Uses additional space</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Projects under a job</td><td class="p-3 border-b border-gray-200">Experienced professionals</td><td class="p-3 border-b border-gray-200">Connects projects to employment</td><td class="p-3 border-b border-gray-200">Can make job entries longer</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Combined Relevant Experience section</td><td class="p-3 border-b border-gray-200">Candidates with mixed experience</td><td class="p-3 border-b border-gray-200">Groups related work together</td><td class="p-3 border-b border-gray-200">Needs clear organization</td></tr>
+</tbody>
+</table>
+</div>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">1. Standalone Projects section</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Use a dedicated Projects section when your most relevant work comes from academic assignments, personal initiatives, freelance projects, or independent research.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">2. Projects under a job</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Add projects beneath the relevant job when they were part of your professional responsibilities. This makes it easier to connect your contribution to your employer and position.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">3. Combined Relevant Experience section</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Use a combined section when you want to highlight internships, volunteer assignments, academic projects, and paid work together. Make sure each entry clearly identifies its context.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Where to put the projects section on your resume</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Put projects where they'll do the most work, which means placing them higher when they're your strongest proof of relevant skills. Your most important qualifications should appear before less relevant information.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Situation</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Placement</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Student</td><td class="p-3 border-b border-gray-200">Below Education or above Experience</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Career changer</td><td class="p-3 border-b border-gray-200">Above Experience</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Experienced professional</td><td class="p-3 border-b border-gray-200">Below Experience</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Freelancer</td><td class="p-3 border-b border-gray-200">Below Summary or Experience</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Technical role</td><td class="p-3 border-b border-gray-200">Above Experience if projects demonstrate core technical skills</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>For example, a recent computer science graduate applying for a developer position may benefit from placing Projects immediately after Education. A senior software engineer with eight years of professional experience should generally prioritize Work Experience.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How to write project bullets that stand out</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Use this formula for every project bullet:</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Action verb + what you did + tools or methods + result.</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'>Start with specific verbs: developed, analyzed, designed, implemented, automated, coordinated, researched, optimized. Avoid vague phrases such as helped with, worked on, or participated in when you can explain your actual contribution. If you're stuck turning a task into a result, a <a href="https://www.flashfirejobs.com/resume-bullet-generator" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">resume bullet generator</a> can give you a first draft to edit.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Weak bullet</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Strong bullet</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Worked on a website</td><td class="p-3 border-b border-gray-200">Developed a responsive website using React and CSS, improving mobile navigation across five key pages</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Helped with data analysis</td><td class="p-3 border-b border-gray-200">Analyzed 12,000 customer records using SQL to identify three recurring purchasing patterns</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Managed social media</td><td class="p-3 border-b border-gray-200">Planned and published 30 campaign posts across Instagram and LinkedIn, increasing audience engagement by 18%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Assisted with budgeting</td><td class="p-3 border-b border-gray-200">Built an Excel budget model to track departmental expenses and identify a 10% reduction in projected costs</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Participated in a research project</td><td class="p-3 border-b border-gray-200">Conducted 25 structured interviews and analyzed responses to identify recurring customer experience issues</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>These are illustrative examples, not suggested achievements to copy. Replace the figures and outcomes with results you can verify.</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Common Mistake:</strong> Don't describe the entire project without explaining your role. If you worked in a group of four, identify the part you personally completed.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">12 project on resume examples by field</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Below are 12 examples of projects on a resume, each with a title line and 2 or 3 bullets, covering software development, healthcare, finance, design, and freelance work. Once you've picked your strongest entries, an <a href="https://www.flashfirejobs.com/ai-resume-summary-generator" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">AI resume summary generator</a> can pull those project achievements into your opening paragraph.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">1. Software development project</h3>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Inventory Management Web Application | Full-Stack Developer | Personal Project | Feb–Apr 2026</strong></p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Developed an inventory management application using React, Node.js, and MongoDB.</li>
+<li>Implemented product search, stock updates, and user authentication.</li>
+<li>Created automated low-stock alerts to help users monitor inventory levels.</li>
+</ul>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">2. Data analytics project</h3>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Retail Sales Performance Dashboard | Data Analyst | Academic Project | Jan–Mar 2026</strong></p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Cleaned 18,000 retail transaction records using Python and SQL.</li>
+<li>Built a Power BI dashboard to track revenue, product categories, and regional sales.</li>
+<li>Identified seasonal sales patterns and presented three recommendations for inventory planning.</li>
+</ul>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">3. Marketing campaign project</h3>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Digital Brand Awareness Campaign | Marketing Specialist | Freelance Project | Mar–May 2026</strong></p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Developed a six-week digital marketing campaign for a local lifestyle brand.</li>
+<li>Created 24 social media posts and coordinated email marketing content.</li>
+<li>Increased Instagram engagement by 22% during the campaign period.</li>
+</ul>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">4. Business or consulting project</h3>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Small Business Process Improvement | Business Analyst | Academic Consulting Project | Jan–Apr 2026</strong></p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Evaluated order processing and customer support workflows for a simulated retail business.</li>
+<li>Mapped operational bottlenecks and recommended three process improvements.</li>
+<li>Presented a revised workflow designed to reduce order handling delays.</li>
+</ul>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">5. Mechanical or civil engineering project</h3>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Automated Material Handling System | Mechanical Engineering Student | Capstone Project | Aug–Dec 2025</strong></p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Designed a conveyor-based material handling prototype using SolidWorks.</li>
+<li>Selected motor specifications and calculated load requirements for the proposed system.</li>
+<li>Tested the prototype under three load conditions and documented performance results.</li>
+</ul>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">6. UX or graphic design project</h3>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Mobile Banking App Redesign | UX Designer | Personal Project | Feb–Apr 2026</strong></p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Conducted usability research with 12 participants to identify navigation problems.</li>
+<li>Created user flows, wireframes, and high-fidelity prototypes in Figma.</li>
+<li>Redesigned the account overview and payment screens to simplify common user tasks.</li>
+</ul>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">7. Nursing or healthcare project</h3>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Patient Education and Discharge Planning Initiative | Nursing Student | Clinical Academic Project | Jan–Mar 2026</strong></p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Developed patient education materials covering medication schedules and post-discharge care.</li>
+<li>Reviewed educational content against clinical guidelines and instructor feedback.</li>
+<li>Created a discharge checklist addressing five common patient information needs.</li>
+</ul>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">8. Finance or accounting project</h3>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Financial Forecasting and Budget Analysis | Financial Analyst | Academic Project | Jan–Apr 2026</strong></p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Built a three-year financial forecast using Excel and historical financial statements.</li>
+<li>Analyzed operating expenses, revenue trends, and projected cash flow.</li>
+<li>Prepared a financial summary highlighting key cost drivers and budget recommendations.</li>
+</ul>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">9. Education or teaching project</h3>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Interactive Mathematics Learning Module | Instructional Designer | Academic Project | Feb–May 2026</strong></p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Designed five interactive lessons covering foundational algebra concepts.</li>
+<li>Created quizzes and practice exercises to reinforce problem-solving skills.</li>
+<li>Incorporated feedback from 10 student testers to improve lesson navigation and clarity.</li>
+</ul>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">10. Research project</h3>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Urban Air Quality Assessment | Research Assistant | University Research Project | Aug–Dec 2025</strong></p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Collected air quality readings from 15 monitoring locations across an urban study area.</li>
+<li>Used Excel and statistical analysis to compare particulate matter measurements.</li>
+<li>Prepared a research report identifying locations with consistently elevated readings.</li>
+</ul>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">11. Volunteer or nonprofit project</h3>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Community Food Distribution Campaign | Volunteer Coordinator | Nonprofit Project | Oct–Dec 2025</strong></p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Coordinated a team of 12 volunteers to organize weekly food distribution activities.</li>
+<li>Managed donation records, distribution schedules, and volunteer assignments.</li>
+<li>Helped distribute 800 food packages to households during the campaign.</li>
+</ul>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">12. Freelance project</h3>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>E-Commerce Website Optimization | Freelance Web Designer | Client Project | Jan–Mar 2026</strong></p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Redesigned a small retailer's e-commerce website using Shopify.</li>
+<li>Improved product navigation, mobile layouts, and checkout page structure.</li>
+<li>Implemented on-page SEO updates across 25 product pages.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>Adapt each structure to your actual contribution rather than copying an example word for word; recruiters recognize templated bullets, and so do applicant tracking systems scanning for repeated phrasing.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Academic projects on resume examples</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>List academic projects when they're relevant to the job, and focus on what you did rather than just the course name. Academic projects are particularly useful for students and recent graduates who need to demonstrate practical skills without extensive employment history.</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Example 1: Group project</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Consumer Behavior Research Study | Research Team Member | University Marketing Course | Sep–Nov 2025</strong></p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Collaborated with four students to investigate purchasing preferences among college consumers.</li>
+<li>Designed a survey and collected 120 responses to evaluate buying patterns.</li>
+<li>Analyzed the findings and presented recommendations for student-focused marketing campaigns.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Example 2: Individual project</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Python-Based Student Performance Analysis | Individual Research Project | Jan–Mar 2026</strong></p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Analyzed an academic dataset containing 2,000 student records using Python and Pandas.</li>
+<li>Examined relationships between attendance, study hours, and assessment results.</li>
+<li>Created visualizations to communicate the findings in a final research presentation.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>When listing academic projects, follow these guidelines:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Name the course:</strong> Include the course or department when it provides useful context.</li>
+<li><strong>Explain your contribution:</strong> For group work, distinguish your responsibilities from those of other members.</li>
+<li><strong>Include grades selectively:</strong> Add a grade only when it is particularly strong and relevant. It is not necessary to include a grade for every project.</li>
+<li><strong>Prioritize relevance:</strong> Choose projects that demonstrate skills requested in the job description.</li>
+</ul>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Capstone project on resume</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>A capstone project often goes near the top of a student resume because it's usually the biggest and most job-like piece of work completed during a degree program. It can demonstrate research, technical ability, teamwork, planning, and problem-solving.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Here is how to present it effectively:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Placement:</strong> Put an important capstone under Education or in a dedicated Projects section.</li>
+<li><strong>Team contribution:</strong> Explain the specific tasks you owned rather than claiming responsibility for the entire project.</li>
+<li><strong>Industry sponsor:</strong> If a company sponsored the project, identify it only if disclosure is permitted. Explain the business problem and your deliverable.</li>
+<li><strong>Results:</strong> Include testing results, completed prototypes, research findings, or measurable improvements.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>A capstone is also the project interviewers are most likely to ask about, so rehearse a two-minute walkthrough of your contribution before you apply. Practicing with an <a href="https://www.flashfirejobs.com/interview-buddy" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">interview buddy</a> is a fast way to tighten that answer.</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Capstone project on resume example 1: Business</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Customer Retention Strategy for a Subscription Business | Business Analyst | Business Capstone | Jan–Apr 2026</strong></p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Analyzed 1,500 simulated customer records to identify subscription cancellation patterns.</li>
+<li>Segmented customers by engagement, subscription duration, and purchase behavior.</li>
+<li>Presented a retention strategy with three targeted customer engagement recommendations.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Capstone project on resume example 2: Engineering</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Solar-Powered Water Pumping System | Mechanical Engineering Team Member | Engineering Capstone | Aug–Dec 2025</strong></p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Designed a solar-powered pumping prototype using CAD modeling and electrical load calculations.</li>
+<li>Evaluated panel output and pump performance under three simulated operating conditions.</li>
+<li>Documented design limitations and recommended improvements for system efficiency.</li>
+</ul>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">CV projects section</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>A CV projects section is common in academic and UK or European CVs, and it often includes more detail and more projects than a US resume. The appropriate length depends on the position, country, and professional or academic requirements.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Key differences include:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Length:</strong> A US resume is usually selective and tailored to a particular job, while an academic CV can include a more extensive record of relevant work.</li>
+<li><strong>Research projects:</strong> Academic CVs may include research objectives, methodologies, supervisors, and findings.</li>
+<li><strong>Publications:</strong> List published papers, conference presentations, and research outputs in separate sections when appropriate.</li>
+<li><strong>Funding:</strong> Include relevant research grants, fellowships, and funded project involvement, specifying your role.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>For international applications, follow the employer's requested CV format rather than assuming every country uses the same conventions.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Projects section for experienced professionals</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Experienced professionals usually list projects under each job, or use a short Selected Projects section if they're a consultant, project manager, or freelancer. The goal is to show high-impact work that isn't already obvious from standard job responsibilities. A <a href="https://www.flashfirejobs.com/resume-optimizer" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">resume optimizer</a> can flag which of those entries actually match the posting you're targeting.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Consider these practices:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Highlight major initiatives:</strong> Include product launches, system implementations, process improvements, and cross-functional projects.</li>
+<li><strong>Protect confidential information:</strong> Describe the business problem, your responsibilities, methods, and outcomes without naming clients or disclosing proprietary data, internal documents, or restricted financials. Write "a Fortune 500 logistics client" instead of the company name, and check your NDA and employer policy before you submit.</li>
+<li><strong>Remove outdated projects:</strong> Drop older projects when newer accomplishments demonstrate the same skills more effectively.</li>
+<li><strong>Avoid repetition:</strong> Don't list a project separately if the same accomplishment is already explained clearly under your employment history.</li>
+</ul>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How many projects should you list?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>List 2 to 4 projects, ordered by how relevant they are to the job, not simply by completion date. Quality matters more than quantity.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Give each project 2 or 3 bullets, and keep your resume to one page if you're early in your career and can do so without removing important information. Experienced professionals can use additional space when their career history warrants it.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Common projects section mistakes</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>A poorly organized projects section can make relevant experience difficult to find. Avoid these mistakes when preparing your resume.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Mistake</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Fix</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Listing every project</td><td class="p-3 border-b border-gray-200">Include only 2 to 4 relevant examples</td></tr>
+<tr><td class="p-3 border-b border-gray-200">No results</td><td class="p-3 border-b border-gray-200">Explain the outcome or deliverable</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Vague titles</td><td class="p-3 border-b border-gray-200">Use descriptive project names</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Group work described as solo work</td><td class="p-3 border-b border-gray-200">State your individual contribution</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Outdated projects</td><td class="p-3 border-b border-gray-200">Prioritize recent, relevant work</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Broken links</td><td class="p-3 border-b border-gray-200">Test every portfolio or repository link</td></tr>
+</tbody>
+</table>
+</div>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">ATS tips for your projects section</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Your projects section should be easy for applicant tracking systems (ATS) and recruiters to read. Follow these practices:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Use a standard heading:</strong> Name the section Projects, Relevant Projects, or Academic Projects. Nonstandard labels like "Things I've Built" can cause parsing errors — run the file through an <a href="https://www.flashfirejobs.com/ats-score-checker" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">ATS score checker</a> if you're unsure.</li>
+<li><strong>Avoid tables and columns in your actual resume:</strong> Use a simple, single-column layout with conventional headings.</li>
+<li><strong>Match relevant tool names:</strong> Include technologies and methods that genuinely reflect both your experience and the job description. A <a href="https://www.flashfirejobs.com/cv-keyword-scanner" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">CV keyword scanner</a> will show which terms from the posting are missing from your draft.</li>
+<li><strong>Use plain-text links:</strong> Add readable portfolio, GitHub, or project URLs rather than relying on complicated graphics or icons.</li>
+<li><strong>Keep formatting consistent:</strong> Use recognizable dates, clear titles, and standard bullet points.</li>
+<li><strong>Check your document:</strong> Save your resume in the requested file format, then confirm the text stays readable when copied into a plain-text editor. A <a href="https://www.flashfirejobs.com/resume-parser" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">resume parser</a> shows you the same stripped-down version an employer's system sees.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>Read our guide on <a href="https://www.flashfirejobs.com/blog/check-if-resume-is-ats-friendly" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">how to check if your resume is ATS-friendly</a> for more formatting and screening tips.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Resume template with a projects section</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Use this plain-text structure as a starting point and adjust the order based on your experience and how relevant your projects are. If you'd rather start from a formatted file, an <a href="https://www.flashfirejobs.com/ai-resume-builder" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">AI resume builder</a> will set up the same sections for you.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>YOUR NAME</p>
+<p style='margin-bottom:12px; line-height:1.7;'>City, State | Email | Phone | LinkedIn | Portfolio</p>
+<p style='margin-bottom:12px; line-height:1.7;'>PROFESSIONAL SUMMARY</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Recent graduate with experience in data analysis,</p>
+<p style='margin-bottom:12px; line-height:1.7;'>dashboard development, and business reporting.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>EDUCATION</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Bachelor of Science in Information Systems</p>
+<p style='margin-bottom:12px; line-height:1.7;'>ABC University | May 2026</p>
+<p style='margin-bottom:12px; line-height:1.7;'>PROJECTS</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Retail Sales Performance Dashboard</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Data Analyst | Academic Project | Jan–Mar 2026</p>
+<p style='margin-bottom:12px; line-height:1.7;'>- Cleaned 15,000 sales records using Python and SQL.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>- Built a Power BI dashboard to monitor sales trends.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>- Identified seasonal patterns for inventory planning.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>WORK EXPERIENCE</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Intern | XYZ Company | Jun–Aug 2025</p>
+<p style='margin-bottom:12px; line-height:1.7;'>- Supported weekly business reporting.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>- Organized operational data using Excel.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>SKILLS</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Python | SQL | Power BI | Excel | Data Visualization</p>
+<p style='margin-bottom:12px; line-height:1.7;'>If you have substantial professional experience, move Work Experience above Projects. If you're a student, place Education and Projects closer to the top.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Tailor your projects section for every job with FlashFire</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>The FlashFire AI job application platform finds matching roles, tailors your resume with the ATS keywords each one calls for, and submits and tracks every application from a single dashboard. Pair it with the <a href="https://www.flashfirejobs.com/resume-headline-generator" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">resume headline generator</a> so the top of your resume shifts with each application the same way your projects section does. <a href="https://www.flashfirejobs.com/pricing" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">See plans and pricing</a> to get started.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Frequently asked questions</h2>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How do I add a projects section to my resume?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Add a section titled Projects or Relevant Projects and include 2 to 4 projects related to your target position. For each entry, provide a clear title, your role, dates, relevant tools, and 2 or 3 bullets describing your contribution and results. Prioritize projects that demonstrate skills not already covered by your employment history.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Where does the projects section go on a resume?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Place the projects section according to your experience and career goals. Students and recent graduates can put it below Education or above Work Experience. Career changers may place it above employment history to demonstrate relevant skills. Experienced professionals generally include projects under their relevant jobs or below Work Experience.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How many projects should I put on my resume?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Include 2 to 4 relevant projects on most resumes. Students and career changers can prioritize academic, personal, and freelance projects, while experienced professionals should focus on major accomplishments. Give each project 2 or 3 concise bullets and remove entries that don't strengthen your application.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Can I put academic projects on my resume?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Yes. Academic projects are valuable when they demonstrate skills relevant to the position. Include capstones, research assignments, technical projects, and group work. Explain your individual contribution, identify the tools you used, and describe the deliverable or outcome. You can list them under Education or in a separate Projects section.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How do I list a capstone project on my resume?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Include the capstone title, your role, institution or academic context, dates, tools, and 2 or 3 achievement-focused bullets. Describe the problem you addressed, your individual contribution, and the final outcome. If the project involved an industry sponsor, mention the organization only when disclosure is permitted.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Should I put personal projects on my resume?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Yes, if they demonstrate relevant skills or initiative. Personal projects can include websites, applications, research, design portfolios, and independent business initiatives. Identify them as personal projects and explain what you built, which tools you used, and what you achieved. Avoid including unfinished or unrelated work.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What is the difference between a CV projects section and a resume projects section?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A US resume generally includes a selective list of projects tailored to a specific job. A CV projects section, particularly in academic applications, can provide a more comprehensive record of research, publications, presentations, and funded projects. The expected level of detail depends on the country and application requirements.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Can I list group projects on my resume?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Yes. Group projects demonstrate collaboration, communication, and teamwork. However, explain your individual contribution rather than presenting the entire team's work as your own. Mention your responsibilities, the tools or methods you handled, and the team's final deliverable where relevant.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Should experienced professionals include a projects section?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Yes, when selected projects demonstrate achievements beyond their regular job responsibilities. Consultants, engineers, project managers, and technology professionals may benefit from a Selected Projects section. Otherwise, include significant projects under the relevant employer to avoid repeating information already covered in Work Experience.</p>`,
+  },
+  {
     id: 584,
     slug: "h1b-visa-stamping",
     title: "Stamping for H1B visa: 2026 process, appointments and delays",
