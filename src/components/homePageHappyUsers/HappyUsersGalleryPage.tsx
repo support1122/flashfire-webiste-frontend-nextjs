@@ -265,6 +265,7 @@ export default function HappyUsersGalleryPage({
                         onClick={() => handlePlay(index)}
                         priority
                         sizes="(max-width: 768px) 100vw, 320px"
+                        fit="cover"
                       />
                     </div>
                     {/* Play Button Overlay */}
