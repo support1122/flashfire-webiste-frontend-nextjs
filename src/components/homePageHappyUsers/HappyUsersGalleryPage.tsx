@@ -14,7 +14,7 @@ const videos = [
     name: "Anjali Shah",
     company: "Skyworks Solutions, Inc.",
     linkedinUrl: "https://www.linkedin.com/in/anjalishah6198/",
-    profileImage: "/images/thumbnail-anjali.png",
+    profileImage: "/images/anjali-thumnail.png",
     smallProfileImage: "https://pub-4518f8276e4445ffb4ae9629e58c26af.r2.dev/anjali.jpeg",
   },
   {
@@ -22,7 +22,7 @@ const videos = [
     name: "Rijul Jain",
     company: "Wise",
     linkedinUrl: "https://www.linkedin.com/in/-rijuljain-/",
-    profileImage: "/images/thumbnail-rijul.png",
+    profileImage: "/images/rijul-thumbnail.png",
     smallProfileImage: "https://pub-4518f8276e4445ffb4ae9629e58c26af.r2.dev/rijul.jpg"
   },
   {
@@ -30,7 +30,7 @@ const videos = [
     name: "Aryan Gupta",
     company: "IBM",
     linkedinUrl: "#",
-    profileImage: "/images/thumbnail-aryan.png",
+    profileImage: "/images/aryan-thumbnail.png",
     smallProfileImage: "https://pub-4518f8276e4445ffb4ae9629e58c26af.r2.dev/aryan.jpg"
   },
 ];
