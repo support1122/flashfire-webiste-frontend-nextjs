@@ -391,20 +391,13 @@ export default function HomePagePricingPlans() {
   return (
     <section
       id="pricing"
-      className="relative overflow-hidden bg-[#fffefd] py-14 sm:py-20 pb-20 sm:pb-24 px-4 sm:px-6 lg:px-8 font-['Satoshi',sans-serif] text-center min-h-fit"
+      className="relative overflow-hidden bg-white py-12 sm:py-16 pb-20 sm:pb-24 px-4 sm:px-6 lg:px-8 font-['Space_Grotesk',sans-serif] text-center min-h-fit"
     >
-      <div id="pricing-heading" className="relative mx-auto mb-10 w-full max-w-[900px] sm:mb-12">
-        <span className="mb-3 block text-[11px] font-bold uppercase tracking-[0.16em] text-[#ff5a1f] sm:text-xs">
-          Simple, transparent pricing
-        </span>
-        <h2 className="mx-auto max-w-[800px] font-bold capitalize leading-[110%] tracking-[-0.03em] text-[#02060A] text-balance text-[1.75rem] min-[769px]:text-[2.4rem] min-[1025px]:text-[50.84px]">
-          Choose Your{" "}
-          <span className="bg-gradient-to-r from-[#d84a22] via-[#f05a23] to-[#ff7a2a] bg-clip-text text-transparent">
-            Career Acceleration
-          </span>{" "}
-          Plan
+      <div id="pricing-heading" className="relative mx-auto mb-8 sm:mb-12 w-full max-w-4xl">
+        <h2 className="text-2xl sm:text-3xl md:text-[2.5rem] lg:text-[3.15rem] font-bold mb-3 sm:mb-4 text-[#393939] leading-tight px-2 capitalize lg:whitespace-nowrap">
+          Choose Your Career Acceleration Plan
         </h2>
-        <p className="mx-auto mt-4 max-w-[640px] text-[15px] font-medium leading-[145%] tracking-[-0.02em] text-[#02060A] md:text-[20px] md:leading-[139%]">
+        <p className="max-w-[43rem] mx-auto text-[#393939] text-sm sm:text-[1.05rem] lg:text-[1.2rem] leading-relaxed px-2">
           All plans include our AI-powered job matching and application
           automation.
           <strong> Save 150+ hours monthly</strong> while we work for you 24/7.
@@ -414,8 +407,8 @@ export default function HomePagePricingPlans() {
       <div
         className={`relative grid grid-cols-1 sm:grid-cols-2 ${
           pricingPlans.length >= 4
-            ? "lg:grid-cols-4 gap-5 xl:gap-6 max-w-[1400px]"
-            : "lg:grid-cols-3 gap-7 xl:gap-9 max-w-[1200px]"
+            ? "lg:grid-cols-4 gap-6 xl:gap-8 max-w-[1400px]"
+            : "lg:grid-cols-3 gap-10 xl:gap-14 max-w-[1200px]"
         } mb-6 items-stretch mx-auto`}
       >
         {pricingPlans.map((plan, index) => (
@@ -433,7 +426,7 @@ export default function HomePagePricingPlans() {
             highlight={plan.highlight}
             paymentLink={plan.paymentLink}
             allPlans={pricingPlans}
-            visualHighlight={plan.highlight}
+            visualHighlight={false}
             onUpgradeClick={(planTitle) => handleUpgradeClick(planTitle, index)}
             isUpgradeOptionsVisible={selectedPlanForUpgrade === plan.title}
             onBoosterClick={(planTitle) => handleBoosterClick(planTitle, index)}
@@ -443,7 +436,7 @@ export default function HomePagePricingPlans() {
           />
         ))}
       </div>
-      <p className="text-center text-xs sm:text-sm text-[#7d706a] mb-[76px] max-w-[1200px] mx-auto">
+      <p className="text-center text-sm text-gray-500 mb-[91px] max-w-[1200px] mx-auto">
         All plans include applications and recruiter emails sent on your behalf.
       </p>
 
@@ -473,14 +466,12 @@ export default function HomePagePricingPlans() {
                         </p>
                       </div>
                       <button
-                        type="button"
-                        aria-label="Close booster add-on options"
                         onClick={() => {
                           setSelectedPlanForBooster(null);
                           setSelectedBoosterPlanIndex(null);
                           setSelectedBoosterIndex(null);
                         }}
-                        className="absolute top-0 right-0 flex h-8 w-8 items-center justify-center rounded-full bg-[#fff1e9] text-[#ff4c00] font-semibold text-xs transition-colors hover:bg-[#ffe0d2] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ff4c00] focus-visible:ring-offset-2"
+                          className="absolute top-0 right-0 flex h-7 w-7 items-center justify-center rounded-full bg-[#fff1e9] text-[#ff4c00] font-semibold text-xs hover:bg-[#ffe0d2]"
                       >
                         ✕
                       </button>
@@ -494,7 +485,7 @@ export default function HomePagePricingPlans() {
                             setSelectedBoosterIndex(index);
                             openCheckout(option.paymentUrl);
                           }}
-                          className={`w-full text-left p-3 rounded-lg border transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ff4c00] focus-visible:ring-offset-2 ${
+                          className={`w-full text-left p-3 rounded-md border transition-all duration-200 ${
                             selectedBoosterIndex === index
                               ? "bg-[#ff4c00] border-[#ff4c00] text-white shadow-[0_8px_20px_rgba(255,76,0,0.2)]"
                               : "bg-[#fffaf7] border-[#f3dfd5] text-black hover:bg-[#fff1e9] hover:border-[#ffb99d]"
@@ -527,8 +518,6 @@ export default function HomePagePricingPlans() {
                         </p>
                       </div>
                       <button
-                        type="button"
-                        aria-label="Close upgrade plan options"
                         onClick={() => {
                           setSelectedPlanForUpgrade(null);
                           setSelectedPlanIndex(null);
@@ -606,7 +595,7 @@ export default function HomePagePricingPlans() {
                           setSelectedBoosterPlanIndex(null);
                           setSelectedBoosterIndex(null);
                         }}
-                        className="absolute top-0 right-0 flex h-8 w-8 items-center justify-center rounded-full bg-[#fff1e9] text-[#ff4c00] font-semibold text-xs transition-colors hover:bg-[#ffe0d2] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ff4c00] focus-visible:ring-offset-2"
+                        className="absolute top-0 right-0 flex h-7 w-7 items-center justify-center rounded-full bg-[#fff1e9] text-[#ff4c00] font-semibold text-xs hover:bg-[#ffe0d2]"
                       >
                         ✕
                       </button>
@@ -705,9 +694,9 @@ export default function HomePagePricingPlans() {
       )}
 
       {/* === Risk-Free Section === */}
-      <div className="relative mx-auto mt-12 sm:mt-16 mb-6 sm:mb-8 w-full max-w-[1393px] min-h-[229px] overflow-hidden rounded-[24px] border border-[#f0ddd5] bg-[linear-gradient(135deg,#fff7f2_0%,#fff_52%,#fff4ed_100%)] p-1 shadow-[0_18px_50px_rgba(45,31,23,0.07)]">
+      <div className="relative mx-auto mt-12 sm:mt-16 mb-6 sm:mb-8 w-full max-w-[1393px] min-h-[229px] bg-white border border-[#8f8f8f] p-[3px]">
 
-      <div className="flex min-h-[221px] items-center rounded-[20px] border border-[#f7e4dc] bg-white/75 px-5 py-7 sm:px-8 lg:px-[72px] lg:py-[32px]">
+      <div className="flex min-h-[221px] items-center border-[3px] border-[#ffc7b4] bg-white px-5 py-7 sm:px-8 lg:px-[72px] lg:py-[32px]">
         <div className="flex w-full flex-col items-center justify-center gap-8 lg:flex-row lg:justify-between lg:gap-0">
           {/* Left Section */}
           <div className="flex w-full max-w-[720px] flex-col items-center gap-6 sm:flex-row sm:items-center lg:gap-[65px]">
