@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo } from "react";
-import { Check } from "lucide-react";
+import { FaBolt } from "react-icons/fa";
 import { trackButtonClick } from "@/src/utils/PostHogTracking";
 import { GTagUTM } from "@/src/utils/GTagUTM";
 
@@ -132,84 +132,134 @@ export default function PricingCard({
     return paymentLink;
   }, [paymentLink]);
 
+  const maxFeatureCount = useMemo(() => {
+    if (!allPlans || allPlans.length === 0) return features.length;
+    return Math.max(features.length, ...allPlans.map((plan) => plan.features.length));
+  }, [allPlans, features.length]);
+
   const isDarkCard = visualHighlight ?? highlight;
-  const cardTextClass = "text-[#02060A]";
-  const mutedTextClass = "text-[#545b65]";
-  const topTextClass = isDarkCard ? "text-white" : "text-[#02060A]";
-  const topBgClass = isDarkCard ? "bg-[#ff5a1f]" : "bg-[#fffaf7]";
-  const notchClass = "absolute -top-[9px] h-[18px] w-[18px] rounded-full bg-[#fffefd]";
-  const checkClass = "mt-[1px] flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full bg-[#fff1e9] text-[#ff5a1f]";
+  const cardTextClass = isDarkCard ? "text-white" : "text-[#262626]";
+  const mutedTextClass = isDarkCard ? "text-white/78" : "text-[#262626]/70";
+  const dividerClass = isDarkCard ? "border-white/30" : "border-black/35";
+  const tabMainWidth = 154;
+  const tabStepOneLeft = tabMainWidth;
+  const tabStepTwoLeft = tabMainWidth + 16;
+  const tabSquareLeft = tabMainWidth + 40;
+  const tabTotalWidth = tabMainWidth + 68;
 
   return (
-    <div className="group flex h-full w-full flex-col">
+    <div className="group flex h-full w-full flex-col pt-9">
       <div
-        className={`relative flex flex-1 flex-col border-[6px] bg-white text-left transition-all duration-300 group-hover:-translate-y-1 group-hover:shadow-[0_16px_40px_rgba(31,20,14,0.08)] ${isDarkCard ? "border-[#ff5a1f]" : "border-[#fcf9f7]"}`}
+        className="relative z-0 ml-1 h-[58px] max-w-[92%] transition-transform duration-300 group-hover:-translate-y-1"
+        style={{ width: tabTotalWidth }}
       >
-        {/* Ticket stub: plan name and price */}
-        <div className={`px-5 pb-5 pt-5 ${topBgClass}`}>
-          <div className="flex min-h-[24px] items-center justify-between gap-2">
-            <span className={`text-[11px] font-bold uppercase tracking-[0.14em] ${isDarkCard ? "text-white" : "text-[#ff5a1f]"}`}>
-              {title}
-            </span>
-            {tag && (
-              <span className={`whitespace-nowrap rounded-full px-2.5 py-1 text-[0.6rem] font-bold uppercase tracking-wide text-white ${isDarkCard ? "bg-white !text-[#ff5a1f]" : "bg-[#02060A]"}`}>
-                {tag}
-              </span>
-            )}
+        <div
+          className="absolute left-0 top-0 h-[42px] rounded-tl-[6px] bg-[#262626]"
+          style={{ width: tabMainWidth }}
+        />
+        <div
+          className="absolute top-[12px] h-[46px] w-4 bg-[#262626]"
+          style={{ left: tabStepOneLeft }}
+        />
+        <div
+          className="absolute top-[28px] h-5 w-4 bg-[#262626]"
+          style={{ left: tabStepTwoLeft }}
+        />
+        <div
+          className="absolute top-[12px] h-4 w-4 bg-[#262626]"
+          style={{ left: tabSquareLeft }}
+        />
+        <div
+          className="absolute left-0 top-0 flex h-[42px] items-center px-6"
+          style={{ width: tabMainWidth }}
+        >
+          <span className="truncate text-[15px] font-medium uppercase text-white">
+            {title}
+          </span>
+        </div>
+      </div>
+      <div
+        className={`relative z-10 -mt-[22px] flex flex-1 flex-col rounded-[14px] border border-black p-5 sm:p-6 text-left shadow-[-5px_6px_0_0_#000] transition-transform duration-300 group-hover:-translate-y-1 ${isDarkCard ? "bg-black" : "bg-white"}`}
+      >
+        {tag && (
+          <div
+            className={`absolute right-5 top-5 text-white text-[0.65rem] sm:text-xs font-semibold rounded px-2 sm:px-3 py-1 ${tag === "MOST POPULAR" ? "bg-[#ff4c00]" : "bg-[#262626]"
+              }`}
+          >
+            {tag}
           </div>
+        )}
 
-          <div className="mt-4 flex flex-wrap items-baseline gap-x-2">
-            <h3 className={`text-[2.35rem] font-extrabold leading-none tracking-[-0.03em] ${topTextClass}`}>
-              {formattedPrice}
-            </h3>
-            {oldPrice && (
-              <span className={`text-sm line-through ${isDarkCard ? "text-white/70" : "text-[#8b9099]"}`}>
+        <div className="mb-4 pt-6 sm:pt-7">
+          {/* Old price + Discount tag */}
+          {oldPrice && (
+            <div className="flex items-center gap-2 mb-1">
+              <span className={`text-sm line-through ${isDarkCard ? "text-white/45" : "text-gray-400"}`}>
                 {oldPrice}
               </span>
-            )}
+
+              {discountPercent > 0 && (
+                <span className="bg-orange-100 text-[#ff4c00] text-[11px] font-semibold px-2 py-[2px] rounded-full">
+                  Save {discountPercent}%
+                </span>
+              )}
+            </div>
+          )}
+
+          {/* Main price */}
+          <div className="flex flex-wrap items-end gap-x-1.5 gap-y-1">
+            <h3 className={`text-3xl sm:text-[2.35rem] font-extrabold leading-none tracking-[-0.02em] ${cardTextClass}`}>
+              {formattedPrice}
+            </h3>
           </div>
-
-          <p className={`mt-2 text-[0.8rem] font-medium ${isDarkCard ? "text-white/90" : "text-[#545b65]"}`}>
-            {subTitle}
-            {oldPrice && discountPercent > 0 ? ` · Save ${discountPercent}%` : ""}
-          </p>
         </div>
 
-        {/* Perforation */}
-        <div className="relative" aria-hidden="true">
-          <div className={`border-t border-dashed ${isDarkCard ? "border-[#ffb99d]" : "border-[#f0d5c8]"}`} />
-          <span className={`${notchClass} -left-[10px]`} />
-          <span className={`${notchClass} -right-[10px]`} />
-        </div>
 
-        <div className="flex flex-1 flex-col px-5 pb-5 pt-5">
-          <ul className="mb-5 list-none space-y-3.5 p-0">
-            {inheritsFrom && (
-              <li className="flex items-start gap-2.5">
-                <span className={checkClass}>
-                  <Check className="h-3 w-3" strokeWidth={3} />
-                </span>
-                <span className={`min-w-0 text-[0.85rem] font-bold leading-snug ${cardTextClass}`}>
+
+        <hr className={`mb-5 border-t ${dividerClass}`} />
+
+        <ul className="list-none p-0 mb-4 sm:mb-5">
+          <li className={`flex items-start gap-3 mb-5 ${cardTextClass}`}>
+            <span className="mt-0.5 flex h-[18px] w-[18px] shrink-0 items-center justify-center">
+              <FaBolt className="text-[#ff4c00] text-[16px]" />
+            </span>
+            <span className="min-w-0">
+              <strong className="block text-[0.95rem] font-extrabold leading-tight text-[#ff4c00]">
+                {subTitle}
+              </strong>
+            </span>
+          </li>
+          {inheritsFrom && (
+            <li className={`flex items-start gap-3 mb-5 ${cardTextClass}`}>
+              <span className="mt-0.5 flex h-[18px] w-[18px] shrink-0 items-center justify-center">
+                <FaBolt className="text-[#ff4c00] text-[16px]" />
+              </span>
+              <span className="min-w-0">
+                <strong className={`block text-[0.95rem] font-extrabold leading-tight ${isDarkCard ? "text-white/60" : "text-[#262626]/50"}`}>
                   Everything in {inheritsFrom.charAt(0) + inheritsFrom.slice(1).toLowerCase()} +
+                </strong>
+              </span>
+            </li>
+          )}
+          {features.map((feature, i) => (
+            <li
+              key={i}
+              className={`flex items-start gap-3 mb-5 last:mb-0 ${cardTextClass}`}
+            >
+              <span className="mt-0.5 flex h-[18px] w-[18px] shrink-0 items-center justify-center">
+                <FaBolt className="text-[#ff4c00] text-[16px]" />
+              </span>
+              <span className="min-w-0">
+                <strong className={`block text-[0.95rem] font-extrabold leading-tight ${cardTextClass}`}>
+                  {feature.title}
+                </strong>
+                <span className={`mt-1 block text-[0.8rem] leading-snug ${mutedTextClass}`}>
+                  {feature.description}
                 </span>
-              </li>
-            )}
-            {features.map((feature, i) => (
-              <li key={i} className="flex items-start gap-2.5">
-                <span className={checkClass}>
-                  <Check className="h-3 w-3" strokeWidth={3} />
-                </span>
-                <span className="min-w-0">
-                  <strong className={`block text-[0.85rem] font-semibold leading-snug ${cardTextClass}`}>
-                    {feature.title}
-                  </strong>
-                  <span className={`mt-0.5 block text-[0.75rem] leading-snug ${mutedTextClass}`}>
-                    {feature.description}
-                  </span>
-                </span>
-              </li>
-            ))}
-          </ul>
+              </span>
+            </li>
+          ))}
+        </ul>
 
         <div className="mt-auto">
 
@@ -218,7 +268,7 @@ export default function PricingCard({
       </p> */}
 
           <button
-            className={`w-full cursor-pointer px-4 py-3 text-[15px] font-bold text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ff5a1f] focus-visible:ring-offset-2 ${isDarkCard ? "bg-[#ff5a1f] hover:bg-[#e04d18]" : "bg-[#02060A] hover:bg-[#ff5a1f]"}`}
+            className="border border-black bg-black py-3 sm:py-[0.9rem] px-3 sm:px-4 font-semibold text-sm sm:text-[0.95rem] rounded-md w-full cursor-pointer text-white transition-all duration-300 hover:bg-[#222]"
             onClick={() => {
               const utmSource = typeof window !== "undefined"
                 ? localStorage.getItem("utm_source") || "WEBSITE"
@@ -273,9 +323,9 @@ export default function PricingCard({
           >
             Start Now
           </button>
-          </div>
         </div>
       </div>
+
     </div>
   );
 }
