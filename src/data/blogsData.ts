@@ -28,6 +28,428 @@ export type BlogPost = {
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const blogPosts: BlogPost[] = (([] as any[]).concat([
   {
+    id: 600,
+    slug: "how-long-should-a-resume-summary-be",
+    title: "How long should a resume summary be",
+    metaTitle: "How Long Should a Resume Summary Be? Tested, Honest Limits",
+    metaDescription: "How long should a resume summary be? 50 to 80 words across 3 to 4 lines, with exact counts by career stage and a 118-word summary cut to 68. See the table.",
+    excerpt: "A resume summary should be 50 to 80 words, or 3 to 4 lines. How long should a resume summary be at senior level: 5 lines and 100 words, maximum. New grads stop at 3 lines. Past 5 lines, recruiters skip the block entirely and read your job titles instead.",
+    date: "Dec 7, 2026",
+    lastUpdated: "Dec 7, 2026",
+    readTime: "12 min",
+    category: "Resume Writing",
+    tags: ["Resume Writing", "Resume Tips", "Professional Summary", "Career Tips"],
+    author: {
+      name: "Riya Sharma",
+      bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
+    },
+    image: "/images/blog/how-long-should-a-resume-summary-be.webp",
+    categoryColor: "bg-blue-100 text-blue-600",
+    content: `<p style='margin-bottom:12px; line-height:1.7;'>A resume summary should be 50 to 80 words, or 3 to 4 lines. How long should a resume summary be at senior level: 5 lines and 100 words, maximum. New grads stop at 3 lines. Past 5 lines, recruiters skip the block entirely and read your job titles instead.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How long should a resume summary be for each career stage?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Resume summary length moves with years of experience, from 2 lines for a new graduate to 5 lines for a director. A resume summary is the 2 to 5 line block directly under your contact details that states your title, your years in the field, and one quantified result. The table below sets the counts by stage, and the pattern is simple: the more years you have, the more lines you earn, up to a hard ceiling of 5.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Career stage</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Words</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Lines</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Format that works</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Student, F-1 or new graduate, 0 to 2 years</td><td class="p-3 border-b border-gray-200">30 to 50</td><td class="p-3 border-b border-gray-200">2 to 3</td><td class="p-3 border-b border-gray-200">One paragraph, no first person</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Early career, 2 to 5 years</td><td class="p-3 border-b border-gray-200">50 to 70</td><td class="p-3 border-b border-gray-200">3</td><td class="p-3 border-b border-gray-200">One paragraph with 1 metric</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Mid career, 5 to 12 years</td><td class="p-3 border-b border-gray-200">60 to 80</td><td class="p-3 border-b border-gray-200">3 to 4</td><td class="p-3 border-b border-gray-200">One paragraph with 2 metrics</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Senior, director, 12 years and up</td><td class="p-3 border-b border-gray-200">70 to 100</td><td class="p-3 border-b border-gray-200">4 to 5</td><td class="p-3 border-b border-gray-200">Paragraph, or 3 bullets of 1 line each</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Career changer, any years</td><td class="p-3 border-b border-gray-200">50 to 70</td><td class="p-3 border-b border-gray-200">3 to 4</td><td class="p-3 border-b border-gray-200">Paragraph naming the old field and the new one</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Academic or federal CV</td><td class="p-3 border-b border-gray-200">100 to 150</td><td class="p-3 border-b border-gray-200">5 to 8</td><td class="p-3 border-b border-gray-200">Paragraph plus a research focus line</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>Two career offices land inside those ranges. The UCLA Career Center puts a professional summary at 2 to 4 lines and tells students to drop full sentences so no "I" appears. The University of Arizona career center caps it at 2 to 3 sentences and says that anything past 3 lines should become a bulleted Summary of Qualifications section instead.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Experience is not the only thing that sets length. Among employers responding to the National Association of Colleges and Employers Job Outlook 2026 survey, <a href="https://naceweb.org/job-market/trends-and-predictions/what-students-need-to-know-about-the-skills-based-hiring-process" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">70% report using skills-based hiring</a>, up from 65% the year before, which means your 60 words have to carry evidence of a skill, not an adjective about your work ethic.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Mid-career candidates coming out of a layoff feel pressure to write more, and the market explains why. The U.S. Bureau of Labor Statistics reported <a href="https://www.bls.gov/opub/ted/2026/1-8-million-people-had-been-unemployed-27-weeks-or-longer-in-july-2026.htm" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">1.8 million people unemployed for 27 weeks or longer in July 2026</a>. Long searches tempt people into a 6 line summary that explains the gap. Explain the gap in the cover letter or the interview. The summary stays at 4 lines.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">What one line of a resume actually holds?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>One line on a standard resume holds 12 to 17 words, so a 3 line summary is roughly 45 words and a 5 line summary is roughly 80. Line count beats word count as a target because the recruiter sees lines, not words. Measure your own page before trusting any number in any article, including this one.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Approximate words per line, at 1 inch side margins:</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Layout</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Font and size</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Words per line</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>4 line summary holds</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Single column, 6.5 inch text width</td><td class="p-3 border-b border-gray-200">Calibri 11</td><td class="p-3 border-b border-gray-200">15 to 17</td><td class="p-3 border-b border-gray-200">60 to 68 words</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Single column, 6.5 inch text width</td><td class="p-3 border-b border-gray-200">Arial 10.5</td><td class="p-3 border-b border-gray-200">13 to 15</td><td class="p-3 border-b border-gray-200">52 to 60 words</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Single column, 6.5 inch text width</td><td class="p-3 border-b border-gray-200">Garamond 11</td><td class="p-3 border-b border-gray-200">16 to 18</td><td class="p-3 border-b border-gray-200">64 to 72 words</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Two column template, 4.2 inch main column</td><td class="p-3 border-b border-gray-200">Calibri 10.5</td><td class="p-3 border-b border-gray-200">9 to 11</td><td class="p-3 border-b border-gray-200">36 to 44 words</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>The two column row is where people get hurt. A 70 word summary that filled 4 lines in a Word document becomes 7 lines in a two column Canva template, and the block swallows a third of the visible page.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Short wins because the first pass is fast. Ladders ran an eye-tracking study of professional recruiters and found <a href="https://www.prnewswire.com/news-releases/ladders-updates-popular-recruiter-eye-tracking-study-with-new-key-insights-on-how-job-seekers-can-improve-their-resumes-300744217.html" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">an average of 7.4 seconds on the initial resume screen</a> in its 2018 update, up from about 6 seconds in its 2012 version. That 2018 figure is the most recent formal eye-tracking number available, and it has not been replaced. Seven seconds buys you 3 lines of reading, which is the whole argument for a 3 line summary.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How long a professional summary should be on a resume versus LinkedIn?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>A professional summary on a resume runs 50 to 80 words, while a LinkedIn About section runs 200 to 400 words because LinkedIn hides everything after roughly 3 lines behind a "see more" link and gives you unlimited room underneath it. Writing one text for both is the most common length mistake across these four formats.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Format</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Length</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Use it when</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Resume summary</td><td class="p-3 border-b border-gray-200">50 to 80 words, 3 to 4 lines</td><td class="p-3 border-b border-gray-200">You have 2 or more years in the field you are applying to</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Resume objective</td><td class="p-3 border-b border-gray-200">1 to 2 sentences, 25 to 35 words</td><td class="p-3 border-b border-gray-200">You are a student, a career changer, or relocating, and the reader needs your intent</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Summary of qualifications</td><td class="p-3 border-b border-gray-200">3 to 5 bullets, 1 line each</td><td class="p-3 border-b border-gray-200">Your strengths do not connect into a single paragraph</td></tr>
+<tr><td class="p-3 border-b border-gray-200">LinkedIn About section</td><td class="p-3 border-b border-gray-200">200 to 400 words, first 3 lines load visibly</td><td class="p-3 border-b border-gray-200">Recruiters find you through search and you need keywords plus voice</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>The first 3 lines of your About section do the same job as the whole resume summary, so write those 3 lines first and treat the rest as the long version. Recruiter search behaves differently from a human read, which is why <a href="https://www.flashfirejobs.com/features/linkedin-profile-optimization" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">LinkedIn profile keywords</a> belong in the headline and the opening lines rather than buried at word 300.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">CV summary length for academic and non-US applications</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>A CV summary runs 100 to 150 words, roughly double the resume figure, because the document it opens is longer and the reader expects a research or practice focus rather than a pitch. How long should a CV summary be in the UK, Ireland or Australia: 4 to 6 lines, written as a personal profile under your name.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Three specifics worth knowing. A Europass CV has no free summary block, so your text goes in the "About me" field and gets truncated in the generated PDF past about 150 words. A US academic CV puts the research statement in 5 to 8 lines and lets the publication list carry the evidence. A federal USAJOBS resume has no length ceiling at all, and a 150 word summary there is normal rather than excessive.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Summary length for F-1 OPT, STEM OPT and H-1B candidates</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Keep the summary at 3 to 4 lines and put work authorization on its own line below it, not inside the summary. International candidates lose lines to visa wording, and a summary that spends 15 of its 70 words on immigration status has 55 words left for the reason to interview you.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Procedural facts first. F-1 students on post-completion OPT receive 12 months of work authorization, and students with a qualifying STEM degree may apply for a 24 month extension, per USCIS rules. Those are the categories, and eligibility, timing and employer requirements vary by case, so confirm your own situation against the official USCIS pages or your Designated School Official rather than a career blog. None of this is legal advice.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>What goes in the summary: your title, your years, your result. What goes on the line under it: "Authorized to work in the US on F-1 OPT through March 2027, eligible for 24 month STEM extension." One line, 15 words, no hedging. Recruiters who need sponsorship clarity find it in 2 seconds, and recruiters who cannot sponsor stop reading, which saves you a pointless interview loop. Picking roles where sponsorship exists in the first place matters more than the wording, and FlashFire's precision targeting lets you <a href="https://www.flashfirejobs.com/features/precision-targeting" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">filter roles by sponsorship</a> and seniority before you apply.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Why resume summaries run long</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Summaries pass 5 lines for five identifiable reasons, and four of them are content problems rather than length problems.</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>You listed skills that already appear in your skills section, so the summary repeats the page.</li>
+<li>You wrote a mission statement about what you value instead of what you have delivered.</li>
+<li>You described your current job duties, which the experience section covers in detail.</li>
+<li>You tried to cover three target roles at once, because the resume is not tailored to one.</li>
+<li>You kept adjectives. "Detail-oriented, results-driven, passionate" costs 5 words and proves nothing.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>Your summary does not get rejected. It gets skimmed past, and the recruiter moves to your job titles, which is the outcome a tight summary is supposed to prevent. Two things fix this faster than rewriting: cut every phrase that repeats a later section, then read the block aloud and delete whatever you stumble over. FlashFire's <a href="https://www.flashfirejobs.com/features/resume-optimizer" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">ATS resume optimizer</a> scores the professional summary as one of 30-plus criteria it checks against a pasted job description, alongside length and formatting, which is useful if you cannot tell whether your own block reads as dense or as padded.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Formatting adds hidden length. Most applicant tracking systems, including Workday, Greenhouse, Lever, Taleo and iCIMS, parse a plain paragraph under a heading called "Summary" or "Professional summary" without trouble. Put that same text in a text box, a table cell or a header, and the parser can drop it from the extracted profile while it still eats 4 lines on the page a human sees.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Cutting a 118 word summary down to 68 words</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Cut a long summary in two passes: delete the repeated and unprovable sentences first, then compress the surviving numbers. Here is the same mid-career data analyst summary at three lengths.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Version</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Words</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What changed</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Original</td><td class="p-3 border-b border-gray-200">118</td><td class="p-3 border-b border-gray-200">Three adjective phrases, a mission statement, a list of 7 tools, 1 metric</td></tr>
+<tr><td class="p-3 border-b border-gray-200">First pass</td><td class="p-3 border-b border-gray-200">84</td><td class="p-3 border-b border-gray-200">Adjectives and mission statement deleted, tool list trimmed to the 3 named in the job posting</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Final</td><td class="p-3 border-b border-gray-200">68</td><td class="p-3 border-b border-gray-200">Duties removed, second metric added with scope and timeframe</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>The 68 word final version reads: "Data analyst, 7 years, retail and e-commerce. Built the reporting layer in dbt and Looker that 40 analysts at a 600-person retailer now use daily. Cut monthly close reporting from 9 days to 2 by rewriting the revenue pipeline in SQL. Led forecasting for a $90M product line. Looking for senior analytics roles with pricing or demand-forecast ownership."</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Four lines in Calibri 11. One title, one tenure figure, two results with scope, one direction. No adjectives at all.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">When to delete the summary?</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Delete the summary when your target role is obvious from your last job title and your resume is already full. A first-year analyst applying to analyst roles gains nothing from 3 lines that repeat the title in the header, and those 3 lines could hold a bullet about the project that got them the interview.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Three other cases for cutting it: your resume runs past 2 pages and the summary is the least specific block on it, you cannot name one target role so the summary hedges across three, or the summary has turned into a paragraph of motivation and context. That third case is a misplaced document rather than a long summary, since motivation, career gaps and the reason you want this specific employer are <a href="https://www.flashfirejobs.com/features/cover-letter" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">what a cover letter covers</a>.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Keep it when you are changing fields, returning after a break, relocating, or when your titles do not describe what you actually do. In those four cases the summary is the only place the reader learns how to read the rest of the page.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Frequently asked questions</h2>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How many sentences should a resume summary be?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A resume summary should be 2 to 4 sentences, with 3 as the working default for most candidates. Senior professionals can use a fourth sentence to add scope, such as budget or team size. Indeed caps its guidance at 3 to 4 sentences or lines, and anything past that duplicates the experience section below it.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How long should a resume summary be if I have no work experience?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>With no work experience, a resume summary should be 2 to 3 lines, or 30 to 50 words, and it should name coursework, projects or internships with a number attached. Students often do better with a 1 to 2 sentence objective that states the target role and availability date, since intent is the information a reader lacks.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Should a resume summary be bullet points or a paragraph?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A resume summary works better as one paragraph of 3 to 4 lines, because a paragraph connects your title, tenure and results into a single claim. Switch to 3 to 5 single-line bullets, headed Summary of Qualifications, when your strengths come from unrelated areas and a paragraph would need "and also" twice.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How long should I wait before trimming a summary I already sent to employers?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Trim it as soon as you notice the block running past 5 lines, and do not wait for a round of rejections to confirm it. Applications already submitted cannot be edited in Workday or Greenhouse, so fix the master version now and use the shorter one from the next application forward.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Does the resume summary count toward the one page limit?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Yes, the summary counts toward your page total, and at 3 to 4 lines it uses roughly 5% of a one-page resume. That is the trade to weigh: 4 lines of summary against 2 experience bullets. Keep the summary when it tells the reader something your job titles do not.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What should I do if my professional summary is 150 words and I cannot cut it?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A 150 word professional summary almost always contains a mission statement, a tool list and 3 adjective phrases, so delete those first and the block usually lands near 70 words. If it still runs long after that cut, the summary is covering more than one target role, and the real fix is a separate version per role family.</p>`,
+  },
+  {
+    id: 599,
+    slug: "should-i-include-gpa-on-resume",
+    title: "Should I include GPA on resume and when to leave it off",
+    metaTitle: "Should I Include GPA on Resume? Honest Rules, Proven Ways",
+    metaDescription: "Should I include GPA on resume? Include it if it is 3.5 or higher and you graduated within three years. See the full decision table and format rules.",
+    excerpt: "Should I include GPA on resume comes down to two facts: your number and how recently you graduated. Include it if you are a student or graduated within three years and your GPA is 3.5 or higher, or if the posting asks for it. Leave it off below 3.0 unless the form requires it.",
+    date: "Dec 7, 2026",
+    lastUpdated: "Dec 7, 2026",
+    readTime: "14 min",
+    category: "Resume Writing",
+    tags: ["Resume Writing", "Resume Tips", "Education", "Career Tips"],
+    author: {
+      name: "Riya Sharma",
+      bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
+    },
+    image: "/images/blog/should-i-include-gpa-on-resume.webp",
+    categoryColor: "bg-blue-100 text-blue-600",
+    content: `<p style='margin-bottom:12px; line-height:1.7;'>Should I include GPA on resume comes down to two facts: your number and how recently you graduated. Include it if you are a student or graduated within three years and your GPA is 3.5 or higher, or if the posting asks for it. Leave it off below 3.0 unless the form requires it.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>That rule covers most people reading this: current students, new grads inside their first three years, and international students on F-1 OPT or CPT applying to US roles. If you have been working for five years, the answer is no, and you can stop here. Everyone else has a judgment call worth two minutes.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Should I include GPA on resume when no one asks for it</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>When the posting says nothing about GPA, the number only helps if it is high enough to be read as a credential rather than a disclosure. A 3.9 is evidence. A 3.1 is a data point a screener did not request and now has to weigh. The table below is the whole decision.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Match your situation to the row, then write the line exactly as the right column says.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Your situation</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>GPA on resume</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What to write instead</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Student or grad within 3 years, 3.5 or higher</td><td class="p-3 border-b border-gray-200">Include</td><td class="p-3 border-b border-gray-200">Nothing, the GPA line is enough</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Student or grad within 3 years, 3.0 to 3.49</td><td class="p-3 border-b border-gray-200">Include only if major GPA is 3.5+</td><td class="p-3 border-b border-gray-200">Major GPA, Dean's List semesters, relevant coursework</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Student or grad within 3 years, below 3.0</td><td class="p-3 border-b border-gray-200">Leave off</td><td class="p-3 border-b border-gray-200">Projects, internships, certifications, honors</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Posting or form asks for GPA, any number</td><td class="p-3 border-b border-gray-200">Include, exactly as transcribed</td><td class="p-3 border-b border-gray-200">Nothing, do not substitute honors</td></tr>
+<tr><td class="p-3 border-b border-gray-200">3 or more years of full-time work</td><td class="p-3 border-b border-gray-200">Leave off</td><td class="p-3 border-b border-gray-200">Promotions, scope, measurable outcomes</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Applying to federal GS-7 under academic eligibility</td><td class="p-3 border-b border-gray-200">Include</td><td class="p-3 border-b border-gray-200">Nothing, it determines your pay grade</td></tr>
+</tbody>
+</table>
+</div>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Your GPA is 3.5 or higher</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A 3.5 or higher earns a line in your education section if you are still in school or graduated within three years. Write it once, next to the degree, and move on. Do not repeat it in a summary or a skills section, where it reads as padding and parses badly.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Your GPA sits between 3.0 and 3.5</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>This range is where every competing guide goes quiet, and it is where most people actually sit. Check your major GPA first. If your major GPA is 3.5 or higher and your cumulative is 3.2, list the major GPA with a clear label and leave the cumulative off.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>If both numbers are in the low 3s, leave the GPA off and fill the space with coursework, a capstone project, or a technical certification. One exception: in fields where GPA is a stated norm, such as engineering, accounting, and actuarial work, a 3.2 with no GPA line invites a worse guess than the real number.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Your GPA is below 3.0</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Leave it off unless the application form requires it. A sub-3.0 number does not get you rejected by a human, it gets you ranked below every candidate who did list one. You cannot win that comparison, so do not enter it.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">What employers actually do with GPA now</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Employer use of GPA as a screen has roughly halved in seven years. The National Association of Colleges and Employers reports that 73% of employers screened candidates by GPA in 2019, while 42% do so in its <a href="https://www.naceweb.org/about-us/press/2026/skills-based-hiring-grows-but-college-students-dont-fully-understand-it" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">Job Outlook 2026 survey</a>, which was fielded from August 7 to September 22, 2025. Employers that still screen typically set the minimum at 3.0, not 3.5, as the bar for an interview. <a href="https://www.naceweb.org/about-us/press/2026/skills-based-hiring-grows-but-college-students-dont-fully-understand-it" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">naceweb</a></p>
+<p style='margin-bottom:12px; line-height:1.7;'>That 42% is the number that should shape your decision, and it cuts both ways. A majority will not filter on GPA. A large minority will, and the posting rarely tells you which kind of employer you are facing.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>NACE also found that 70% of employers now use skills-based hiring for entry-level roles, up from 65% the year before, and that more than 80% name the skills they want inside the job description. Read that as instruction: the keywords in the posting matter more than your GPA line in most pipelines.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Fields where GPA still works as a hard filter</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Some employers treat GPA as a threshold, not a signal, and below the line your application does not get read. Federal hiring is the clearest case because the rule is published.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The US Office of Personnel Management's Superior Academic Achievement provision lets a bachelor's degree holder qualify for GS-7 positions, and one way to meet it is a <a href="https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-policies/" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">cumulative GPA of 3.0 or higher</a> on a 4.0 scale, calculated across all four years or the final two. A GPA of 3.5 or higher in required major-field courses also qualifies, as does standing in the upper third of your graduating class or membership in a national scholastic honor society recognized by the Association of College Honor Societies. Freshman honor societies do not count.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>That provision is not advice. It changes your starting grade and your salary. If you are applying through USAJOBS and you meet it, the GPA line is mandatory and your transcript will be requested.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Field</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Typical bar</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What happens below it</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Federal GS-7 academic eligibility</td><td class="p-3 border-b border-gray-200">3.0 cumulative or 3.5 major</td><td class="p-3 border-b border-gray-200">You start at GS-5, lower pay</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Investment banking and consulting analyst programs</td><td class="p-3 border-b border-gray-200">3.5 and often higher</td><td class="p-3 border-b border-gray-200">Resume drops out at campus screen</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Big 4 audit and tax</td><td class="p-3 border-b border-gray-200">3.0 to 3.2, varies by office</td><td class="p-3 border-b border-gray-200">Screened out before interview</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Engineering new grad programs</td><td class="p-3 border-b border-gray-200">3.0 commonly stated</td><td class="p-3 border-b border-gray-200">Application may be auto-filtered</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Graduate and law school feeders</td><td class="p-3 border-b border-gray-200">3.0 minimum, 3.5 competitive</td><td class="p-3 border-b border-gray-200">Application reviewed, odds fall</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Most other private-sector entry roles</td><td class="p-3 border-b border-gray-200">None stated</td><td class="p-3 border-b border-gray-200">No effect</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>Before you agonize over a 3.2, check whether the roles you are targeting sit in the top half of that table at all. FlashFire's precision targeting filters openings by seniority, sponsorship, and fit, which is faster than discovering a GPA floor after four rejections. If you are applying broadly without checking, <a href="https://www.flashfirejobs.com/features/ai-job-targeting" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">choosing better-fit roles</a> will move your response rate more than any GPA decision will.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How to list GPA on resume so it parses correctly</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>GPA belongs in the education section, on the same line as the degree or directly beneath it. Nowhere else. A GPA in your summary, your skills list, or a header graphic is the most common formatting mistake, and in Workday and iCIMS it frequently lands in the wrong parsed field or disappears.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Where the line goes</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Put it after the degree, school, and graduation date, in that order. Keep it in plain text on a single line. Tables, text boxes, and two-column layouts are where education data gets scrambled by parsers, and Workday is the most unforgiving of the common systems. If your education section is inside a sidebar, move it.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Greenhouse and Lever handle multi-column resumes better than Workday does, but you do not get to pick which one receives your file. Build for the strictest. <a href="https://www.flashfirejobs.com/features/ats-resume-optimizer" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">Fixing parsing failures</a> in the education block costs five minutes and is the cheapest resume repair available.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Format every GPA with its scale</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Always write the scale. "GPA: 3.7" forces a reader to assume 4.0, and that assumption breaks for any transcript that is not American. "GPA: 3.7/4.0" removes the guess.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Here are the formats that read cleanly to both a recruiter and a parser.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What to write</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Use it when</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">GPA: 3.74/4.0</td><td class="p-3 border-b border-gray-200">Standard case, cumulative only</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Major GPA: 3.8/4.0</td><td class="p-3 border-b border-gray-200">Major is stronger than cumulative</td></tr>
+<tr><td class="p-3 border-b border-gray-200">GPA: 3.5/4.0, Major GPA: 3.8/4.0</td><td class="p-3 border-b border-gray-200">Both are strong and tell different stories</td></tr>
+<tr><td class="p-3 border-b border-gray-200">GPA: 3.9/4.0, Dean's List (6 semesters)</td><td class="p-3 border-b border-gray-200">Honors reinforce the number</td></tr>
+<tr><td class="p-3 border-b border-gray-200">CGPA: 8.4/10 (First Class)</td><td class="p-3 border-b border-gray-200">Indian ten-point transcript</td></tr>
+<tr><td class="p-3 border-b border-gray-200">GPA: 3.6/4.0 equivalent (WES evaluation)</td><td class="p-3 border-b border-gray-200">US equivalent from a formal evaluation</td></tr>
+</tbody>
+</table>
+</div>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How to add GPA to resume when two numbers compete</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>List both only when they say different things. A 3.5 cumulative paired with a 3.8 major GPA tells a reader you were consistent overall and strong in your field. A 3.78 cumulative paired with a 3.8 major tells them nothing and wastes a line.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Label the major GPA as "Major GPA," never as "GPA." Presenting a major GPA as your cumulative number is a misstatement that a transcript request will surface.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">CV GPA rules change when your transcript is not on a four point scale</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>If you studied outside the United States, your transcript probably does not produce a 4.0-scale number, and converting it yourself invites a mismatch at verification. Write what your transcript says, then add the scale: "CGPA: 8.4/10" or "First Class, 72%."</p>
+<p style='margin-bottom:12px; line-height:1.7;'>World Education Services runs a <a href="https://www.wes.org/ufaqs/not-see-grading-scale-transcript-working/" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">free iGPA Calculator</a> that estimates a US grade point average on a 0 to 4.0 scale for foreign-educated applicants, and it covers grading systems from more than 135 countries. WES states that iGPA Calculator results are for informational purposes and are not proof of grades achieved, so label any converted figure as an estimate or as coming from a formal WES evaluation. <a href="https://us-help.wes.org/support/solutions/articles/14000126433-wes-igpa-calculator" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">WES iGPA Calculator +2</a></p>
+<p style='margin-bottom:12px; line-height:1.7;'>For F-1 students on OPT applying to US employers, the practical risk is not a low number. It is a number with no scale attached, which a screener reads as either suspiciously low or inflated. Four characters fix it.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">High school GPA belongs on a resume only before your first college grades arrive</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>List a high school GPA only if you are a college freshman without a semester of grades yet, or you are not attending college. Once you have one college term on record, the high school number comes off, even if it was higher.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Grade inflation is part of why it carries little weight. ACT's July 2026 research report found that average high school GPA rose from about 3.17 in 2010 to about 3.36 in 2021 while average <a href="https://www.act.org/content/dam/act/unsecured/documents/r2514-high-school-grade-inflation-and-academically-discrepant-college-readiness-indicators-2026-07.pdf" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">ACT Composite scores fell</a> from about 21.0 to 20.3 over the same period. A recruiter who has seen that pattern discounts a 3.8 high school GPA accordingly. <a href="https://www.act.org/content/dam/act/unsecured/documents/r2514-high-school-grade-inflation-and-academically-discrepant-college-readiness-indicators-2026-07.pdf" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">act</a></p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Rounding, honors, and what counts as lying</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Your resume GPA should match your transcript. Education verification is a routine background check step, and a mismatch found after an offer is a withdrawn offer, not a conversation.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">The one rounding rule with an official answer</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Federal hiring has a published rule and private employers do not. OPM rounds grade point averages to one decimal place, so 2.95 becomes 3.0 and 2.94 becomes 2.9. <a href="https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-policies/" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">www.opm.gov</a></p>
+<p style='margin-bottom:12px; line-height:1.7;'>Outside federal applications, no such rule protects you. A 3.49 written as 3.5 is a changed number on a document you signed. Write 3.49, or write nothing.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Latin honors do not replace a GPA</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>If a form asks for a GPA, "magna cum laude" is not an answer. Fill in the number and list the honor separately.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The reverse is also true. If you graduated with Latin honors or Phi Beta Kappa membership and your cumulative GPA sits just under a threshold, the honor is the stronger line and the GPA can come off, unless the employer asked for the number.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Where GPA shows up outside your resume</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Removing GPA from your resume does not remove the question. Workday application forms include a GPA field in the education block, Handshake profiles carry one, and some employers make it required. Leaving a required field blank is a worse signal than a modest number, so fill it in accurately.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>LinkedIn also has a grade field inside each education entry, and it is optional and rarely useful. Recruiters search LinkedIn by title, skills, and company, not by GPA, so the field does nothing for your visibility. Your headline and About section do the work there, which is why <a href="https://www.flashfirejobs.com/features/linkedin-profile-optimization-tool" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">recruiter-facing profile keywords</a> are a better use of the same ten minutes.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How to find out whether your GPA line is helping</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>You can test this instead of guessing. Run two versions of your resume for two weeks, identical except for the education section, and compare response rates across a similar set of roles.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Thirty applications per version is enough to see a difference worth acting on. Fewer than that and you are reading noise. Keep a record of which version went to which company, because the comparison is worthless if you lose track of <a href="https://www.flashfirejobs.com/features/job-application-tracker" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">which version you sent</a>.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>FlashFire's dashboard reports response and interview rates per resume version, which turns this from a hunch into a number. However you run it, <a href="https://www.flashfirejobs.com/features/dashboard-analytics" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">measuring where applications die</a> tells you more about your education section than any general rule, including the ones above.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">What to put in the education section instead of a weak GPA</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>An education section without a GPA should not be shorter, it should be denser. Replace the number with evidence a screener can use.</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Relevant coursework, naming three or four courses that match the posting's keywords</li>
+<li>A capstone or thesis title, if it was completed within the last three years</li>
+<li>Dean's List, with the number of semesters</li>
+<li>Scholarships awarded on academic merit</li>
+<li>Certifications in progress, with the expected date</li>
+<li>Teaching assistantships or research positions, with the professor's department</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>One rule for all of it: each line has to be checkable. "Strong academic record" is not a line, it is a hedge, and it reads exactly like a missing GPA.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Frequently asked questions</h2>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Do you put GPA on resume if the job posting does not mention it?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Include it when the posting is silent only if you are within three years of graduation and the number is 3.5 or higher. A silent posting means GPA is not a filter, so a strong number is a small bonus and a middling one is a liability. Below 3.0, leave it off and use the space for projects or coursework.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How do you put GPA in resume if only your major GPA is strong?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>List the major GPA alone, labeled as "Major GPA: 3.8/4.0," and omit the cumulative. This is standard practice and recruiters read it without suspicion, particularly when early semesters pulled the overall number down. The one rule that matters is the label: calling a major GPA simply "GPA" misrepresents your transcript.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Do employers actually check your GPA?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Some do, usually at the offer stage through an education verification that pulls your transcript or degree record. Campus recruiting programs in finance, consulting, and accounting check most often, and federal hiring requires transcripts when you claim academic eligibility. Assume the number you write will be compared to an official record at some point in the process.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How long should I wait before taking my GPA off my resume?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Take it off once you have about three years of full-time work experience, or sooner if your experience section already fills the page. The line stops helping as soon as you have outcomes to report, because a hiring manager would rather read what you shipped than what you scored. Graduate school applications are the exception and may ask for it indefinitely.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Should I include my high school GPA if I am still in college?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Include a high school GPA only during your first semester of college, before any college grades exist. Once you have one term of college results, replace it, even if the high school number was higher. Keeping both makes your education section look padded and signals that your college performance is the weaker story.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Can I round my GPA up on my resume?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Round to two decimals as your transcript shows, and do not round across a threshold. A 3.49 is not a 3.5, and the gap becomes visible during education verification. Federal applications are the one place with a published rounding rule, where the Office of Personnel Management rounds to a single decimal place.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What should I do if my GPA is below the cutoff but the application form requires it?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Enter the accurate number and strengthen everything around it. A required field left blank or filled with a false figure ends the application, while a low number simply lowers your ranking, which internships, certifications, and a referral can offset. Apply anyway, because stated cutoffs are often guidelines that a hiring manager can waive.</p>`,
+  },
+  {
+    id: 598,
+    slug: "how-far-back-should-a-resume-go",
+    title: "How far back should a resume go",
+    metaTitle: "How Far Back Should a Resume Go? Expert Rules, Every Risk",
+    metaDescription: "How far back should a resume go? 10 to 15 years is the default, but the job posting sets your real number. See the rule, the exceptions, and the risks.",
+    excerpt: "How far back should a resume go? 10 to 15 years for most US professionals, which covers your last three or four roles. The job posting's required years of experience sets your real floor. Older roles stay only when they carry a skill, a license, or a company name the target job asks for.",
+    date: "Dec 7, 2026",
+    lastUpdated: "Dec 7, 2026",
+    readTime: "15 min",
+    category: "Resume Writing",
+    tags: ["Resume Writing", "Resume Tips", "Job Search", "Career Tips"],
+    author: {
+      name: "Riya Sharma",
+      bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
+    },
+    image: "/images/blog/how-far-back-should-a-resume-go.webp",
+    categoryColor: "bg-blue-100 text-blue-600",
+    content: `<p style='margin-bottom:12px; line-height:1.7;'>How far back should a resume go? 10 to 15 years for most US professionals, which covers your last three or four roles. The job posting's required years of experience sets your real floor. Older roles stay only when they carry a skill, a license, or a company name the target job asks for.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How far back should a resume go for most US professionals</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>For most US mid-career and senior professionals, a resume covers the last 10 to 15 years of work history in full detail. That window exists because it usually holds three or four jobs, which is enough to show a trajectory without turning the document into an archive.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The math behind it is checkable. The Bureau of Labor Statistics <a href="https://www.bls.gov/news.release/tenure.nr0.htm" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">reported median US employee tenure of 4.1 years in January 2026</a>, published September 2026, so four roles covers about 16 years for a typical worker.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>That same data is why the rule breaks for long-tenured people. BLS put median tenure for workers ages 55 to 64 at 9.6 years, so a 12-year cutoff can leave a senior candidate showing exactly one job.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>This guide is written for people deciding what to cut. New grads and candidates on F-1 OPT or H-1B get their own rules in the career-stage section below, and both differ from the default.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">The job posting decides how many years of experience should be on a resume</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Start from the requirement, not the calendar. Find the years of experience the posting asks for, then take your resume back that far plus one full role, so the reader can see the requirement cleared rather than exactly met.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>A screener checking a 7-year requirement against 7 years of visible history has no margin. Give them 10.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Years the posting asks for</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>How far back your resume goes</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Roles shown in full detail</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">0 to 2</td><td class="p-3 border-b border-gray-200">4 to 6 years</td><td class="p-3 border-b border-gray-200">All of them, internships included</td></tr>
+<tr><td class="p-3 border-b border-gray-200">3 to 5</td><td class="p-3 border-b border-gray-200">7 to 9 years</td><td class="p-3 border-b border-gray-200">2 to 3</td></tr>
+<tr><td class="p-3 border-b border-gray-200">5 to 8</td><td class="p-3 border-b border-gray-200">10 to 12 years</td><td class="p-3 border-b border-gray-200">3 to 4</td></tr>
+<tr><td class="p-3 border-b border-gray-200">8 to 12</td><td class="p-3 border-b border-gray-200">13 to 16 years</td><td class="p-3 border-b border-gray-200">3 to 4</td></tr>
+<tr><td class="p-3 border-b border-gray-200">15 or more</td><td class="p-3 border-b border-gray-200">15 to 20 years, summarized after year 15</td><td class="p-3 border-b border-gray-200">3 to 4</td></tr>
+</tbody>
+</table>
+</div>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How to read the required years in a job description</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Required years and preferred years are different numbers, and the preferred one is usually inflated. Match the required line, then decide whether the preferred line is worth another role of history.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Watch for domain-specific counting. A posting that wants "8 years of software engineering, including 3 years with Kubernetes" is asking you to date the Kubernetes work, not just the total. Your window has to reach back far enough to put a year on that second claim.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Applying only to roles where your visible history clears the bar also saves you the guesswork, which is the point of <a href="https://www.flashfirejobs.com/en-us/features/precision-targeting" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">filtering roles by seniority</a> before you apply rather than after 80 rejections.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What to do when a posting lists no years</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>When the posting gives no number, default to 10 years and let the seniority of the title set the rest. A staff engineer or controller role implies 8 to 12 years even when nobody writes it down.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Job ads from startups skip the years line more often than enterprise ads do, because the requisition was written by the hiring manager rather than an HR team working from a leveling guide.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How many years back a resume should go by career stage</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Career stage changes the answer more than industry does. The table below sets the window, the number of roles to detail, and the handling of everything older.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Career stage</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>How far back</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Roles in full detail</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Older roles</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Student or new grad, 0 to 2 years</td><td class="p-3 border-b border-gray-200">Everything, including high school work if that is all you have</td><td class="p-3 border-b border-gray-200">All</td><td class="p-3 border-b border-gray-200">Keep them</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Early career, 2 to 6 years</td><td class="p-3 border-b border-gray-200">6 to 8 years</td><td class="p-3 border-b border-gray-200">2 to 3</td><td class="p-3 border-b border-gray-200">Keep internships, drop unrelated retail</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Mid career, 7 to 15 years</td><td class="p-3 border-b border-gray-200">10 to 12 years</td><td class="p-3 border-b border-gray-200">3 to 4</td><td class="p-3 border-b border-gray-200">One-line entries, no bullets</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Senior, 15 to 25 years</td><td class="p-3 border-b border-gray-200">15 years</td><td class="p-3 border-b border-gray-200">3 to 4</td><td class="p-3 border-b border-gray-200">Group under an early career heading</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Executive, 25 years or more</td><td class="p-3 border-b border-gray-200">15 to 20 years</td><td class="p-3 border-b border-gray-200">3</td><td class="p-3 border-b border-gray-200">Group, or drop pre-management roles</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Career changer, any length</td><td class="p-3 border-b border-gray-200">As far back as the relevant work goes</td><td class="p-3 border-b border-gray-200">2 to 4 relevant roles</td><td class="p-3 border-b border-gray-200">Keep the relevant old ones, cut recent unrelated ones</td></tr>
+<tr><td class="p-3 border-b border-gray-200">F-1 OPT or recent H-1B transfer</td><td class="p-3 border-b border-gray-200">Everything since your degree started</td><td class="p-3 border-b border-gray-200">All US roles</td><td class="p-3 border-b border-gray-200">Keep overseas roles with the country named</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>Two stages on that list routinely get handled wrong. New grads cut too much, deleting the campus job that proves they can hold a schedule. Executives cut too little, running to five pages because every role feels load-bearing.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>International candidates have the opposite problem from older workers: their history is short, and gaps between CPT, OPT, and an H-1B start date read as unexplained unemployment unless the authorization period is labeled.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">When older roles earn their place</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>An older role stays on the resume when it carries something the target job is buying. Relevance beats recency, and a directly relevant role from 18 years ago outranks an unrelated one from last year.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">An older role that carries a license, clearance, or certification</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Keep any role where you earned or actively used a credential the job requires. A CPA earned in 2007, an RN license, a PMP, a Series 7, or an active security clearance all trace back to specific employment that a verifier may want to see.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Clinical and regulated fields apply this hardest. A nurse manager applying to an Epic-heavy health system keeps the 2009 bedside role where the Epic implementation happened, because that is the only place the system name can honestly appear with a date.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">An older role at a company the employer already trusts</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Keep a recognizable employer name even when the role is old, and cut the bullets down to one line. A Deloitte or Amazon entry from 2008 does work that a bullet point cannot do.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>This is not vanity. Recruiters screen on pattern recognition, and a known name gives them a shortcut for calibrating everything else on the page.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">An older role you held for more than eight years</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A single long tenure cannot be truncated without creating a false gap. If you spent 11 years at one employer and the job before that ended in 2011, list both, because a resume showing one employer and nothing else gives the reader no comparison and no sense of progression.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Split the long tenure into its promotions instead. Three title entries under one employer heading show movement that a single date range hides.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">When to cut tighter than the standard window</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Some resumes should stop well short of 10 years. The test is whether the older work makes the current claim weaker.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Career changers</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Cut recent roles that argue against the move. A marketer targeting data analyst roles keeps the 2015 role where they built SQL dashboards and compresses the three brand management jobs that followed into one line each.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The resume is an argument, not a transcript. Anything that makes the reader picture you in your old job is working against you.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Stacked contract and gig roles</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Group short contracts under one heading rather than listing nine entries. Six 4-month contracts through the same staffing firm read as instability when listed separately and as a consulting practice when grouped under a single employer heading with a date range.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Keep the client names in the bullets. Dropping them to hide the contract structure is the version that gets caught during verification.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How to format the older roles you keep</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Older roles get less space, not less honesty. Three formats handle almost every case, and the choice depends on whether the old work needs to be read or just counted.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Format</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Use it when</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What it looks like</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Full entry with bullets</td><td class="p-3 border-b border-gray-200">The role is inside your window and relevant</td><td class="p-3 border-b border-gray-200">Title, employer, dates, 3 to 5 bullets</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Single-line entry</td><td class="p-3 border-b border-gray-200">The role is older but the title or employer matters</td><td class="p-3 border-b border-gray-200">Title, employer, years only, no bullets</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Grouped section</td><td class="p-3 border-b border-gray-200">You have four or more roles older than your window</td><td class="p-3 border-b border-gray-200">One heading, then one line per role</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Omitted</td><td class="p-3 border-b border-gray-200">The role is older than your window and adds nothing</td><td class="p-3 border-b border-gray-200">Not listed, and not referenced elsewhere</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>Name the grouped section "Earlier experience" or "Early career history" rather than "Additional information," which reads as a dumping ground. Keep the years in it. A grouped section with no dates at all signals that something is being hidden, and the reader fills that gap with a worse assumption than the truth.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">What happens to the years you leave off</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Leaving a job off your resume does not remove it from the hiring process. The dates resurface in three places, and the mismatch is what causes problems, not the gap itself.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Background checks verify dates you never listed</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Employment verification works from the resume you submitted and from records the vendor pulls independently. A role you omitted is not a lie, because a resume is a summary rather than a sworn statement. A role you listed with stretched dates is a discrepancy, and discrepancies are what get offers rescinded.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Decide once and keep it consistent. The dates on your resume, your application form, and your reference list all have to match.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Security clearance forms need a full decade of employment history</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Anyone applying to a cleared role will eventually fill out the SF-86, which is far stricter than any resume. The Defense Counterintelligence and Security Agency's own guide instructs applicants to <a href="https://www.dcsa.mil/Portals/128/Documents/pv/mbi/DCSA_SF-86%20Guide_11122025.pdf" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">list all employment for the last 10 years in full, without any breaks</a>, adding that no job is too short or insignificant to list and that dates must not be stretched to cover unemployment.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Keep a private master document with every role, exact months, supervisor names, and addresses. You will need it for the SF-86, for an I-9 reverification, or for a Form I-765 timeline, and reconstructing it five years later is painful.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">LinkedIn and your resume have to agree</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Recruiters open both. A resume starting in 2014 beside a LinkedIn profile running to 2002 tells the reader you trimmed the resume, which undoes the reason you trimmed it.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Trim LinkedIn the same way, or keep both complete. LinkedIn tolerates more history than a resume because nobody reads a profile linearly, so the usual fix is a full profile with the older roles stripped of descriptions and your <a href="https://www.flashfirejobs.com/features/linkedin-profile-optimization-tool" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">LinkedIn profile keywords</a> concentrated in the recent ones.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How applicant tracking systems read your dates</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Applicant tracking systems parse dates into structured fields, and the formatting of your work history decides whether that parse is correct. Workday, Greenhouse, Lever, iCIMS, Oracle Taleo, and SAP SuccessFactors all compute total years of experience from parsed start and end dates.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Four things break the parse:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Years only. "2018 to 2021" parses as a 3-year role or a 1-year role depending on the vendor. Use month and year.</li>
+<li>Grouped sections. An "Early career" block with four roles under one heading usually parses as a single job, which can understate your total years.</li>
+<li>Season names. "Summer 2024" fails in most parsers. Write "June 2024 to August 2024."</li>
+<li>Date ranges inside bullets. A parser reads the header, not the prose.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>Workday deserves separate mention because most large employers run it and it re-asks for your full work history in its own form fields after you upload the resume. Whatever you cut from the document, you will be typing into Workday anyway, so keep your master list handy. Running the document through an <a href="https://www.flashfirejobs.com/en-us/features/resume-optimizer" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">ATS resume check</a> before you apply catches the parse failures that a human proofread misses.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Federal resumes do not follow the same rule</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Federal resumes answer the question differently. The National Archives' federal resume guide tells applicants to <a href="https://www.archives.gov/files/nara-federal-resume-guide_0.pdf" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">go back as far as needed to demonstrate their qualifications</a> and to use an additional information section to avoid the appearance of gaps, within the two-page limit the guide attributes to OPM's Merit Hiring Plan.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>That creates a tighter squeeze than a private-sector resume, not a looser one. You need the older history to prove time-in-grade for a GS-13 or GS-14 posting, and you need it inside two pages.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Month and year are mandatory on USAJOBS, along with hours per week for each role. A federal resume missing hours per week on a qualifying role can be rated ineligible regardless of how far back it goes.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Trimming your resume does not hide your age</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Age bias is real and resume trimming is a weak defense against it. AARP Research surveyed 1,656 workers age 50 and older and <a href="https://www.aarp.org/work/age-discrimination/age-bias-survey-2026/" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">published the results in late January 2026</a>, finding that 22% feel they are being pushed out of their jobs and that 91% of those who have seen or experienced age discrimination believe it is common.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>A 12-year resume still reveals approximate age through your graduation year, your LinkedIn profile, your early-career technology stack, and the interview itself. The honest framing: trimming removes the clutter that makes older candidates look dated, and it does not make you anonymous.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Who this does not apply to: if your strongest, most relevant work is 18 years old and the recent work is unrelated, cutting it to look younger costs you the job. Keep the relevant history and compete on it.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Drop your graduation year only if your degree is more than 15 years old and the role does not require a specific credential. Some licensed fields and most federal postings need the date, and omitting it there creates a question instead of avoiding one.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How to tell whether your cutoff is costing you interviews</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Test the window instead of guessing at it. Send 15 to 20 applications with a 12-year resume, then 15 to 20 with the same resume extended to 18 years, and compare recruiter screen rates for the same seniority of role.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Track the comparison somewhere you can actually read it. If you <a href="https://www.flashfirejobs.com/features/dashboard-analytics" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">measure response rates</a> by resume version in FlashFire's dashboard, the difference between the two windows shows up within a few weeks rather than after a quarter of mixed signals.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>One caution on the test: if both versions sit near zero response, the window is not your problem. Keyword match, seniority mismatch, and sponsorship filters all kill applications before anyone reads your 2009 job.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Frequently asked questions</h2>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Should I include jobs from 20 years ago on my resume?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Include a 20-year-old job only as a one-line entry, and only when it carries a credential, a well-known employer name, or skills the posting asks for by name. Full entries with bullet points that old crowd out recent work and date the document. If the role is simply early career filler, leave it off and keep your master list private.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How far back should a resume go if the job asks for 5 years of experience?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>For a posting asking for 5 years, take your resume back 7 to 9 years. The extra margin shows the requirement cleared rather than exactly met, and it usually gives you two or three roles instead of one. Matching the requirement exactly leaves a screener with no room to discount anything, which they often do.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How many jobs should I list on my resume?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>List 3 to 4 jobs in full detail for a mid-career or senior resume, and all of them if you have fewer than three. Beyond four full entries, the bullets get compressed to the point of saying nothing. Older roles beyond that count belong in a grouped early career section with one line each.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Is it okay to leave a job off my resume completely?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Leaving a job off a resume is allowed, because a resume is a marketing summary rather than a legal declaration of your full history. The exceptions matter: employment applications, SF-86 security clearance forms, and some background check authorizations ask for complete history and are answered under penalty of making a false statement. Omit from the resume, never from those.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How long should I wait before cutting my graduation year off my resume?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Cut the graduation year once your degree is more than 15 years old and the role does not require a specific credential or a federal application. Before that, the date helps a reader place your experience level. Licensed fields, academic roles, and USAJOBS postings all expect the date, so removing it there raises a question rather than closing one.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What do I do if all of my best experience is older than 15 years?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Keep the older experience and restructure around it. Lead with a summary that names the relevant skills and the years behind them, give the old relevant roles full bullets, and compress recent unrelated work to one line each. Cutting your strongest material to obey a 15-year guideline leaves you competing with nothing, which is worse than looking experienced.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How far back should education go on a resume?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Education stays on a resume permanently, but the detail shrinks over time. After about 10 years, drop GPA, coursework, honors, and activities, and keep the degree, institution, and location. Keep the year if the degree is recent or the role requires a credential, and consider dropping it once the degree is more than 15 years old.</p>`,
+  },
+  {
     id: 597,
     slug: "what-to-do-after-being-laid-off",
     title: "What to do after being laid off: a 30-day plan for money, benefits and your job search",
