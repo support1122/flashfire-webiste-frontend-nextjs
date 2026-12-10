@@ -66,6 +66,13 @@ export const EU_TREES = [
   { prefix: "/en-rs", country: "RS", hreflang: "en-RS", name: "Serbia" },
   { prefix: "/en-sm", country: "SM", hreflang: "en-SM", name: "San Marino" },
   { prefix: "/en-ua", country: "UA", hreflang: "en-UA", name: "Ukraine" },
+  // The Gulf (GCC). Same pages and pricing as the Europe trees for now; each has its own canonical and hreflang.
+  { prefix: "/en-ae", country: "AE", hreflang: "en-AE", name: "United Arab Emirates" },
+  { prefix: "/en-sa", country: "SA", hreflang: "en-SA", name: "Saudi Arabia" },
+  { prefix: "/en-qa", country: "QA", hreflang: "en-QA", name: "Qatar" },
+  { prefix: "/en-kw", country: "KW", hreflang: "en-KW", name: "Kuwait" },
+  { prefix: "/en-bh", country: "BH", hreflang: "en-BH", name: "Bahrain" },
+  { prefix: "/en-om", country: "OM", hreflang: "en-OM", name: "Oman" },
 ] as const;
 
 export type EUPrefix = (typeof EU_TREES)[number]["prefix"];
