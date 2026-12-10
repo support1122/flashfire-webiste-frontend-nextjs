@@ -37,6 +37,7 @@ countries/
 - **Europe (41 countries, every European country except the UK, Russia and Belarus)**: `/en-ie`, `/en-de`, `/en-fr`, `/en-it`, `/en-no`, `/en-ch` and so on → all served by the single `app/[country]` folder, using `countries/eu/Home.tsx` with EUR checkouts.
   The list lives in `EU_TREES` (`src/utils/locale.ts`); adding a country there adds its pages, hreflang tag, and sitemap entries. Visitors are never redirected by IP for these trees; the footer country selector links between them.
   `/en-eu` and `/eu` redirect to `/en-ie` (`en-EU` is not a valid hreflang region).
+- **Gulf (6 countries)**: `/en-ae`, `/en-sa`, `/en-qa`, `/en-kw`, `/en-bh`, `/en-om` are entries in the same `EU_TREES` list, so they use the same `app/[country]` pages, hreflang cluster and sitemap as Europe.
 - **AU (Australia)**: `/en-au` routes → uses `countries/au/Home.tsx` (priced in USD, shown as US$)
 - **Default (US)**: `/` routes → uses `flashFireHome.tsx`
 
