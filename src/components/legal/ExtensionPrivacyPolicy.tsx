@@ -10,7 +10,7 @@ import type { ReactNode } from "react";
 // Source of truth for the flows: DASH/SpeedyApply (2)/CONTEXT.md section 3 and
 // shared/consent.js (the in-extension disclosure says the same thing).
 
-const LAST_UPDATED = "November 12, 2026";
+const LAST_UPDATED = "December 27, 2026";
 
 function H2({ id, children }: { id: string; children: ReactNode }) {
   return (
@@ -42,8 +42,7 @@ export default function ExtensionPrivacyPolicy() {
           <p className="text-gray-600 mt-1 mb-8">Last updated: {LAST_UPDATED}</p>
 
           <P>
-            This policy covers the FlashFire Jobs Auto Fill Extension for Google Chrome
-            (also shown inside the extension as &quot;SpeedyApply&quot;). It explains what
+            This policy covers the FlashFire Jobs Auto Fill Extension for Google Chrome. It explains what
             data the extension collects, how it uses that data, where the data is stored,
             and who it is shared with. It is published by Flashfire (&quot;we&quot;,
             &quot;us&quot;). Our general{" "}
@@ -112,9 +111,10 @@ export default function ExtensionPrivacyPolicy() {
           </P>
           <P>
             <strong>Job application pages you open.</strong> The extension can run on any
-            secure web page because employers host application forms on thousands of
-            different sites. On a page that is not a job application form it stops
-            immediately and reads nothing else. On an application form, it reads the form
+            web page because employers host application forms on thousands of different
+            sites. To decide whether a page is a job application form, it checks the page
+            address and the fields on the page in your browser. On other pages it takes no
+            further action and sends nothing. On an application form, it reads the form
             fields, their labels and the job title, company and job description, only to
             fill in that form. It does not record the other sites you visit or your
             browsing history.
@@ -128,8 +128,22 @@ export default function ExtensionPrivacyPolicy() {
           <P>
             <strong>Sign-in details.</strong> Your Flashfire email address, password and
             access code are sent once to sign you in. The extension keeps the resulting
-            session token and your email address. It never stores your password, and it
-            never fills in passwords on job sites.
+            session token and your email address. It never stores your Flashfire password.
+          </P>
+          <P>
+            <strong>Job site logins, only if you save them.</strong> Some job sites (such
+            as Workday and iCIMS) require an account before you can apply. If you save an
+            email address and password for these sites, the extension keeps them in your
+            browser, stores them encrypted in your Flashfire account, and fills them into
+            the sign-in and create-account pages of job sites. On a create-account page it
+            also ticks the box accepting that site&apos;s terms or privacy notice. It never
+            clicks the Sign In or Create Account button for you.
+          </P>
+          <P>
+            <strong>Screenshots, only when you ask.</strong> If you press the screenshot
+            button, or turn on &quot;screenshot after fill&quot; in Settings, the
+            extension captures the application page and copies or downloads the image on
+            your computer. Screenshots are not sent to our servers or to anyone else.
           </P>
           <P>
             <strong>Your own Gemini API key</strong>, only if you choose to add one in
@@ -187,7 +201,9 @@ export default function ExtensionPrivacyPolicy() {
               <strong>OpenAI.</strong> When you press Ask AI, the question, the job title,
               company and description, any notes you typed, and a summary of your profile
               and resume are sent from our server to OpenAI&apos;s API to write the
-              answer. OpenAI does not use API data to train its models.
+              answer. The same data is sent when you ask it to write a cover letter, or
+              when a base cover letter on your account is tailored to jobs saved on your
+              dashboard. OpenAI does not use API data to train its models.
             </li>
             <li>
               <strong>Google (Gemini API).</strong> Only if you add your own Gemini API key:
@@ -258,7 +274,6 @@ export default function ExtensionPrivacyPolicy() {
           <UL>
             <li><strong>Access to websites:</strong> application forms live on thousands of employer and job board sites, so the extension must be able to read and fill a form on whichever site the employer uses.</li>
             <li><strong>storage:</strong> to keep your profile, documents and history on your computer.</li>
-            <li><strong>tabs:</strong> to tell open application pages when your profile changes, and to forget the resume and cover letter picked for a tab when you close it.</li>
             <li><strong>alarms:</strong> to sync learned field labels once a day.</li>
           </UL>
 
