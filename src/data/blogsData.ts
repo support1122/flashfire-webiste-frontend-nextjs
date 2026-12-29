@@ -28,6 +28,421 @@ export type BlogPost = {
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const blogPosts: BlogPost[] = (([] as any[]).concat([
   {
+    id: 656,
+    slug: "what-are-you-looking-for-in-your-next-job",
+    title: "How to answer what are you looking for in your next job",
+    metaTitle: "What Are You Looking for in Your Next Job? Honest Answers",
+    metaDescription: "What are you looking for in your next job? Answer with 3 parts: the skill, the problem and the team. Get 8 sample answers by situation.",
+    excerpt: "When an interviewer asks \"what are you looking for in your next job\", answer in 3 parts: the skill you want to use more, the problem you want to own next, and the detail about this role that offers both. Keep it under 60 seconds. Copy this structure:",
+    date: "Dec 29, 2026",
+    lastUpdated: "Dec 29, 2026",
+    readTime: "13 min",
+    category: "Interview Tips",
+    tags: ["Interview Tips", "Behavioral Interview", "Interview Questions", "Career Goals"],
+    author: {
+      name: "Rachna",
+      bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
+    },
+    image: "/images/blog/what-are-you-looking-for-in-your-next-job.webp",
+    categoryColor: "bg-purple-100 text-purple-600",
+    content: `<p style='margin-bottom:12px; line-height:1.7;'>I'm looking for a role where I can spend most of my time on [the skill you want to use more], because [one result that shows you're good at it]. I also want to get closer to [the problem or scope you want next], which is why [a specific detail about this team, product or role] stood out in the posting. Over the next 2 to 3 years, I'd like to [a concrete goal this role leads to].</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Why each line of the answer earns its place</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>An interviewer hears this answer as a fit test. Each of the 3 lines answers a different worry the person across the table has about you.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">The skill line</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>The skill line tells the interviewer what you will do well on day 1. Name one skill, such as SQL modeling, enterprise discovery calls, or patient triage, and pair it with one result. "I want to use my skills" gives the interviewer nothing to write down. "I want to spend most of my week building forecasting models" gives them a note for the debrief.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">The problem line</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>The problem line shows ambition that fits inside the job. Pick a next step this role actually contains: owning a model end to end, running your first launch, managing a larger account book. If the job can't give you what you name, the interviewer hears a flight risk.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">The company line</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>The company line is proof that you read the posting. One specific detail is enough: a team structure, a product line, a responsibility listed in the job description. Candidates who skip this line give an answer that would work for any employer, and the interviewer can tell.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The time-horizon sentence at the end is optional for most candidates. For international candidates and anyone with short stints on their resume, keep it, because it answers the retention question before anyone asks it.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">What the interviewer is actually scoring</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>The same question checks different things at different stages. A recruiter wants to confirm basic fit, and a hiring manager wants to see that your goals match the team's work.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Interview stage</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Who usually asks</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What they are checking</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Target length</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Recruiter phone screen</td><td class="p-3 border-b border-gray-200">Recruiter or talent acquisition partner</td><td class="p-3 border-b border-gray-200">Whether your wants match the role's level, location, pay band and work arrangement</td><td class="p-3 border-b border-gray-200">30 to 45 seconds</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Hiring manager interview</td><td class="p-3 border-b border-gray-200">The manager you would report to</td><td class="p-3 border-b border-gray-200">Whether the work you want is the work the team needs done in the first 6 months</td><td class="p-3 border-b border-gray-200">45 to 60 seconds</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Panel or final round</td><td class="p-3 border-b border-gray-200">Peers and a skip-level manager</td><td class="p-3 border-b border-gray-200">Whether your answer matches earlier rounds and fits the team's realistic growth path</td><td class="p-3 border-b border-gray-200">30 to 60 seconds, plus follow-ups</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>A spoken answer of 100 to 150 words runs about 45 to 60 seconds at a normal pace. At 3 minutes you've given a speech. At 10 seconds it sounds like you've never thought about it.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">What are you looking for in your next job answers by situation</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Your situation changes which line carries the most weight. A new grad leads with potential, a career changer leads with transferable proof, and a senior candidate leads with scope.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">New grad or early career</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>New grads have little work history, so the skill line points to a project, internship or capstone with a real user.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>I'm looking for my first full-time analyst role on a team that makes decisions from its data, not only reports on it. In my capstone, I built a churn model in Python for a local subscription business, and the owner used it to rewrite her renewal emails. Your posting says the analyst works directly with the pricing team. That's the exposure I want in my first 2 years, so I learn how a business actually decides.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Career changer</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A career changer's answer has to close the gap between the old title and the new one, usually with work already done on the side.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>After 6 years teaching 8th grade science, I'm looking for a role where I design learning instead of delivering it 5 periods a day. I've already built 3 self-paced modules in Articulate Rise for my district's new-teacher onboarding, and that's the work I want full time. Your team builds customer onboarding for a product that adds new users every week, which is a scale I can't reach in a classroom.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">After a layoff</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>If your role was eliminated, say so in one factual sentence and spend the rest of the answer on what comes next. Don't apologize or explain the company's finances. Interviewers in 2026 see layoff-affected candidates every week, and a calm sentence lands better than a defensive paragraph.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>My role was eliminated in March as part of a product team reduction. What I'm looking for now is the same work I did well, running discovery and the roadmap for a B2B product, at a company where product has a clear seat in planning. Your posting says the PM owns pricing experiments. I ran 4 of those last year, so this is a continuation, not a reset.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">International student on OPT or a professional on H-1B</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Candidates on F-1 OPT, STEM OPT or H-1B should keep visa status out of this answer entirely. The question is about the work. Sponsorship has its own question on the application and in the recruiter screen, and you answer it plainly there.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>I'm looking for a backend engineering role on systems where reliability is measured in real money, ideally payments. During my master's, I interned at a fintech startup and cut a nightly reconciliation job from 40 minutes to 6. Your team's ledger service is exactly that kind of problem, and I'd like to grow into owning a service like it within 2 years.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The 2-year goal does extra work here. An employer weighing the cost of sponsorship hears a candidate who plans to stay.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Senior professional or manager</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>At the senior level, the answer shifts from what you want to learn to what you want to be accountable for. Name the scope.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>I'm looking for a role where I'm accountable for an outcome, not only for a team. For the last 4 years I've led 3 engineering teams through a platform migration, and the part I'm best at is deciding what not to build. This role puts infrastructure and developer experience under one leader, and that's the setup where I've delivered the most.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Moving to remote or hybrid work</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Name remote work as a want only when the role is remote or hybrid. For an onsite role, leave it out, because it signals a mismatch the recruiter will flag.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>I'm looking for focused analysis work with a distributed team, which is how I've worked for 3 years across 4 time zones. I write everything down, so async handoffs are where I'm strongest. Your team documents decisions in public RFCs, and that's the environment where I do my best work.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Stepping down or taking a contract role</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A step down in title raises one silent question: will you get bored and leave? Answer it in the skill line.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>I'm looking for a hands-on individual contributor role again. I managed a team of 6 for 3 years and learned that what I miss is building the models myself. This senior analyst role has me doing the modeling and mentoring 1 or 2 juniors, which is the balance I want for the next several years.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>For a contract role, swap the long-term line for the length of the contract. Say what you want to deliver by the end of a 6-month engagement, not where you see yourself in 5 years.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Work out what you are looking for in your next job before the interview</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Most weak answers come from candidates who haven't decided what they want, not from bad phrasing. Do this 15-minute exercise before every first-round interview:</p>
+<ol style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Print the job description and mark the 2 or 3 lines that genuinely excite you. Those lines become your problem line and your company line.</li>
+<li>Write down what's missing in your current or last role. If something you want already exists there, prepare to explain why you're leaving anyway.</li>
+<li>Check each want against the role's level. A junior posting can't give you a team to manage, and naming that want shows you misread the job.</li>
+</ol>
+<p style='margin-bottom:12px; line-height:1.7;'>The same exercise should decide which roles you apply to at all. Applying to jobs that can't give you what you want makes this answer harder in every interview that follows. FlashFire's <a href="https://www.flashfirejobs.com/features/ai-job-targeting" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">precision targeting</a> limits applications to roles that match your pay, location, company size and goals, posted in the last 24 to 48 hours. That way the answer you prepared fits the jobs you actually interview for.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Where salary, flexibility and sponsorship fit in your answer</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Compensation is a legitimate reason to move, but this question is the wrong place to raise it. Leading with pay tells the interviewer what you want to take before they know what you'll give. Save numbers for the salary expectations question, and prepare that one separately with a guide to <a href="https://www.flashfirejobs.com/offer-and-salary" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">offer and salary negotiation</a>.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Flexibility works when you describe it as how you do your best work. "A team that plans sprints 2 weeks out, so deep work isn't constantly interrupted" lands better than "work-life balance", which some interviewers hear as wanting less work.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Sponsorship stays out of this answer for the reasons in the OPT and H-1B example above. If a recruiter asks directly, answer in one sentence with your current status and what you'll need, then return to the work.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Answers that cost you the offer</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Weak answers usually fail in one of a few predictable ways. Each fix below swaps a category for something the interviewer can check.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Weak line</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Why it costs you</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Stronger version</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">"Growth opportunities."</td><td class="p-3 border-b border-gray-200">Every candidate says it, and it can't be checked</td><td class="p-3 border-b border-gray-200">"Owning the forecasting model end to end, not just refreshing it monthly."</td></tr>
+<tr><td class="p-3 border-b border-gray-200">"Better work-life balance."</td><td class="p-3 border-b border-gray-200">Sounds like you want less work</td><td class="p-3 border-b border-gray-200">"A team that protects focus time, so I can ship analysis without constant context switching."</td></tr>
+<tr><td class="p-3 border-b border-gray-200">"Somewhere more stable than my last company."</td><td class="p-3 border-b border-gray-200">Points the interviewer at your old employer's problems</td><td class="p-3 border-b border-gray-200">"A company with a product already in market, where I can improve something customers use daily."</td></tr>
+<tr><td class="p-3 border-b border-gray-200">"Exactly what your job description says."</td><td class="p-3 border-b border-gray-200">Shows you read the posting, not that you want the job</td><td class="p-3 border-b border-gray-200">Pick 1 line from the posting and say why it matters to you.</td></tr>
+<tr><td class="p-3 border-b border-gray-200">"A management role soon."</td><td class="p-3 border-b border-gray-200">Describes a different job than the one on offer</td><td class="p-3 border-b border-gray-200">"Mentoring 1 or 2 juniors within the first year, as the posting mentions."</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>The quietest failure is length. A 3-minute answer covering 6 wants tells the interviewer you haven't prioritized. Pick 1 skill, 1 problem and 1 company detail, and stop.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">When the interviewer pushes for more</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>A good interviewer follows up. Prepare these 3 follow-ups, because each one tests whether your first answer was real.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Why you can't get that at your current company</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Give one concrete reason, such as a team restructure, a product sunset, or a scope ceiling at your level, without blaming anyone. "My team moved to maintenance mode after our product was folded into the core platform" is a fact. "My manager doesn't support growth" is a complaint.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What would make you leave this job</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>The interviewer is checking retention. Name the opposite of what you said you want: "If the role turned into pure reporting with no modeling, I'd be less engaged." That's honest, and it confirms your first answer.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Which want matters most</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Choose one and give the reason. A candidate who says "all of them equally" sounds rehearsed. A candidate who says "the modeling, because it's where I'm fastest and where I want to get better" sounds like someone who has thought about it.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Keep your answer consistent across rounds and companies</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Panel interviewers often compare notes with the recruiter and the hiring manager. If you told the recruiter you wanted client-facing work and told the panel you wanted deep technical work, the debrief will catch it.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Keep a short record for each company: the version of the answer you gave, the job description line you cited, and the round you're in. FlashFire's <a href="https://www.flashfirejobs.com/features/job-application-tracker" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">job application tracker</a> stores each role's job description, link and the tailored resume you sent. That gives you the posting you need to re-read before round 2.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Tailoring the company line per employer is expected. Changing the skill and problem lines between employers is not, because those describe you, and they shouldn't change by company.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Frequently asked questions</h2>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Is "what are you looking for in your next job" the same as "why do you want this job"?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>The two questions overlap but are not the same. "What are you looking for in your next job" is about your priorities and would make sense to any employer. "Why do you want this job" is about this specific company. Your company line connects them, so a strong answer to the first gives you a head start on the second without repeating it word for word.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What should I say if I don't know what I want in my next job yet?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Not knowing your long-term direction is common and fixable before the interview. Narrow it to what you know for sure: the tasks that energized you in past roles and the ones that drained you. Build the answer from the energizing tasks and leave out the 5-year goal. A specific short-term want beats a vague long-term one.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Is it okay to say work-life balance when they ask what I'm looking for?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Work-life balance is a fair priority, but the phrase itself lands badly with many interviewers. Describe the working condition behind it instead, such as predictable sprint planning, protected focus hours, or a team that doesn't expect replies after 7 p.m. A concrete condition reads as how you do your best work rather than a wish to work less.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How do I answer what are you looking for in next job on a written application form?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A written answer on an application form should be shorter than the spoken version, usually 2 to 4 sentences. Keep the same 3 parts: skill, problem and company detail. Cut the result sentence if space is tight. Proofread for the company name, because a pasted answer naming a different employer gets screened out quickly.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Do I answer differently in an informational interview or networking call?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>In an informational interview or networking call, the question is lower stakes and can be broader. You can name 2 or 3 kinds of roles you're considering and ask which ones the person's company hires for. The structure still helps, but the company line becomes a question about their team rather than a claim about a posting.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How should I answer this in a panel interview with several interviewers?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>In a panel interview, give one answer to the whole room and tie the company line to the team as a whole, not to one person's function. Make eye contact across the panel as you finish. If a panelist from a different function follows up, connect your problem line to their work in one sentence rather than restarting the answer.</p>`,
+  },
+  {
+    id: 655,
+    slug: "top-companies-sponsoring-h1b",
+    title: "Top companies sponsoring H1B, ranked by new hire approvals",
+    metaTitle: "Top Companies Sponsoring H1B: The Surprising 2027 Shifts",
+    metaDescription: "Top companies sponsoring H1B for 2027: Amazon, Google, Infosys, TCS and Apple lead FY2026 new-hire approvals. See the full top 25 ranking.",
+    excerpt: "The top companies sponsoring H1B workers for 2027 job searches are Amazon, Google, Infosys, Tata Consultancy Services and Apple. In fiscal year 2026, Amazon won 6,035 new-hire approvals, close to 3 times Google's 2,204. The figures come from the National Foundation for American Policy's December 2026 analysis of USCIS records.",
+    date: "Dec 29, 2026",
+    lastUpdated: "Dec 29, 2026",
+    readTime: "11 min",
+    category: "Visa & Immigration",
+    tags: ["Visa & Immigration", "H1B", "H1B Sponsors", "Visa Sponsorship"],
+    author: {
+      name: "Rachna",
+      bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
+    },
+    image: "/images/blog/top-companies-sponsoring-h1b.webp",
+    categoryColor: "bg-purple-100 text-purple-600",
+    content: `<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Top H1B visa sponsors ranked by new hire approvals</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Amazon, Google, Apple and Meta hold 4 of the top 10 spots for new hires. IT services firms Infosys, TCS and Cognizant hold 3 more, and Tesla, Goldman Sachs and IBM fill the rest.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The USCIS H-1B Employer Data Hub splits approvals into two kinds. Initial approvals cover new employment and new concurrent employment. Continuing approvals cover extensions, amendments and workers transferring in from another employer. The ranking below counts initial approvals only, because that is the number that shows who hires new H-1B workers.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Rank</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Employer</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>New hire approvals, FY2026</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>New hire approvals, FY2025</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Denial rate, FY2026</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">1</td><td class="p-3 border-b border-gray-200">Amazon</td><td class="p-3 border-b border-gray-200">6,035</td><td class="p-3 border-b border-gray-200">4,644</td><td class="p-3 border-b border-gray-200">1%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">2</td><td class="p-3 border-b border-gray-200">Google</td><td class="p-3 border-b border-gray-200">2,204</td><td class="p-3 border-b border-gray-200">1,050</td><td class="p-3 border-b border-gray-200">2%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">3</td><td class="p-3 border-b border-gray-200">Infosys</td><td class="p-3 border-b border-gray-200">2,108</td><td class="p-3 border-b border-gray-200">263</td><td class="p-3 border-b border-gray-200">4%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">4</td><td class="p-3 border-b border-gray-200">Tata Consultancy Services</td><td class="p-3 border-b border-gray-200">1,557</td><td class="p-3 border-b border-gray-200">846</td><td class="p-3 border-b border-gray-200">3%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">5</td><td class="p-3 border-b border-gray-200">Apple</td><td class="p-3 border-b border-gray-200">1,519</td><td class="p-3 border-b border-gray-200">823</td><td class="p-3 border-b border-gray-200">2%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">6</td><td class="p-3 border-b border-gray-200">Tesla</td><td class="p-3 border-b border-gray-200">925</td><td class="p-3 border-b border-gray-200">319</td><td class="p-3 border-b border-gray-200">2%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">7</td><td class="p-3 border-b border-gray-200">Meta Platforms</td><td class="p-3 border-b border-gray-200">888</td><td class="p-3 border-b border-gray-200">1,555</td><td class="p-3 border-b border-gray-200">2%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">8</td><td class="p-3 border-b border-gray-200">Cognizant</td><td class="p-3 border-b border-gray-200">847</td><td class="p-3 border-b border-gray-200">743</td><td class="p-3 border-b border-gray-200">2%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">9</td><td class="p-3 border-b border-gray-200">Goldman Sachs</td><td class="p-3 border-b border-gray-200">801</td><td class="p-3 border-b border-gray-200">746</td><td class="p-3 border-b border-gray-200">1%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">10</td><td class="p-3 border-b border-gray-200">IBM</td><td class="p-3 border-b border-gray-200">708</td><td class="p-3 border-b border-gray-200">501</td><td class="p-3 border-b border-gray-200">4%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">11</td><td class="p-3 border-b border-gray-200">Deloitte</td><td class="p-3 border-b border-gray-200">678</td><td class="p-3 border-b border-gray-200">432</td><td class="p-3 border-b border-gray-200">2%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">12</td><td class="p-3 border-b border-gray-200">Nvidia</td><td class="p-3 border-b border-gray-200">641</td><td class="p-3 border-b border-gray-200">563</td><td class="p-3 border-b border-gray-200">1%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">13</td><td class="p-3 border-b border-gray-200">Walmart</td><td class="p-3 border-b border-gray-200">560</td><td class="p-3 border-b border-gray-200">478</td><td class="p-3 border-b border-gray-200">1%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">14</td><td class="p-3 border-b border-gray-200">Microsoft</td><td class="p-3 border-b border-gray-200">542</td><td class="p-3 border-b border-gray-200">1,394</td><td class="p-3 border-b border-gray-200">5%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">15</td><td class="p-3 border-b border-gray-200">HCL America</td><td class="p-3 border-b border-gray-200">500</td><td class="p-3 border-b border-gray-200">379</td><td class="p-3 border-b border-gray-200">2%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">16</td><td class="p-3 border-b border-gray-200">JPMorgan Chase</td><td class="p-3 border-b border-gray-200">460</td><td class="p-3 border-b border-gray-200">553</td><td class="p-3 border-b border-gray-200">2%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">17</td><td class="p-3 border-b border-gray-200">Capgemini</td><td class="p-3 border-b border-gray-200">454</td><td class="p-3 border-b border-gray-200">401</td><td class="p-3 border-b border-gray-200">2%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">18</td><td class="p-3 border-b border-gray-200">Oracle</td><td class="p-3 border-b border-gray-200">451</td><td class="p-3 border-b border-gray-200">482</td><td class="p-3 border-b border-gray-200">4%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">19</td><td class="p-3 border-b border-gray-200">Boston Consulting Group</td><td class="p-3 border-b border-gray-200">438</td><td class="p-3 border-b border-gray-200">262</td><td class="p-3 border-b border-gray-200">1%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">20</td><td class="p-3 border-b border-gray-200">Capital One</td><td class="p-3 border-b border-gray-200">418</td><td class="p-3 border-b border-gray-200">269</td><td class="p-3 border-b border-gray-200">1%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">21</td><td class="p-3 border-b border-gray-200">Ernst & Young</td><td class="p-3 border-b border-gray-200">418</td><td class="p-3 border-b border-gray-200">718</td><td class="p-3 border-b border-gray-200">2%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">22</td><td class="p-3 border-b border-gray-200">McKinsey</td><td class="p-3 border-b border-gray-200">353</td><td class="p-3 border-b border-gray-200">303</td><td class="p-3 border-b border-gray-200">3%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">23</td><td class="p-3 border-b border-gray-200">ByteDance</td><td class="p-3 border-b border-gray-200">315</td><td class="p-3 border-b border-gray-200">449</td><td class="p-3 border-b border-gray-200">2%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">24</td><td class="p-3 border-b border-gray-200">LTIMindtree</td><td class="p-3 border-b border-gray-200">309</td><td class="p-3 border-b border-gray-200">401</td><td class="p-3 border-b border-gray-200">3%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">25</td><td class="p-3 border-b border-gray-200">Accenture</td><td class="p-3 border-b border-gray-200">309</td><td class="p-3 border-b border-gray-200">250</td><td class="p-3 border-b border-gray-200">1%</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>NFAP combined related legal entities where it could identify them. Amazon's figure therefore covers several Amazon filing entities that show up as separate rows in the raw USCIS data.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Why the sponsor ranking shifted between fiscal years</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Infosys rose from 263 new-hire approvals to 2,108, and that jump is mostly catch-up rather than new hiring. NFAP ties much of the rise at Indian IT firms to FY2025 petitions that stayed in processing and were approved in FY2026. USCIS counts an approval in the fiscal year it happens, not the year the petition was filed.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The signal going forward points the other way. NFAP reports that TCS cut its new cap registrations by 95% and Infosys by 91% after the $100,000 fee was announced in September 2025.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Three other changes matter more if you are applying in 2027:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Google more than doubled its new-hire approvals, from 1,050 to 2,204.</li>
+<li>Tesla nearly tripled, from 319 to 925.</li>
+<li>Microsoft fell from 1,394 to 542, and Meta fell from 1,555 to 888.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>Any top 10 H1B visa sponsors list built on one fiscal year is a snapshot. Before you count on a company, pull 3 years of its approvals. A company with steady numbers is a safer bet than one that spiked once.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">New hire approvals versus total approvals</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Other lists put Amazon near 16,900 approvals, while this one shows 6,035. The difference is continuing approvals. NFAP counts 10,861 continuing approvals for Amazon in FY2026, followed by TCS at 3,982, Google at 3,963, Apple at 3,787, Microsoft at 3,286 and Meta at 3,110.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Continuing approvals show which companies keep H-1B workers, not which ones hire new ones. NFAP also notes that continuing counts can include the same person twice, for example when a worker changes work location and needs a second approval in the same year.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Which column you read depends on your status:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>F-1 students on OPT or STEM OPT:</strong> read new employment approvals. Your first H-1B is a new-employment petition.</li>
+<li><strong>Current H-1B holders:</strong> read the change of employer column in the Data Hub. It shows how often a company takes transfers.</li>
+</ul>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Best H1B sponsor companies by visa situation</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>The right sponsor for you depends on whether you still need a cap number. Your visa status matters more than a company's place on the ranking.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">F-1 students on OPT and STEM OPT</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>F-1 graduates are cap-subject. That means your employer has to register you in March, and you have to be selected before it can file a petition. FY2027 was the first season run on wage-weighted selection, so the wage level on your offer now affects your odds as much as the company's sponsor count does.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Post-completion OPT plus the 24-month STEM extension can cover up to 3 March registration seasons. At your recruiter screen, ask whether the company registers new grads in their first season or waits a year.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Base pay is part of this. A higher salary can move your offer into a higher wage level, which is worth raising during <a href="https://www.flashfirejobs.com/offer-and-salary" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">salary negotiation</a> before the employer files its registration.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">H-1B workers changing employers</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>If you already hold H-1B status, you have been counted against the cap. A new employer files a change of employer petition, with no lottery and no March deadline. Under H-1B portability rules, you can usually start at the new job once the petition is filed, provided you are maintaining status.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>That opens up companies well beyond the top 25. Any employer that has filed change of employer petitions before already knows the process.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">PhD researchers and cap-exempt employers</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Universities, their affiliated nonprofits, and nonprofit or government research organizations are cap-exempt. They file H-1B petitions year-round, outside the lottery.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Their new-hire numbers fell sharply in FY2026. NFAP found that new-hire approvals at universities and other schools dropped about 31%, and only 1 major institution in its table grew.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Institution</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>New hire approvals, FY2025</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>New hire approvals, FY2026</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Change</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Stanford University</td><td class="p-3 border-b border-gray-200">322</td><td class="p-3 border-b border-gray-200">191</td><td class="p-3 border-b border-gray-200">-41%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">University of Michigan</td><td class="p-3 border-b border-gray-200">231</td><td class="p-3 border-b border-gray-200">179</td><td class="p-3 border-b border-gray-200">-23%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Mayo Clinic</td><td class="p-3 border-b border-gray-200">222</td><td class="p-3 border-b border-gray-200">143</td><td class="p-3 border-b border-gray-200">-36%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">University of Pennsylvania</td><td class="p-3 border-b border-gray-200">153</td><td class="p-3 border-b border-gray-200">149</td><td class="p-3 border-b border-gray-200">-3%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Johns Hopkins University</td><td class="p-3 border-b border-gray-200">139</td><td class="p-3 border-b border-gray-200">137</td><td class="p-3 border-b border-gray-200">-1%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Yale University</td><td class="p-3 border-b border-gray-200">103</td><td class="p-3 border-b border-gray-200">122</td><td class="p-3 border-b border-gray-200">+18%</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>A cap-exempt H-1B does not carry over to a company. If you later move from a university to a private employer, that employer has to get you through the lottery first.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Consulting, banking and finance candidates</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>In the FY2026 ranking, Goldman Sachs had 801 new-hire approvals, Deloitte 678, JPMorgan Chase 460, Boston Consulting Group 438, Capital One 418, Ernst & Young 418 and McKinsey 353.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The trends differ within this group. Capital One went from 269 to 418 and BCG from 262 to 438, while Ernst & Young dropped from 718 to 418. If you are choosing between Big 4 and strategy consulting offers, the recent trend matters as much as the raw count.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How the weighted lottery changes your odds at each sponsor</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Weighted selection gives each cap registration more or fewer entries in the pool depending on the wage level of the job offer. DHS published the <a href="https://www.govinfo.gov/content/pkg/FR-2025-12-29/pdf/2025-23853.pdf" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">weighted selection final rule</a> in the Federal Register on December 29, 2025, and it took effect February 27, 2026.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Each unique beneficiary goes into one pool. The number of entries depends on the Department of Labor wage level that the offered wage meets or exceeds:</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Wage level</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Entries in the selection pool</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Typical role profile</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Level IV</td><td class="p-3 border-b border-gray-200">4</td><td class="p-3 border-b border-gray-200">Fully competent, senior or specialist</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Level III</td><td class="p-3 border-b border-gray-200">3</td><td class="p-3 border-b border-gray-200">Experienced, works with little supervision</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Level II</td><td class="p-3 border-b border-gray-200">2</td><td class="p-3 border-b border-gray-200">Qualified, some independent judgment</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Level I</td><td class="p-3 border-b border-gray-200">1</td><td class="p-3 border-b border-gray-200">Entry level, close supervision</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>If more than one employer registers you, USCIS uses the lowest wage level among all your registrations. A Level I registration from a second employer can therefore pull a Level III offer down to 1 entry.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>As of December 26, 2026, USCIS has not announced dates for the FY2028 registration season. The FY2027 window ran from March 4 to March 19, 2026.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Where the proclamation fee stands for 2027 hires</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>USCIS is not collecting the $100,000 H-1B payment. A federal court vacated the policy on June 8, 2026, and on July 24, 2026 an appeals court ended the temporary pause that had kept the fee in place. The University of Michigan's International Center reported that <a href="https://internationalcenter.umich.edu/about/news/federal-judge-blocks-100000-fee-h-1b-visa-applications" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">USCIS can no longer charge it</a>, and that the government is expected to keep appealing.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>A September 2026 proclamation extended the fee policy on paper into 2027, but the court orders still block it. Under USCIS's October 2025 guidance, the fee was aimed at petitions for workers outside the United States. Change of status petitions for people already inside the country, such as F-1 students on OPT, were not covered.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>This is procedural background, not legal advice. Whether a petition was covered depended on where the worker was and what type of petition was filed. Check your own case with your school's international office or an immigration attorney.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How to verify top companies sponsoring H1B before you apply</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>A company's rank says nothing about whether it will sponsor your particular role. Checking takes about 10 minutes per company:</p>
+<ol style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Open the <a href="https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">USCIS H-1B Employer Data Hub</a> and search the employer's legal name, not the brand. Large companies file under several entities, so check every row that matches.</li>
+<li>Pull at least 3 fiscal years. A company with 40 approvals each year is more reliable than one with 300 in a single year.</li>
+<li>Read the column that fits your case: new employment if you are on OPT, change of employer if you hold H-1B status.</li>
+<li>Search the Department of Labor's LCA disclosure data on its FLAG site for your job title and city. Each labor condition application lists the title, worksite, offered wage and wage level.</li>
+<li>Look for phrases like "unable to sponsor" in the job posting, then ask about sponsorship directly at the recruiter screen.</li>
+</ol>
+<p style='margin-bottom:12px; line-height:1.7;'>Write down each answer when you get it. FlashFire's <a href="https://www.flashfirejobs.com/features/job-tracker" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">job tracker</a> lets you add tags and notes to each application, so a confirmed sponsorship answer sits next to that company's interview stage.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Top H1B visa jobs and how to read them in LCA data</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Computer-related jobs are the largest group of approved H-1B petitions every year. USCIS's FY2025 report to Congress, cited in the same NFAP brief, puts the average salary for computer-related H-1B workers at $145,000 and the median at $140,000.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>For any role, the LCA data tells you more than the sponsor ranking does. Search "data scientist" with your target metro and you see which employers filed for that exact title, at what wage and at which level. You often find mid-size companies that never appear on a top 25 list.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Once you have a shortlist of employers, compare it against <a href="https://www.flashfirejobs.com/recent-job-openings" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">recent job openings</a> so you apply where a sponsoring team is hiring now, not where it hired 2 years ago.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Smaller employers outside the big sponsor lists</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>A top 100 H1B visa sponsors list leaves out most of the companies that sponsor. NFAP counted 54,005 employers with at least 1 approved H-1B petition in FY2026. Of the 31,863 employers with a new-hire approval, 20,019 had exactly 1.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>So a 200-person software company or a regional hospital system with 3 approvals a year is a real sponsor. These employers also get far fewer applications from international candidates than Amazon or Google.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Filter the Data Hub by state and city to find them near you. FlashFire's <a href="https://www.flashfirejobs.com/features/precision-targeting" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">precision targeting</a> narrows applications for international students to companies that sponsor or consider visa holders, which saves you from checking each posting by hand.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Frequently asked questions</h2>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Will the top companies sponsoring H1B in 2026 still sponsor in 2027?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>The top companies sponsoring H1B workers in 2026 are likely to keep sponsoring in 2027, but how many people they sponsor will vary. Amazon, Google and Apple have ranked near the top for years. Microsoft and Meta cut new-hire approvals by more than 40% in FY2026. Check each employer's latest Data Hub figures before your March registration season.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Can I still get sponsored if a job posting says no sponsorship?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A posting that says no sponsorship usually reflects the team's budget or policy, and recruiters rarely make exceptions for that role. Sometimes a company that sponsors widely posts that line on a single role. Ask once at the recruiter screen, then move on if the answer is no. Your time is better spent on roles at employers with recent change of employer or new employment approvals.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How long does H-1B sponsorship take from job offer to start date?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>For cap-subject candidates, H-1B sponsorship takes about 6 months at minimum. Registration happens in March, petitions are filed between April 1 and June 30, and the earliest start date is October 1. Cap-exempt hires and H-1B transfers can move in weeks. Premium processing gets a decision within 15 business days of filing.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Does a high H-1B denial rate mean I should avoid that company?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A denial rate of 4% or 5% at a large employer is not a reason to skip it. NFAP measured an overall new-hire denial rate of 3.4% in FY2026, and Microsoft's 5% was the highest in the top 25. Denials often follow job type, since some roles face more scrutiny over whether they count as a specialty occupation. Ask the recruiter how your role has fared.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What happens if I am not selected in the H-1B lottery while on STEM OPT?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>If you are not selected in the H-1B lottery while on STEM OPT, you keep working on your remaining OPT time, and your employer can register you again the next March. If you are selected later, cap-gap protection covers the period from filing until October 1. You can also look at cap-exempt employers, which file outside the lottery entirely.</p>`,
+  },
+  {
+    id: 654,
+    slug: "i-765-processing-time",
+    title: "I 765 processing time by category, and what speeds it up",
+    metaTitle: "How Long Is I 765 Processing Time, Actually?",
+    metaDescription: "I 765 processing time runs 6 months for OPT and 12.5 to 16 months for green card EADs as of December 2026. See every category and the fix for delays.",
+    excerpt: "I 765 processing time can be as short as 1 week or as long as 19 months, and your eligibility category decides most of that. In December 2026, USCIS posted 6 months for F-1 OPT and STEM OPT. An H-4 EAD filed with Form I-539 showed 7 months, and a (c)(9) EAD based on a pending green card showed 12.5 to 16 months.",
+    date: "Dec 29, 2026",
+    lastUpdated: "Dec 29, 2026",
+    readTime: "12 min",
+    category: "Visa & Immigration",
+    tags: ["Visa & Immigration", "I-765", "EAD", "OPT"],
+    author: {
+      name: "Rachna",
+      bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
+    },
+    image: "/images/blog/i-765-processing-time.webp",
+    categoryColor: "bg-purple-100 text-purple-600",
+    content: `<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Current I 765 processing time by category</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>The USCIS I-765 processing time for your case depends on the eligibility code you enter in Part 2 of the form. Each code goes to a different queue. On the same day, a refugee's EAD and a pending-asylum renewal can be 18 months apart.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The figures below come from the USCIS <a href="https://egov.uscis.gov/processing-times/" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">processing times tool</a> as it read in December 2026. The tool reports the time USCIS took to finish 80% of cases in each category over the previous 6 months.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Category</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Code</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Office</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Time for 80% of cases</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Admitted as a refugee</td><td class="p-3 border-b border-gray-200">(a)(3)</td><td class="p-3 border-b border-gray-200">SCOPS</td><td class="p-3 border-b border-gray-200">1 week</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Pending asylum, initial EAD</td><td class="p-3 border-b border-gray-200">(c)(8)</td><td class="p-3 border-b border-gray-200">SCOPS</td><td class="p-3 border-b border-gray-200">1 month</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Approved asylum</td><td class="p-3 border-b border-gray-200">(a)(5)</td><td class="p-3 border-b border-gray-200">SCOPS</td><td class="p-3 border-b border-gray-200">2 months</td></tr>
+<tr><td class="p-3 border-b border-gray-200">F-1 student, OPT and STEM OPT</td><td class="p-3 border-b border-gray-200">(c)(3)</td><td class="p-3 border-b border-gray-200">SCOPS</td><td class="p-3 border-b border-gray-200">6 months</td></tr>
+<tr><td class="p-3 border-b border-gray-200">H-4 spouse, filed with Form I-539</td><td class="p-3 border-b border-gray-200">(c)(26)</td><td class="p-3 border-b border-gray-200">SCOPS</td><td class="p-3 border-b border-gray-200">7 months</td></tr>
+<tr><td class="p-3 border-b border-gray-200">All other applications</td><td class="p-3 border-b border-gray-200">Various</td><td class="p-3 border-b border-gray-200">National Benefits Center</td><td class="p-3 border-b border-gray-200">10.5 months</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Pending adjustment of status</td><td class="p-3 border-b border-gray-200">(c)(9)</td><td class="p-3 border-b border-gray-200">SCOPS</td><td class="p-3 border-b border-gray-200">12.5 months</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Suspension of deportation, NACARA, cancellation</td><td class="p-3 border-b border-gray-200">(c)(10)</td><td class="p-3 border-b border-gray-200">National Benefits Center</td><td class="p-3 border-b border-gray-200">13 months</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Pending adjustment of status</td><td class="p-3 border-b border-gray-200">(c)(9)</td><td class="p-3 border-b border-gray-200">National Benefits Center</td><td class="p-3 border-b border-gray-200">16 months</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Parole</td><td class="p-3 border-b border-gray-200">(c)(11)</td><td class="p-3 border-b border-gray-200">National Benefits Center</td><td class="p-3 border-b border-gray-200">16.5 months</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Final order, order of supervision</td><td class="p-3 border-b border-gray-200">(c)(18)</td><td class="p-3 border-b border-gray-200">National Benefits Center</td><td class="p-3 border-b border-gray-200">17.5 months</td></tr>
+<tr><td class="p-3 border-b border-gray-200">L-2 spouse of an L-1</td><td class="p-3 border-b border-gray-200">(a)(18)</td><td class="p-3 border-b border-gray-200">SCOPS</td><td class="p-3 border-b border-gray-200">18 months</td></tr>
+<tr><td class="p-3 border-b border-gray-200">H-4 spouse, standalone filing</td><td class="p-3 border-b border-gray-200">(c)(26)</td><td class="p-3 border-b border-gray-200">SCOPS</td><td class="p-3 border-b border-gray-200">18.5 months</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Pending asylum, renewal or replacement</td><td class="p-3 border-b border-gray-200">(c)(8)</td><td class="p-3 border-b border-gray-200">SCOPS</td><td class="p-3 border-b border-gray-200">19 months</td></tr>
+<tr><td class="p-3 border-b border-gray-200">TPS, El Salvador</td><td class="p-3 border-b border-gray-200">TPS</td><td class="p-3 border-b border-gray-200">SCOPS</td><td class="p-3 border-b border-gray-200">19 months</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>SCOPS stands for Service Center Operations. It covers the service centers that handle most EAD categories. Your I-797C receipt notice tells you which one has your case.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How to read the USCIS number for your own case</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>The posted time is not a prediction for your application. It looks backward at completed cases, so a growing queue makes the next 6 months slower than the number shows. A shrinking queue makes them faster.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">The 80% figure</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>USCIS defines the posted figure as the time it took to finish 80% of adjudicated cases over the last 6 months. One in 5 applicants waited longer than that, and a case that takes longer is not necessarily in trouble. USCIS updates the tool monthly, so check it again after each update.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">The case inquiry date</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Under the range, the tool shows a "receipt date for a case inquiry." Compare it with the received date on your I-797C, not the date you mailed or submitted the form.</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>If your received date is earlier than the inquiry date, USCIS treats your case as outside normal processing time, and you can open a case inquiry.</li>
+<li>If your received date is later, an inquiry gets an automated reply and does nothing for your case.</li>
+</ul>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">OPT EAD processing time and your start date</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>OPT EAD processing time is the single most important number for F-1 students, because you cannot work a single day of post-completion OPT until the card is in your hand and its start date has arrived. Your degree being finished doesn't change that. You need the card.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>In December 2026, the OPT category, (c)(3), showed 6 months for 80% of cases. That puts a real deadline on when you should file.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">When to file</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>You can file Form I-765 for post-completion OPT from 90 days before your program end date to 60 days after it. USCIS has to receive the application within 30 days of the date your DSO enters the OPT recommendation in SEVIS. Miss that 30-day window and USCIS denies the application, no matter how early in the 90-day window you are.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>If your program ends on May 15, 2027, the timing works out roughly like this at the current posted time:</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>USCIS receives your I-765</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Position in the window</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Card likely by, at 6 months</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">February 14, 2027</td><td class="p-3 border-b border-gray-200">90 days before program end</td><td class="p-3 border-b border-gray-200">Mid-August 2027</td></tr>
+<tr><td class="p-3 border-b border-gray-200">May 15, 2027</td><td class="p-3 border-b border-gray-200">Program end date</td><td class="p-3 border-b border-gray-200">Mid-November 2027</td></tr>
+<tr><td class="p-3 border-b border-gray-200">July 14, 2027</td><td class="p-3 border-b border-gray-200">60 days after program end</td><td class="p-3 border-b border-gray-200">Mid-January 2028</td></tr>
+</tbody>
+</table>
+</div>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What a late card costs you</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Post-completion OPT must be finished within the 14 months after your program end date. When USCIS approves your case after the start date you asked for, the card starts on the approval date. A late approval can therefore cut into the 12 months you actually get to use.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Your 90-day unemployment allowance doesn't start until the EAD's start date. Time spent waiting for the card doesn't count against it.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Premium processing for OPT</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Premium processing is available for pre-completion OPT (c)(3)(A), post-completion OPT (c)(3)(B), and the STEM OPT extension (c)(3)(C). You file Form I-907 together with the I-765 or later, either online or on paper. The University of Washington's international office reports that the <a href="https://iss.washington.edu/uscis-increases-premium-processing-fees/" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">premium fee rose to $1,780</a> on March 1, 2026, up from $1,685. That fee is on top of the $470 online or $520 paper filing fee.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Premium processing guarantees a decision, an approval or a request for more evidence, within 30 business days of USCIS receiving the I-907. If USCIS issues a request for evidence, a new 30-business-day period starts when your response arrives.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Premium processing doesn't speed up printing or mailing the card. Northwestern University's international office tells students to <a href="https://www.northwestern.edu/international/resources/uscis-premium-processing.html" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">allow 1 to 3 weeks</a> after approval for the card to be made and delivered.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Paying $1,780 makes sense when you have a written offer with a start date the regular timeline would miss. It is rarely worth it if you file 90 days before program end and have no offer yet.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">STEM OPT extension timing</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>You can file for the 24-month STEM OPT extension up to 90 days before your current OPT EAD expires. If you file on time, you keep working for up to 180 days past the expiration date while the extension is pending. The October 2025 rule that ended other automatic extensions didn't touch this STEM OPT protection, so the 6-month posted time puts less pressure on STEM filers than on first-time OPT applicants.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">I-765 processing time with a pending I-485, for spouses, and for asylum seekers</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Waits are longest outside the student categories, and the eligibility code you file under can change your wait by a year.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Pending green card, category (c)(9)</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A (c)(9) EAD based on a pending Form I-485 showed 12.5 months at SCOPS and 16 months at the National Benefits Center in December 2026. Your I-797C shows which office has it. If the I-485 is approved first, USCIS usually closes the EAD application, because you no longer need it.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">H-4 and L-2 spouses</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>An H-4 EAD filed in the same package as the spouse's Form I-539 extension showed 7 months. Filed on its own, the same application showed 18.5 months. An 11-month difference from a filing choice is the biggest controllable delay in this whole article.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>If the H-1B extension is coming up, file the H-4 EAD with the I-539. An L-2 EAD under (a)(18) showed 18 months. Many L-2 spouses don't need an EAD at all, because their I-94 serves as proof of work authorization.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Asylum applicants</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>An initial (c)(8) EAD showed 1 month. You can file only after your asylum application has been pending for 150 days. Renewals and replacements in the same category showed 19 months, the longest posted wait of any category in December 2026.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Why renewal applicants can now face a work gap</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>USCIS no longer extends most EADs automatically while a renewal is pending. An interim final rule published October 30, 2025 ended the automatic extension of up to 540 days for renewals filed on or after that date. The Department of Homeland Security made it permanent with an <a href="https://www.federalregister.gov/documents/2026/10/14/2026-20955/removal-of-automatic-extensions-for-certain-employment-authorization-documents" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">October 14, 2026 final rule</a>.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The rule covers most of the categories that relied on the extension, including (c)(8) pending asylum, (c)(9) pending adjustment, and (a)(17), (a)(18) and (c)(26) spouses. Renewals filed before October 30, 2025 keep the extension they already had. The STEM OPT extension and TPS extensions granted by Federal Register notice follow their own rules.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The math is simple. You can file a renewal no earlier than 180 days before your current card expires. If your category is posting 12.5 to 19 months, a renewal filed on day 180 will almost certainly arrive after the old card expires, and you have to stop working in the gap.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>File the renewal the first day you are eligible, tell your employer's HR team the expiration date now, and talk to an immigration attorney about whether you qualify for a different basis of work authorization. This is general information about procedure, not legal advice.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">What slows an I-765 application down in 2026</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Most I-765 application delays start with something in the filing itself. These are the causes that come up most often, roughly in order of how often each is the real problem.</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Outdated form edition.</strong> USCIS accepts only the 08/21/25 edition of Form I-765 for filings on or after March 5, 2026. It rejects older editions outright, so your clock starts again when you refile.</li>
+<li><strong>Biometrics and photographs.</strong> USCIS Policy Alert PA-2025-29, issued December 12, 2025, says USCIS will no longer use photos you submit yourself. It reuses a photo taken at a USCIS appointment only if it is less than 3 years old, so many first-time OPT applicants now get an Application Support Center appointment.</li>
+<li><strong>Wrong eligibility code.</strong> Entering (c)(3)(B) when you meant (c)(3)(C), or leaving out the employer's E-Verify number on a STEM filing, leads to a request for evidence or a denial.</li>
+<li><strong>Request for evidence.</strong> Your case stops until USCIS receives your reply. Answer it with everything at once rather than piece by piece.</li>
+<li><strong>Missed mail.</strong> If you move without updating your address through your USCIS online account, you can miss a biometrics notice. The card can also go to the wrong address.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>Go to the biometrics appointment on the date scheduled. Rescheduling it can add weeks.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">I-765 online processing time versus paper filing</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>USCIS doesn't publish a separate I-765 online processing time. Both filing methods go into the same queue and are measured with the same 80% figure. Filing online still saves days.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>An online filing gets a receipt notice the moment you submit, and it costs $470 instead of $520. A paper filing first goes through a lockbox that opens your package and enters the data before your case even has a receipt date. Paper is also where most edition and fee rejections happen. F-1 students filing under (c)(3) can file online, and so can most other categories.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How to push a stuck I-765</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Once your received date is earlier than the tool's case inquiry date, use these in order.</p>
+<ol style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Submit an e-Request</strong> through the USCIS online system, or call the USCIS Contact Center at 800-375-5283. Ask them to flag the case as outside normal processing time.</li>
+<li><strong>Request an expedite</strong> if you meet one of the USCIS criteria: severe financial loss to you or a company, urgent humanitarian reasons, a nonprofit furthering US cultural or social interests, a US government interest, or a clear USCIS error. Back the request with documents, such as an offer letter that states a start date and the consequence of missing it.</li>
+<li><strong>Contact the CIS Ombudsman</strong> with a case assistance request if the e-Request gets no useful answer within the stated time.</li>
+<li><strong>Talk to an immigration attorney</strong> if the case is far past normal processing time and the methods above have failed. Some applicants in that position file a federal lawsuit asking a court to order USCIS to decide.</li>
+</ol>
+<p style='margin-bottom:12px; line-height:1.7;'>Checking your status online many times a day doesn't change anything, but turning on text and email alerts in your USCIS account means you won't miss a biometrics notice or a request for evidence.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Using the waiting months on your job search</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>The months you spend waiting for an OPT EAD are when F-1 students should be job hunting. Employers can interview you and make an offer while your I-765 is pending, as long as your start date falls after the card's start date. A signed offer also gives you the documentation an expedite request needs.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Two filters matter most at this stage: employers that hire people on OPT, and employers that will sponsor you for H-1B later. FlashFire's <a href="https://www.flashfirejobs.com/features/precision-targeting" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">precision targeting</a> lets international students apply only to companies that sponsor or consider visa holders. Keep a <a href="https://www.flashfirejobs.com/features/job-tracker" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">job tracker</a> with each employer's interview stage next to your I-765 received date, so an offer's start date never surprises you.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Frequently asked questions</h2>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What is the I 765 processing time after biometrics?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>USCIS doesn't post a separate I 765 processing time for the period after biometrics. The posted range covers the whole case, from received date to decision. Fingerprints and a photo are one early step, so subtract the time since your received date from the posted figure to estimate how much is left. Biometrics doesn't restart the clock.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Can I work while my I-765 is pending?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A pending I-765 doesn't by itself let you work in most categories. First-time OPT applicants have to wait for the card and its start date. STEM OPT filers who file on time keep working for up to 180 days. Most other renewal applicants who filed after October 30, 2025 have to stop when the old card expires.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Why did my friend's OPT get approved faster than mine when we filed the same week?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Two OPT cases filed the same week often finish weeks apart. Officers pull cases unevenly, one case may need an extra biometrics appointment under the December 2025 photo policy, and one may have had a request for evidence. Premium processing and an online filing can also put one case ahead. A faster case for a friend doesn't mean something is wrong with yours.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Can I travel outside the US while my OPT application is pending?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Leaving the US with an OPT application pending is risky once your program end date has passed. To get back in after that date, F-1 students generally need the EAD in hand and proof of a job or job offer. Travel before your program ends usually works with a valid travel signature on your I-20. Confirm your situation with your DSO before you book anything.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Does premium processing guarantee my OPT is approved?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Premium processing guarantees speed, not the outcome. USCIS commits to approving, denying, or sending a request for evidence within 30 business days. A request for evidence counts as action, and a new 30-business-day period starts after your reply. USCIS refunds the $1,780 fee only if it misses that deadline.</p>`,
+  },
+  {
     id: 653,
     slug: "conditional-offer-of-employment",
     title: "What a conditional offer of employment means and what happens next",
