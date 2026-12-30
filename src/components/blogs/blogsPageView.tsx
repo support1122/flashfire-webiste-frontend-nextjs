@@ -18,6 +18,7 @@ import { toIsoDate, toIsoDateTime } from "@/src/utils/blogDates";
 import { classifyOrderedLists, headingListsToHeadings, normalizeLinkTargets } from "@/src/utils/blogContent";
 import { extractFaqItems, removeLeadingTitleHeading } from "@/src/utils/blogFaq";
 import { pickLeadMagnet } from "@/src/utils/blogLeadMagnet";
+import { AUTHOR_LINKEDIN_URLS } from "./authorLinks";
 
 type BlogPost = {
   id: number;
@@ -326,6 +327,9 @@ export default function BlogsPageView({
       name: post.author?.name || "Flashfire",
       ...(post.author?.name && {
         url: `https://www.flashfirejobs.com/author/${post.author.name.toLowerCase().replace(/\s+/g, "-")}`,
+      }),
+      ...(post.author?.name && AUTHOR_LINKEDIN_URLS[post.author.name] && {
+        sameAs: [AUTHOR_LINKEDIN_URLS[post.author.name]],
       }),
     },
     publisher: {
