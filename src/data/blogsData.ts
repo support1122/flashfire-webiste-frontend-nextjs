@@ -28,6 +28,440 @@ export type BlogPost = {
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const blogPosts: BlogPost[] = (([] as any[]).concat([
   {
+    id: 659,
+    slug: "what-are-your-career-aspirations",
+    title: "What are your career aspirations? A sample answer for every stage",
+    metaTitle: "What Are Your Career Aspirations? 8 Honest Sample Answers",
+    metaDescription: "What are your career aspirations? Use a 3-part answer: the skill you are building, the role it leads to, and why this job fits. See 8 sample answers.",
+    excerpt: "When an interviewer asks \"what are your career aspirations,\" give a 60 to 90 second answer in 3 parts. Name the skill you are building now, the role it leads to in 3 to 5 years, and why this job is the next step toward it. Start from this template.",
+    date: "Dec 30, 2026",
+    lastUpdated: "Dec 30, 2026",
+    readTime: "14 min",
+    category: "Interview Tips",
+    tags: ["Interview Tips", "Behavioral Interview", "Interview Questions", "Career Goals"],
+    author: {
+      name: "Rachna",
+      bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
+    },
+    image: "/images/blog/what-are-your-career-aspirations.webp",
+    categoryColor: "bg-purple-100 text-purple-600",
+    content: `<p style='margin-bottom:12px; line-height:1.7;'>In the next 3 to 5 years, I want to grow from [current skill or role] into [specific next role or scope]. Right now I am building [1 concrete skill], most recently by [1 proof point with a number]. This role fits that path because [specific detail from the job description], and I want to be the person on the team who [contribution the team needs].</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Why each line of the template earns its place</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>The first line sets a direction with a time frame. Three to 5 years is long enough to sound ambitious and short enough that the interviewer can picture it happening inside their company. A 10-year answer drifts into territory nobody in the room can judge.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The second line is proof. An aspiration with no evidence sounds like a wish. "I am building SQL depth, most recently by rebuilding our churn dashboard so it refreshes daily instead of weekly" sounds like a plan that is already moving.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The third line ties the answer back to the job. Most candidates skip it, and it is the line the interviewer is listening for. Name something specific from the posting, such as a product, a team, a tool or a scope of ownership.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The last line turns ambition into contribution. Managers hire for what you will do for their team, so end there and not on what you hope to receive.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">What the interviewer is checking</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>A career aspiration is the long-range direction you want your work to take, such as a depth of expertise, a scope of responsibility or a type of problem. A career goal is different: it is a specific, time-bound step toward that aspiration. Interviewers ask about aspirations to test 3 things, and none of them is whether your ambition sounds impressive.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Each test has a clear warning sign and a clear way to pass it.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What they check</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Red flag in your answer</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What reassures them</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Retention</td><td class="p-3 border-b border-gray-200">A path that leaves the company, such as starting your own agency in 2 years</td><td class="p-3 border-b border-gray-200">A path that can play out inside the company's own structure</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Fit with the role</td><td class="p-3 border-b border-gray-200">An aspiration unrelated to the posting, such as product management for a data engineering role</td><td class="p-3 border-b border-gray-200">A next step this role directly builds toward</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Self-awareness</td><td class="p-3 border-b border-gray-200">Words like "growth" and "success" with no skill named</td><td class="p-3 border-b border-gray-200">A named skill, 1 proof point and a realistic time frame</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>The same question comes in several wordings. "Where do you see yourself long term," "what are your professional aspirations," "what are your long-term goals" and "what does success look like for you" all get the same 3-part answer. Only the time frame changes to fit the wording.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How to answer what are your career aspirations</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Build the answer from the job description, not from a blank page. Your real aspirations are the raw material. The posting decides which of them you lead with.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Find the next rung in the posting</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Scan the posting for phrases like "grow into," "path to," "own," "mentor" and "lead." Those phrases are the company telling you which aspirations it can support. Then search LinkedIn for people who held this exact title at this company 3 to 5 years ago, and note what titles they hold now. That gives you a realistic next step in the company's own vocabulary.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Name a skill, not only a title</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>"I want to be a manager" gives the interviewer nothing to test. "I want to lead a small analytics team, and I am building toward it by mentoring our 2 interns and running our sprint reviews" gives them a skill, a scope and evidence. Titles change from company to company. Skills carry across.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Keep it to 60 to 90 seconds</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>At a normal speaking pace, that is about 150 to 200 words, or 4 to 5 sentences. Write it out once, cut it to 4 sentences, then say it aloud until it sounds like you and not like a memorized script. If the interviewer wants more, they will ask.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Match the answer to your public profile</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Many interviewers have your LinkedIn profile open before or during the call. Say your headline reads "aspiring product manager" but your answer is about becoming a staff engineer. Now you have to spend time explaining the mismatch. Make sure your <a href="https://www.flashfirejobs.com/features/linkedin-profile-optimization" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">LinkedIn headline and About section</a> point the same way your interview answer does.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Career aspirations examples by career stage</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Every sample below follows the 3-part template, adjusted for what interviewers worry about at that stage. Swap in your own skill, number and role details. A sample read word for word sounds rehearsed, and experienced interviewers can tell.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">New grad applying for an entry-level analyst role</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>In the next 3 years, I want to become the analyst my team trusts with its messiest questions, the ones without a clean dataset. For my capstone I built a Python pipeline that cleaned 4 years of county transit data, and I want to keep building that SQL and data-modeling depth. This role puts me close to the pricing team's raw data from day 1, and I would like to own 1 recurring report within my first 6 months.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>It works because it promises a realistic first-year contribution instead of a title.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Early-career engineer aiming for senior</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Over the next 3 to 4 years, I want to reach senior engineer, which to me means owning a service end to end, including design reviews and on-call. At my current company I led the move of our notification service to a queue-based design, which cut failed sends by about 30%. Your posting describes engineers owning services from design through production, and that is the ownership I want to keep building here.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Mid-career specialist who does not want to manage</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Plenty of candidates assume they have to say "manager." They don't, and a strong individual contributor path is easier to defend than a management track you don't actually want.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>I want to grow into a principal-level designer, someone who sets design direction for a product area without managing people. For the last 2 years I have run our design system, and 3 product teams now ship from it. Your plan to unify the mobile and web experiences is the kind of cross-team problem I want to spend the next several years on.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Individual contributor who wants to lead people</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Within 2 to 3 years, I want to lead a team of 4 to 6 marketers. I have been building toward that by onboarding our last 3 hires and running our weekly campaign reviews. I know this is an individual contributor role first, and I want to earn the lead role by delivering the lifecycle email program you described, then taking on mentoring as the team grows.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Saying out loud that the role is individual work first shows you read the posting and won't be frustrated in month 2.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Career changer moving into a new field</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>After 6 years teaching high school math, I want to build a career in corporate instructional design, and in 3 years I would like to lead the design of full onboarding programs. I have finished 2 courses in Articulate Storyline and rebuilt my district's new-teacher training as a self-paced module that 40 teachers completed. This role is the bridge, because it pairs my classroom experience with the tools your learning team already uses.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Experienced professional returning after a layoff</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Keep the answer pointed forward. One factual clause about the layoff is enough, and only if it helps the timeline make sense.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>I want to keep growing as a revenue operations leader, with the goal of owning forecasting and territory planning for a sales team of 100 or more. In my last role I rebuilt our Salesforce forecasting model and kept forecast accuracy within 5% for 4 straight quarters, before my team was part of a company-wide reduction. Your team is moving from mid-market into enterprise, and that planning problem is the one I want to work on next.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">International student on OPT</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Over the next 3 to 5 years, I want to become a machine learning engineer who takes models from notebook to production. In my master's program at [University name] I deployed a recommendation model on AWS SageMaker that served live traffic for a campus app. I am looking for a team where I can grow for the long term, and your work on real-time ranking is the production experience I want to build my career around.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Keep visa status out of this answer. Most online applications ask about sponsorship in a separate question. A long-horizon answer anchored in this company also signals what an employer weighing an H-1B petition wants to hear: that you plan to stay and grow there.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Senior leader interviewing for a VP role</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>My aspiration is to build and lead the data platform function at a company where data is the product rather than a support function. I have grown my current team from 5 to 18 engineers and moved our warehouse from on-premise Teradata to Snowflake. This VP role would let me shape platform strategy from the start, which is the scope I have been working toward for the last 4 years.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How to work out your career aspirations from scratch</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>If you are asking yourself "what are my career aspirations" the night before an interview, you can still fix it in about an hour. You don't need a 10-year vision. You need 1 honest direction you can defend for the next 3 years.</p>
+<ol style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>List 3 tasks from your last job or degree where you lost track of time.</li>
+<li>List 2 tasks you kept putting off.</li>
+<li>Search LinkedIn for people who held your target title 3 to 5 years ago and note what titles they hold now.</li>
+<li>Pick the path where your step 1 tasks show up most often in those later titles.</li>
+<li>Write it as 1 sentence: "I want to grow toward [role or scope] by getting better at [skill]."</li>
+</ol>
+<p style='margin-bottom:12px; line-height:1.7;'>That sentence answers "what are my career aspirations" and "what are my future aspirations" well enough for any interview. If it changes in 2 years, that's normal. The interviewer is judging how you think, not holding you to a contract.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Phrasing that weakens the answer</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Most weak answers fail in one of 5 predictable ways, and each one has a direct replacement.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Weak line</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Why it hurts</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Stronger version</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">"I want your job."</td><td class="p-3 border-b border-gray-200">Lands as a joke that misfires or a quiet threat</td><td class="p-3 border-b border-gray-200">"I want to grow toward leading a team like this one."</td></tr>
+<tr><td class="p-3 border-b border-gray-200">"I just want to learn and grow."</td><td class="p-3 border-b border-gray-200">Names no skill, so it could fit any job</td><td class="p-3 border-b border-gray-200">"I want to get deeper in experiment design, especially A/B testing at scale."</td></tr>
+<tr><td class="p-3 border-b border-gray-200">"I want to start my own company."</td><td class="p-3 border-b border-gray-200">Signals you won't stay long</td><td class="p-3 border-b border-gray-200">Name the skill you want, such as product ownership, and leave out the exit</td></tr>
+<tr><td class="p-3 border-b border-gray-200">"I haven't really thought about it."</td><td class="p-3 border-b border-gray-200">Reads as low self-awareness</td><td class="p-3 border-b border-gray-200">The 1-sentence direction from the exercise above</td></tr>
+<tr><td class="p-3 border-b border-gray-200">"I see myself as CEO."</td><td class="p-3 border-b border-gray-200">The timeline isn't realistic, and the follow-up questions are hard to win</td><td class="p-3 border-b border-gray-200">A next level you could plausibly reach in 3 to 5 years</td></tr>
+</tbody>
+</table>
+</div>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Follow-up questions interviewers ask next</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>A strong answer often earns a follow-up, and the follow-up is where rehearsed answers fall apart. Prepare 1 or 2 sentences for each of these.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Questions about how this role gets you there</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>"How does this job fit that plan" tests whether your third line was real. Name 2 specific things: a responsibility from the posting, and something you learned about the team in an earlier round or from the recruiter.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Questions about a path the company cannot offer</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>If the interviewer says the team has no management track, don't backpedal into "that's fine, it doesn't matter." Say which part of the aspiration matters most to you, usually the scope or the skill. Then ask how people at the company have grown their scope without a title change.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Questions about the longer horizon</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>When "where do you see yourself long term" comes right after the aspiration question, the interviewer is checking that your answers are consistent. Give the same direction with 1 more step added, not a new plan.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">When your aspiration and the company's direction do not match</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Sometimes preparing this answer shows you that the role doesn't lead where you want to go. A data scientist who wants to move into research will struggle to sound convincing at a company whose data team mostly builds reporting dashboards.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>You have 2 honest options. Find the skill the role and your aspiration share and lead with it. Or decide the fit is weak and spend your prep time on better-matched roles.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>FlashFire builds <a href="https://www.flashfirejobs.com/features/precision-targeting" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">precision targeting</a> for this filtering step: it scores open roles against your resume, skills and past titles before an application goes out. However you narrow the list, applying to roles where your next step actually exists makes this question easier. The honest answer and the strategic answer become the same answer.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Professional growth and career aspirations on a written form</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>"Professional growth and career aspirations" often appears in writing rather than in a live interview. You'll see it on application questions, internal transfer forms, graduate program essays and the career section of annual self-reviews. The written version follows the same 3 parts, cut to 2 to 4 sentences. It should name a measurable next step, because a manager or committee will compare it with your next review.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Over the next 2 years, I want to grow from [current role] into [next role], with a focus on [skill]. This year I plan to [concrete step, such as leading 1 cross-team project or earning a named certification]. I would value support through [mentorship, a stretch assignment or a training budget].</p>
+<p style='margin-bottom:12px; line-height:1.7;'>On a self-review, the last sentence carries the most weight. It turns your aspiration into a request your manager can approve.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Frequently asked questions</h2>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What is the best answer for what are your career aspirations?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>The best answer for "what are your career aspirations" names a specific direction, gives 1 piece of proof that you're already working toward it, and connects that direction to the job in front of you. Keep it to about 60 to 90 seconds. End on what you'll contribute to the team, not on what you want from the company.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Is it okay to say I don't know my career aspirations?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Saying you don't know your career aspirations hurts the answer, because the question is a test of self-awareness. You can say you're choosing between 2 paths, as long as you name both, explain what draws you to each, and show how this role helps you decide. That sounds deliberate, not lost.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Should I mention salary when talking about career aspirations?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Salary should stay out of a career aspirations answer. Interviewers hear a money-first aspiration as a sign you'll leave for the next higher offer. Save compensation for the salary expectations question or the offer stage, where it belongs and where you have more leverage to negotiate.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Can career aspirations be personal rather than professional?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Career aspirations in an interview should stay professional, but a personal value can sit behind them. "I want to build products for small businesses because I grew up watching my parents run one" works because the personal detail explains a professional direction. Family plans, travel goals and side projects don't belong in the answer.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How do I answer what are your career aspirations if I want to switch fields later?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>If you plan to switch fields later, answer with the skill both fields share rather than the switch itself. A financial analyst eyeing product management can talk about building business cases and working closely with engineering teams, since both help in the current role. Announcing a future exit triggers exactly the retention worry the question is meant to surface.</p>`,
+  },
+  {
+    id: 658,
+    slug: "h1b-visa-requirements-salary",
+    title: "H1B visa requirements salary and the new wage floor",
+    metaTitle: "H1B Visa Requirements Salary: What You Actually Must Earn",
+    metaDescription: "H1B visa requirements salary has no flat minimum. You must earn the higher of the actual or prevailing wage, and levels rise Feb 9, 2027. See the rules.",
+    excerpt: "The H1B visa requirements salary rule has no single dollar minimum. Your employer must pay whichever is higher: the actual wage it pays similar workers, or the Department of Labor prevailing wage for your occupation, experience level and work county. The well-known $60,000 figure applies only to exempt workers at H-1B-dependent employers.",
+    date: "Dec 30, 2026",
+    lastUpdated: "Dec 30, 2026",
+    readTime: "12 min",
+    category: "Visa & Immigration",
+    tags: ["Visa & Immigration", "H1B", "H1B Salary", "Prevailing Wage"],
+    author: {
+      name: "Rachna",
+      bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
+    },
+    image: "/images/blog/h1b-visa-requirements-salary.webp",
+    categoryColor: "bg-purple-100 text-purple-600",
+    content: `<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How the H1 visa salary requirements are calculated</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Every H-1B salary starts with the Labor Condition Application (LCA), Form ETA-9035. The employer files it with the Department of Labor before it files Form I-129 with USCIS. On the LCA, the employer promises to pay the higher of two numbers for the entire period of authorized employment.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">The actual wage</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>The actual wage is what the employer pays other employees who have substantially the same duties, experience and qualifications at the same worksite. US citizens count in that group. If you are the only person in the role, your offered salary is the actual wage.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Employers can legally pay different people in the same role different amounts. Experience, education, performance and specialized skills are acceptable reasons. Budget limits, grant funding and "the market is soft right now" are not.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">The prevailing wage</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>The prevailing wage is the local market rate for your occupation, set by the Department of Labor's Office of Foreign Labor Certification (OFLC). It is based on the Bureau of Labor Statistics Occupational Employment and Wage Statistics (OEWS) survey. Three inputs decide it: the SOC occupation code, the county you work in, and one of four wage levels.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Here is a worked example with illustrative numbers. Say the analysts on your team earn $82,000 and the Level II prevailing wage for your county is $78,000. You must be paid $82,000. Now flip it: if the team earns $74,000, you must get $78,000, even if that means you earn more than your teammates.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Minimum wage H1B new rules from the Department of Labor</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>The prevailing wage floor goes up sharply in early 2027. The Department of Labor published a final rule in the Federal Register on December 11, 2026 that raises all four levels. It <a href="https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">takes effect February 9, 2027</a>. The rule adopted the March 2026 proposal unchanged and includes no phase-in period.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The table shows how far each level moves. The new Level I sits exactly where the old Level II did.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Wage level</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Typical role profile</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>OEWS percentile before</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>OEWS percentile from Feb 9, 2027</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Level I</td><td class="p-3 border-b border-gray-200">Entry level, close supervision</td><td class="p-3 border-b border-gray-200">About 17th</td><td class="p-3 border-b border-gray-200">34th</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Level II</td><td class="p-3 border-b border-gray-200">Some experience, limited judgment</td><td class="p-3 border-b border-gray-200">About 34th</td><td class="p-3 border-b border-gray-200">52nd</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Level III</td><td class="p-3 border-b border-gray-200">Experienced, independent work</td><td class="p-3 border-b border-gray-200">About 50th</td><td class="p-3 border-b border-gray-200">70th</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Level IV</td><td class="p-3 border-b border-gray-200">Fully competent, leads or supervises</td><td class="p-3 border-b border-gray-200">About 67th</td><td class="p-3 border-b border-gray-200">88th</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>In practice, an entry-level H-1B worker must earn more than about a third of US workers in the same occupation and county. Before the rule, the bar was about a sixth.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Who the new levels apply to</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Under the Department of Labor rule, the new methodology covers LCAs filed on or after February 9, 2027 that rely on OEWS data. It also covers prevailing wage requests (Form ETA-9141) submitted to the National Prevailing Wage Center on or after that date. LCAs and prevailing wage determinations approved before the effective date are not reopened or revoked.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The rule matters most at three points:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>New H-1B petitions filed after February 9, 2027</li>
+<li>Extensions and transfers, which need a new LCA at that day's wage</li>
+<li>Green card PERM filings, which use the same four-tier structure</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>An H-1B transfer filed in March 2027 for a worker paid at the old Level II may need a raise, because the new LCA has to meet the new tables.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">The proclamation payment is not a wage rule</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>The $100,000 payment created by a September 2025 presidential proclamation is a fee on certain new petitions. It is not part of your salary, and it does not count toward the required wage. Forbes reported in October 2026 that a federal judge <a href="https://www.forbes.com/sites/stuartanderson/2026/10/01/judge-strikes-down-latest-version-of-100000-h-1b-immigration-fee/" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">struck down the fee</a>, including the September 2026 proclamation that renewed it. That followed a June 2026 ruling against it. Litigation is still going, so check the current USCIS H-1B page before filing.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Minimum salary to apply for H1B in the weighted lottery</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Your salary now changes your lottery odds as well as your petition. Under a DHS final rule effective February 27, 2026, cap registrations are weighted by the highest OEWS wage level the offered salary equals or exceeds. Level IV gets 4 entries, Level III gets 3, Level II gets 2 and Level I gets 1.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>DHS projected in the final rule that a Level I registration has a <a href="https://www.govinfo.gov/content/pkg/FR-2025-12-29/html/2025-23853.htm" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">15.29% chance of selection</a>. The projection for Level II is 30.58%, Level III is over 45% and Level IV is over 61%. Under the old random lottery, every beneficiary had a chance just under 30%. FY 2027, run in March 2026, was the first lottery under this system. The cap stayed at 85,000, including 20,000 spots for US master's graduates.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Three registration rules decide which level you land in:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Your actual offered salary counts, not only the position's stated level</li>
+<li>If the offer is a range, the bottom of the range sets the level</li>
+<li>An offer that meets an alternate prevailing wage survey but falls below OEWS Level I registers as Level I</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>The FY 2028 registration window is expected in March 2027, a few weeks after the Department of Labor's higher levels take effect. An offer that measured Level III against 2026 tables can measure Level II against the new ones. That cuts its entries from 3 to 2 unless the salary moves.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>USCIS also checks consistency. The FY 2027 Form I-129 asks which wage level the registration claimed. That lets adjudicators compare it to the job's education and experience requirements.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">The minimum salary of an H1B visa at dependent employers</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>The $60,000 number comes from the American Competitiveness and Workforce Improvement Act (ACWIA). It is not a floor for everyone. It applies only to employers that are H-1B-dependent or that have been found to be willful violators.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>An employer is H-1B-dependent if it falls into one of these groups:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>25 or fewer full-time employees, and more than 7 are on H-1B</li>
+<li>26 to 50 full-time employees, and more than 12 are on H-1B</li>
+<li>51 or more full-time employees, and at least 15% are on H-1B</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>These employers must make extra attestations about recruiting US workers and not displacing them. A worker is "exempt" from those extra attestations if they earn at least $60,000 a year or hold a related master's degree. Under <a href="https://www.ecfr.gov/current/title-20/chapter-V/part-655/subpart-H/section-655.737" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">20 CFR 655.737</a>, the worker must actually receive $60,000 in the calendar year. Health, life insurance and pension contributions don't count, and part-time pay is not scaled up to a full-time equivalent.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The exempt test sits on top of the prevailing wage, not in place of it. A software developer at an IT consultancy may need $60,000 for the exemption and $95,000 to meet the prevailing wage. The $95,000 is what applies. The $60,000 threshold has not been indexed for inflation since 1998, so it rarely binds in tech roles.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">H1B visa non profit salary requirements</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Universities, their affiliated nonprofits, and nonprofit or government research organizations follow the same higher-of rule, measured against a different comparison group. Section 212(p) of the Immigration and Nationality Act requires their prevailing wage to reflect only wages at similar institutions in the area. That usually produces a lower number than the all-industry OEWS figure. OFLC publishes it as separate ACWIA wage data.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The December 2026 rule keeps that separate wage pool. ACWIA institutions get no exemption from the higher percentiles, though, so a postdoc at a research university faces a Level I set at the 34th percentile of academic wages from February 9, 2027.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The table compares how the salary rules apply across the four employer situations readers most often ask about.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Employer situation</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Wage comparison group</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Lottery required</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Extra $60,000 test</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Standard private employer</td><td class="p-3 border-b border-gray-200">All OEWS employers in the county</td><td class="p-3 border-b border-gray-200">Yes</td><td class="p-3 border-b border-gray-200">No</td></tr>
+<tr><td class="p-3 border-b border-gray-200">H-1B-dependent employer</td><td class="p-3 border-b border-gray-200">All OEWS employers in the county</td><td class="p-3 border-b border-gray-200">Yes</td><td class="p-3 border-b border-gray-200">Yes, for exempt workers</td></tr>
+<tr><td class="p-3 border-b border-gray-200">University or affiliated nonprofit</td><td class="p-3 border-b border-gray-200">Higher education and research institutions only</td><td class="p-3 border-b border-gray-200">No, cap-exempt</td><td class="p-3 border-b border-gray-200">No, unless dependent</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Nonprofit or government research organization</td><td class="p-3 border-b border-gray-200">Higher education and research institutions only</td><td class="p-3 border-b border-gray-200">No, cap-exempt</td><td class="p-3 border-b border-gray-200">No, unless dependent</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>Cap-exempt employers can file any month of the year without registering. Nonprofits also pay the reduced $460 Form I-129 base fee and are exempt from the ACWIA training fee. For an F-1 student whose OPT is running out after a missed lottery, a university or research hospital job is often the fastest legal way into H-1B status.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">What counts toward the H1B minimum wage requirement</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Only cash wages count. Under 20 CFR 655.731, a payment counts only if it appears on payroll as earnings, is paid when due and is reported to the IRS with taxes withheld.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Payment type</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Counts toward required wage</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Condition</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Base salary or hourly pay</td><td class="p-3 border-b border-gray-200">Yes</td><td class="p-3 border-b border-gray-200">Paid at least monthly</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Guaranteed bonus</td><td class="p-3 border-b border-gray-200">Yes</td><td class="p-3 border-b border-gray-200">Not contingent on profits or performance</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Discretionary or profit-based bonus</td><td class="p-3 border-b border-gray-200">No</td><td class="p-3 border-b border-gray-200">Unless the employer pays it regardless of the trigger</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Health insurance and 401(k) match</td><td class="p-3 border-b border-gray-200">No</td><td class="p-3 border-b border-gray-200">Must be offered on the same terms as US workers</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Stock options or RSUs</td><td class="p-3 border-b border-gray-200">Rarely</td><td class="p-3 border-b border-gray-200">Only if paid as taxable cash wages when due</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>Three rules catch workers off guard:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Benching is illegal.</strong> If the employer keeps you idle because it has no project for you, it still owes your full salary.</li>
+<li><strong>Pay starts on a deadline.</strong> Wages are due 30 days after you enter the US on the petition, or 60 days after you become eligible to work if you are already in the US, even if your first day keeps slipping.</li>
+<li><strong>Fees cannot come out of your paycheck.</strong> The employer cannot recover the ACWIA fee or the costs of the LCA or petition through deductions.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>Part-time H-1B roles are allowed. The prevailing wage must be stated as an hourly rate, and you must be paid for at least the hours listed on the petition.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How to check the prevailing wage for your role</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>You can look up your own floor in about ten minutes using the Department of Labor's FLAG wage search.</p>
+<ol style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Find the SOC code your employer will use. Ask the immigration team or HR, since "Data Scientist" (15-2051) and "Software Developer" (15-1252) have very different wages.</li>
+<li>Find the county of your worksite. For remote work, that is usually the county of your home address.</li>
+<li>Open the FLAG wage search, choose the OEWS "All Industries" data set, and enter the SOC code and county. Choose the ACWIA data set instead if the employer is a university or research nonprofit.</li>
+<li>Read the four levels and find the highest one your offered base salary meets.</li>
+<li>For any LCA filed on or after February 9, 2027, expect the levels to be higher than the current tables. Leave room in your number.</li>
+</ol>
+<p style='margin-bottom:12px; line-height:1.7;'>OFLC refreshes the OEWS tables every July 1, so an extension filed in August can face a higher floor than your original petition did.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Using the H1B wage level in your job search and offer</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Your wage level is a negotiating fact, not a technicality. For anyone on OPT or STEM OPT heading into the March 2027 lottery, moving from Level I to Level II roughly doubles the projected odds of selection. Often that takes a raise of a few thousand dollars.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Ask the recruiter two direct questions before you accept an offer: which SOC code the role maps to, and which wage level the offer reaches in your county. A hiring manager who can't answer will usually find out from the immigration attorney within a day. If the offer sits just below a level boundary, a <a href="https://www.flashfirejobs.com/offer-and-salary" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">salary negotiation advisor</a> can help you build a counter around total compensation that keeps the base salary above the line.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Your target list matters too. New grads on F-1 status lose months applying to employers that never sponsor. FlashFire's <a href="https://www.flashfirejobs.com/features/precision-targeting" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">precision targeting</a> feature applies only to companies that sponsor or consider visa holders, which narrows the list before you spend time on applications. Add a few cap-exempt employers, such as university labs, academic medical centers and nonprofit research institutes, as a backup that does not depend on the lottery.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Nothing here is legal advice. The required wage for your case depends on the exact job duties, worksite and employer type, so confirm the figures with your employer's immigration counsel before signing.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Frequently asked questions</h2>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Can my employer pay me less than the prevailing wage if I agree to it?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>No. Your employer cannot pay below the prevailing wage even if you agree in writing, because the obligation belongs to the employer under its signed LCA. A side agreement to accept less, or a "repayment" taken out of your salary, counts as an unauthorized deduction. The employer can be ordered to pay back wages and penalties, and can be barred from sponsoring.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What should I do if my H1B employer stops paying my salary?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>If your H-1B employer stops paying the required wage, you can file a complaint with the Department of Labor's Wage and Hour Division on Form WH-4 within 12 months of the violation. Keep pay stubs, your LCA and your offer letter. Talk to an immigration attorney as well, since a job loss starts a separate status clock.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Do the H1B visa requirements salary rules change for the master's cap?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>The H1B visa requirements salary rules are the same for the master's cap and the regular cap. The 20,000 master's spots set aside by law are about your degree, not your pay. You still need the higher of the actual or prevailing wage, and weighted selection still gives more entries to higher wage levels in both rounds.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Does my H1B salary have to go up when I get an extension?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Your H-1B salary has to meet the prevailing wage in effect when the new LCA for your extension is filed, not the one from your original petition. If OFLC's July tables or the February 2027 rule raised your level, the employer must raise your pay to match. Extensions filed after February 9, 2027 will face the higher percentiles.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Which prevailing wage applies if I work remotely on an H1B?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>The prevailing wage for a remote H-1B worker is generally set by the county where you actually work, which is usually your home. Moving from Austin to San Jose can raise your required salary overnight. Your employer may need a new LCA, and sometimes an amended petition, before you move. Tell the employer before you sign a lease, not after.</p>`,
+  },
+  {
+    id: 657,
+    slug: "how-can-i-apply-for-opt",
+    title: "How can I apply for OPT as an F-1 student",
+    metaTitle: "How Can I Apply for OPT Without Losing Your Start Date",
+    metaDescription: "How can I apply for OPT? Get your DSO recommendation, then file Form I-765 online for $470 within 30 days. See the full timeline and costs.",
+    excerpt: "The short answer to how can I apply for OPT: ask your DSO to recommend you for OPT in SEVIS. Then file Form I-765 with USCIS under category (c)(3)(B) within 30 days of that recommendation. Filing online costs $470. File as close to 90 days before your program end date as you can, because standard processing ran about 100 days in late 2026.",
+    date: "Dec 30, 2026",
+    lastUpdated: "Dec 30, 2026",
+    readTime: "13 min",
+    category: "Visa & Immigration",
+    tags: ["Visa & Immigration", "OPT", "F-1 Visa", "Work Authorization"],
+    author: {
+      name: "Rachna",
+      bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
+    },
+    image: "/images/blog/how-can-i-apply-for-opt.webp",
+    categoryColor: "bg-purple-100 text-purple-600",
+    content: `<p style='margin-bottom:12px; line-height:1.7;'>At standard speed, expect 3 to 4 months from your first request to your school until the EAD card is in your hands.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Stage</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Who acts</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Typical timing</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">OPT request to your international office</td><td class="p-3 border-b border-gray-200">You, plus an academic advisor sign-off at some schools</td><td class="p-3 border-b border-gray-200">Up to 90 days before your program end date</td></tr>
+<tr><td class="p-3 border-b border-gray-200">OPT recommendation and new I-20</td><td class="p-3 border-b border-gray-200">Your DSO, in SEVIS</td><td class="p-3 border-b border-gray-200">Up to 15 business days, depending on the school</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Form I-765 filed</td><td class="p-3 border-b border-gray-200">You, online or by mail</td><td class="p-3 border-b border-gray-200">Within 30 days of the DSO recommendation</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Receipt notice, Form I-797C</td><td class="p-3 border-b border-gray-200">USCIS</td><td class="p-3 border-b border-gray-200">1 to 2 days online, about 2 weeks by mail</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Decision</td><td class="p-3 border-b border-gray-200">USCIS</td><td class="p-3 border-b border-gray-200">About 100 days standard, 30 business days with premium processing</td></tr>
+<tr><td class="p-3 border-b border-gray-200">EAD card printed and mailed</td><td class="p-3 border-b border-gray-200">USCIS and USPS</td><td class="p-3 border-b border-gray-200">1 to 2 weeks after approval</td></tr>
+</tbody>
+</table>
+</div>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Who qualifies for post-completion OPT</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Post-completion OPT gives F-1 students up to 12 months of work authorization for each degree level, in a job directly related to their major. You qualify when all of these are true:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>You have been in lawful F-1 status for at least 1 full academic year.</li>
+<li>You are in valid F-1 status on the day you file.</li>
+<li>You have not already used 12 months of OPT at this degree level.</li>
+<li>You have not used 12 months or more of full-time CPT. Part-time CPT does not count against OPT.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>Earlier OPT counts too. Pre-completion OPT comes off your 12 months, and part-time pre-completion OPT is counted at half rate. Going from a bachelor's to a master's starts a fresh 12 months. A second master's does not.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>STEM OPT is a different filing. The 24-month STEM extension is filed later under category (c)(3)(C), and only after you hold this first 12-month EAD.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How to apply for OPT after graduation without missing the window</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>You have a 150-day filing window. USCIS must receive your Form I-765 no earlier than 90 days before your program end date and no later than 60 days after it. A second deadline applies on top: USCIS must receive the I-765 within 30 days of the date your DSO entered the OPT recommendation in SEVIS. Whichever deadline comes first is the one that counts.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Take a May 15, 2027 program end date. The earliest you can file is February 14, 2027. The last day is July 14, 2027. If your DSO enters the recommendation on June 30, though, your real deadline moves up to July 30 at the latest, and July 14 still controls. Have your DSO confirm your exact dates. Your case can have details a general timeline misses, and this is not legal advice.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Filing before your program end date</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Filing early is the strongest move. With approval before graduation, your EAD can start the day after your program ends, and you lose no days of the 12 months.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Filing after your program end date</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Once your program ends, you have a 60-day grace period. You can still file during it, but you cannot work. If the 60th day passes with no I-765 received, your F-1 status ends and you lose OPT for that degree.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Choosing your requested start date</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Your requested start date must fall between the day after your program end date and 60 days after it. Pick this date carefully, because two rules work against a late choice:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>If USCIS approves after your requested start date, the EAD starts on the approval date instead.</li>
+<li>The EAD end date cannot be more than 14 months after your program end date, so a late approval permanently cuts days off your 12 months.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>If you have no offer yet, a start date toward the end of the 60-day range holds off your 90-day unemployment clock. If you already have an offer, use the employer's start date and file early enough for the card to arrive before it.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">The OPT application in four actions</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Applying takes four actions. The first happens with your school. The other three happen on USCIS's site or by mail.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Request the OPT recommendation from your school</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Every school runs this through its own portal, such as iStart, Sunapsis or GlobalHome, often with an academic advisor form attached. You give your requested start date and confirm your program end date. The DSO then enters the recommendation in SEVIS and issues a new I-20. Its employment section shows the OPT dates you requested.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Sign and date the new I-20 before you scan it. USCIS rejects or questions unsigned I-20s, and the 30-day clock starts on the recommendation date, not the day you open the email.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How to file OPT online through a USCIS account</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Online filing is open to categories (c)(3)(A), (c)(3)(B) and (c)(3)(C), and it is the better route for almost everyone:</p>
+<ol style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Create a free USCIS online account, or sign in to the one you already have.</li>
+<li>Start Form I-765 and choose eligibility category (c)(3)(B) for post-completion OPT.</li>
+<li>Enter your SEVIS ID exactly as it appears on the I-20, along with your school and degree details.</li>
+<li>Ask for a Social Security card in the same application if you do not have one. The Social Security Administration then issues it after approval, so you skip a separate SSA visit.</li>
+<li>Upload the evidence, review the full draft, and pay by credit card, debit card or US bank account.</li>
+</ol>
+<p style='margin-bottom:12px; line-height:1.7;'>USCIS timestamps online filings in Coordinated Universal Time (UTC). If you file in the evening, Eastern Time, on your deadline day, USCIS's date may already be the next day. File at least one day before any deadline.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">File by mail only if you must</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A paper filing costs $520 and needs the exact form edition USCIS accepts on the day it arrives. In August 2026 USCIS announced a new 09/15/26 edition tied to the duration of status rule. After a federal court vacated that rule, as NAFSA's <a href="https://www.nafsa.org/legal-defense-DS" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">litigation tracker</a> records, university international offices reported in December 2026 that USCIS was back to accepting only the 08/21/25 edition. Check the edition date on USCIS's Form I-765 page the day you mail. Online filing always uses the current version, so this problem goes away.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Sign in ink, pay with Form G-1450 (card) or G-1650 (bank account), and send it with a courier that gives you a tracking number.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Upload the evidence</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Most requests for evidence on OPT applications come down to a missing or outdated version of one of these documents.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Document</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What USCIS checks</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Common mistake</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">New OPT I-20</td><td class="p-3 border-b border-gray-200">DSO recommendation dated within 30 days of filing, with your signature</td><td class="p-3 border-b border-gray-200">Uploading the pre-OPT I-20, or leaving it unsigned</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Form I-94</td><td class="p-3 border-b border-gray-200">Your most recent F-1 admission record</td><td class="p-3 border-b border-gray-200">Uploading a printout from an earlier entry</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Passport and F-1 visa</td><td class="p-3 border-b border-gray-200">Identity and how you were admitted</td><td class="p-3 border-b border-gray-200">Leaving out the visa page even though it has expired</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Earlier EADs and CPT pages</td><td class="p-3 border-b border-gray-200">How much OPT and CPT you have already used</td><td class="p-3 border-b border-gray-200">Leaving out CPT authorizations from previous I-20s</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Passport-style photo</td><td class="p-3 border-b border-gray-200">2 by 2 inches, white background, taken recently</td><td class="p-3 border-b border-gray-200">Glasses, shadows, or a cropped selfie</td></tr>
+</tbody>
+</table>
+</div>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Cost of OPT application</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>An OPT application costs $470 when you file Form I-765 online and $520 by mail, according to the <a href="https://www.uscis.gov/g-1055" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">USCIS fee schedule</a>. Premium processing, filed on Form I-907, is optional and costs another $1,780 for requests filed on or after March 1, 2026, up from $1,685.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The fee is the same at every university. School charges are not.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Item</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Cost</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Who pays</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Status</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Form I-765, filed online</td><td class="p-3 border-b border-gray-200">$470</td><td class="p-3 border-b border-gray-200">Student</td><td class="p-3 border-b border-gray-200">Required, online route</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Form I-765, filed by mail</td><td class="p-3 border-b border-gray-200">$520</td><td class="p-3 border-b border-gray-200">Student</td><td class="p-3 border-b border-gray-200">Required, paper route</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Form I-907 premium processing</td><td class="p-3 border-b border-gray-200">$1,780</td><td class="p-3 border-b border-gray-200">Student</td><td class="p-3 border-b border-gray-200">Optional</td></tr>
+<tr><td class="p-3 border-b border-gray-200">School OPT processing fee</td><td class="p-3 border-b border-gray-200">Varies by school</td><td class="p-3 border-b border-gray-200">Student</td><td class="p-3 border-b border-gray-200">Charged by some schools</td></tr>
+<tr><td class="p-3 border-b border-gray-200">DHS proposed OPT fee</td><td class="p-3 border-b border-gray-200">$70,000 first recommendation</td><td class="p-3 border-b border-gray-200">School</td><td class="p-3 border-b border-gray-200">Proposed, not in effect</td></tr>
+</tbody>
+</table>
+</div>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How much does it cost to apply for OPT with premium processing</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Filing online with premium processing comes to $2,250 in government fees. By mail, the same pair costs $2,300. You can also add premium processing after filing online, through the same USCIS account, so there is no need to decide on the first day.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">The proposed OPT fee on schools</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>DHS published a proposed rule on October 8, 2026 that would charge SEVP-certified schools <a href="https://www.federalregister.gov/documents/2026/10/08/2026-20660/optional-practical-training-fees" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">$70,000 per student</a> the first time they recommend that student for OPT. Each later recommendation, including a STEM extension, would cost the school $30,000. The comment period closed November 9, 2026.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The rule is not in effect. As proposed, it would not reach OPT recommended before its effective date. DHS acknowledged that schools might pass the cost on to students, which gives anyone eligible now one more reason to file early in their window.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How long the OPT process takes</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Filling out Form I-765 online takes one sitting once your new I-20 is in hand. The wait afterward is what takes months. Northeastern University's international office reported in December 2026 that USCIS was advertising <a href="https://international.northeastern.edu/ogs/employment/off-campus-employment/applying-for-post-completion-opt-f-1/" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">about 100 days</a> for standard OPT processing. USCIS's own processing times page, under Form I-765 and category (c)(3), shows the current figure.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Some things add weeks:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Biometrics appointment:</strong> USCIS can schedule you at an Application Support Center to take your photo in person. Some OPT applicants received these notices in 2026.</li>
+<li><strong>Request for evidence:</strong> the processing clock stops until USCIS receives your response.</li>
+<li><strong>Extra vetting:</strong> USCIS reviews applicants' social media when it decides I-765s. It has also put applications from nationals of certain countries on hold for added review. Ask your DSO whether that applies to your citizenship.</li>
+</ul>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">When premium processing pays off</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>With premium processing, USCIS has to act within 30 business days, roughly 6 calendar weeks. The clock starts when USCIS receives Form I-907, and it does not include printing and mailing the card. Paying for it makes sense when:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>You filed after your program end date and every week of delay cuts into your 12 months.</li>
+<li>You have an offer with a fixed start date that standard processing would miss.</li>
+<li>You are near the end of the 30-day window and a late approval would push your start date back.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>It rarely makes sense if you filed 90 days before graduation and have no offer yet. Standard processing will probably finish around the time you need it anyway.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Where OPT applications stall</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>These are the problems that send a case back or delay it, most common first:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Picking category (c)(3)(A), pre-completion, when you meant (c)(3)(B), post-completion.</li>
+<li>Missing the 30-day rule because the DSO recommendation came earlier than you thought.</li>
+<li>Filing with an unsigned I-20, or with the old one from before your recommendation.</li>
+<li>Choosing a requested start date that will already have passed by the time USCIS decides.</li>
+<li>Giving a mailing address you will leave within 4 months, so the card goes to an empty apartment.</li>
+<li>Mailing an outdated form edition or the wrong fee amount, both of which cause an automatic rejection.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>If you move while the case is pending, update your address with USCIS within 10 days. Also tell your DSO, who has a separate address record in SEVIS.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Rules while your OPT application is pending</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>You cannot work on post-completion OPT until you have the EAD card in hand and its start date has arrived. A receipt notice does not authorize work for a first OPT application. On your first day, the employer completes Form I-9 with the card itself.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>On-campus work ends with your program. Your F-1 status continues while the I-765 is pending, as long as you filed inside the window. Track the case with the receipt number on Form I-797C. Online filings get a receipt number that starts with IOE.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">The 90-day unemployment clock</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>The unemployment clock starts on your EAD start date. It does not start when you are approved or when you find your first job. Post-completion OPT allows 90 days of unemployment in total. A STEM extension adds 60 more, for 150 overall. Weekends and holidays count as calendar days.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>To stop the clock, a job has to be directly related to your major and run at least 20 hours a week. Unpaid roles can qualify if they meet both conditions. Report each employer in the SEVP Portal within 10 days of starting. Going past 90 days is a status violation, so line up interviews before your start date. Looking at <a href="https://www.flashfirejobs.com/recent-job-openings" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">recent job openings</a> at companies hiring now helps you build that list early.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Using the waiting months on your search</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Employers can make you an offer before your EAD arrives. Most recruiters only need your expected start date and confirmation that you have filed. Start applying 2 to 3 months before your requested start date, so offers come in while the card is still being processed.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Focus on employers that already hire OPT workers and sponsor H-1B visas, because a 12-month EAD only buys time if your next status is realistic. FlashFire's <a href="https://www.flashfirejobs.com/features/precision-targeting" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">precision targeting</a> feature sends applications only to companies that sponsor or consider visa holders. That narrows your list before the 90-day clock starts.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Frequently asked questions</h2>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Do I need a job offer to apply for OPT?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>You do not need a job offer to apply for post-completion OPT. USCIS approves the I-765 based on your F-1 eligibility and your DSO's recommendation, not on employment. The offer matters later. Once your EAD start date arrives, you have 90 days of unemployment to find qualifying work in your field, at 20 hours a week or more.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Can I apply for OPT on my own, without my school's international office?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>You cannot apply for OPT without your school. USCIS requires a DSO's OPT recommendation in SEVIS and a new I-20 showing it before it will accept Form I-765 under category (c)(3)(B). Filing without that recommendation gets the application denied. Start with your international office's portal, then file with USCIS within 30 days of the recommendation date.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What happens if I miss the 60-day OPT deadline after graduation?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Missing the 60-day deadline after graduation means you lose post-completion OPT for that degree level. Your 60-day grace period also ends that day, and with it your F-1 status, unless you have transferred to a new program or changed status. Starting a new degree at a higher level would make you eligible for OPT again later.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Can I travel outside the US while my OPT application is pending?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Travel while your OPT is pending is possible but risky, especially after your program end date. A biometrics notice or request for evidence can arrive while you are abroad, and USCIS mails the EAD only to a US address. Talk to your DSO before booking, and bring your receipt notice and an I-20 endorsed for travel recently.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What happens if my OPT application is denied?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A denied OPT application cannot be appealed. You can file a motion to reopen or reconsider on Form I-290B, or file a new I-765 if you are still inside your filing window with a valid recommendation. Read the denial notice for the exact reason first, then go over it with your DSO, because the right fix depends on what USCIS cited.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How can I apply for OPT if I am still in school?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Students still in school apply for pre-completion OPT under category (c)(3)(A), with the same DSO recommendation and Form I-765 process. You can file up to 90 days before you complete 1 full academic year. Work is limited to 20 hours a week during the academic session, and every day you use comes off your later 12 months.</p>`,
+  },
+  {
     id: 656,
     slug: "what-are-you-looking-for-in-your-next-job",
     title: "How to answer what are you looking for in your next job",
