@@ -5,6 +5,7 @@ import Image from "next/image";
 import { FaLinkedinIn } from "react-icons/fa";
 import styles from "./AuthorProfile.module.css";
 import BlogCard from "./blogCard";
+import { AUTHOR_LINKEDIN_URLS, FLASHFIRE_LINKEDIN_URL } from "./authorLinks";
 
 type Author = {
   name: string;
@@ -12,19 +13,6 @@ type Author = {
   image?: string;
   linkedin?: string;
 };
-
-/**
- * Personal LinkedIn profile per author name (or set `author.linkedin` in
- * blogsData). Authors without one link to the Flashfire company page.
- */
-const AUTHOR_LINKEDIN_URLS: Record<string, string> = {
-  "Debashri Mandal": "https://www.linkedin.com/in/debashri-mandal-41ba82250/",
-  "Debashri": "https://www.linkedin.com/in/debashri-mandal-41ba82250/",
-  "Riya": "https://www.linkedin.com/in/riya-singh-chauhan-183b74279/",
-  "Riya Sharma": "https://www.linkedin.com/in/riya-singh-chauhan-183b74279/",
-  "Riya Menon": "https://www.linkedin.com/in/riya-singh-chauhan-183b74279/",
-};
-const FLASHFIRE_LINKEDIN_URL = "https://www.linkedin.com/company/flashfire-pvt-ltd/";
 
 const DEFAULT_AUTHOR_IMAGES: Record<string, string> = {
   "Debashri Mandal": "https://pub-4518f8276e4445ffb4ae9629e58c26af.r2.dev/1778226526974.png",
