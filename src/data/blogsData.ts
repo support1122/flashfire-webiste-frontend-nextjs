@@ -40,7 +40,7 @@ export const blogPosts: BlogPost[] = (([] as any[]).concat([
     category: "Interview Tips",
     tags: ["Interview Tips", "Behavioral Interview", "Interview Questions", "Career Goals"],
     author: {
-      name: "Rachna",
+      name: "Pragya Pal",
       bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
     },
     image: "/images/blog/what-are-your-career-aspirations.webp",
@@ -167,7 +167,7 @@ export const blogPosts: BlogPost[] = (([] as any[]).concat([
     category: "Visa & Immigration",
     tags: ["Visa & Immigration", "H1B", "H1B Salary", "Prevailing Wage"],
     author: {
-      name: "Rachna",
+      name: "Pragya Pal",
       bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
     },
     image: "/images/blog/h1b-visa-requirements-salary.webp",
@@ -310,7 +310,7 @@ export const blogPosts: BlogPost[] = (([] as any[]).concat([
     category: "Visa & Immigration",
     tags: ["Visa & Immigration", "OPT", "F-1 Visa", "Work Authorization"],
     author: {
-      name: "Rachna",
+      name: "Pragya Pal",
       bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
     },
     image: "/images/blog/how-can-i-apply-for-opt.webp",
@@ -474,7 +474,7 @@ export const blogPosts: BlogPost[] = (([] as any[]).concat([
     category: "Interview Tips",
     tags: ["Interview Tips", "Behavioral Interview", "Interview Questions", "Career Goals"],
     author: {
-      name: "Rachna",
+      name: "Pragya Pal",
       bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
     },
     image: "/images/blog/what-are-you-looking-for-in-your-next-job.webp",
@@ -597,7 +597,7 @@ export const blogPosts: BlogPost[] = (([] as any[]).concat([
     category: "Visa & Immigration",
     tags: ["Visa & Immigration", "H1B", "H1B Sponsors", "Visa Sponsorship"],
     author: {
-      name: "Rachna",
+      name: "Pragya Pal",
       bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
     },
     image: "/images/blog/top-companies-sponsoring-h1b.webp",
@@ -754,7 +754,7 @@ export const blogPosts: BlogPost[] = (([] as any[]).concat([
     category: "Visa & Immigration",
     tags: ["Visa & Immigration", "I-765", "EAD", "OPT"],
     author: {
-      name: "Rachna",
+      name: "Pragya Pal",
       bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
     },
     image: "/images/blog/i-765-processing-time.webp",
@@ -889,7 +889,7 @@ export const blogPosts: BlogPost[] = (([] as any[]).concat([
     category: "Career Advice",
     tags: ["Career Advice", "Job Offer", "Conditional Offer", "Onboarding"],
     author: {
-      name: "Rachna",
+      name: "Pragya Pal",
       bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
     },
     image: "/images/blog/conditional-offer-of-employment.webp",
@@ -1022,7 +1022,7 @@ export const blogPosts: BlogPost[] = (([] as any[]).concat([
     category: "Visa & Immigration",
     tags: ["Visa & Immigration", "STEM OPT", "OPT", "F-1 Visa"],
     author: {
-      name: "Rachna",
+      name: "Pragya Pal",
       bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
     },
     image: "/images/blog/stem-opt-processing-time.webp",
@@ -1157,7 +1157,7 @@ export const blogPosts: BlogPost[] = (([] as any[]).concat([
     category: "Visa & Immigration",
     tags: ["Visa & Immigration", "L1 Visa", "Green Card", "EB-1C"],
     author: {
-      name: "Rachna",
+      name: "Pragya Pal",
       bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
     },
     image: "/images/blog/l1-a-visa-to-green-card.webp",
@@ -1303,7 +1303,7 @@ export const blogPosts: BlogPost[] = (([] as any[]).concat([
     category: "Interview Tips",
     tags: ["Interview Tips", "Behavioral Interview", "Interview Questions", "Stress Management"],
     author: {
-      name: "Rachna",
+      name: "Pragya Pal",
       bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
     },
     image: "/images/blog/how-do-you-handle-pressure-at-work.webp",
