@@ -28,6 +28,415 @@ export type BlogPost = {
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const blogPosts: BlogPost[] = (([] as any[]).concat([
   {
+    id: 662,
+    slug: "stem-opt-employer-requirements",
+    title: "STEM OPT employer requirements every offer has to meet",
+    metaTitle: "STEM OPT Employer Requirements: The Practical Checklist",
+    metaDescription: "STEM OPT employer requirements explained: E-Verify, Form I-983, pay rules, 5-business-day reporting and site visits. See the full employer checklist.",
+    excerpt: "STEM OPT employer requirements come down to 7 obligations. The employer needs E-Verify enrollment in good standing and an EIN. The job must be paid, run at least 20 hours a week, and pay what similarly situated U.S. workers earn. The employer must sign a Form I-983 training plan, be your real employer with the resources to train you, and keep reporting to your DSO for all 24 months.",
+    date: "Dec 31, 2026",
+    lastUpdated: "Dec 31, 2026",
+    readTime: "12 min",
+    category: "Visa & Immigration",
+    tags: ["Visa & Immigration", "STEM OPT", "I-983", "Work Authorization"],
+    author: {
+      name: "Pragya Pal",
+      bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
+    },
+    image: "/images/blog/stem-opt-employer-requirements.webp",
+    categoryColor: "bg-purple-100 text-purple-600",
+    content: `<p style='margin-bottom:12px; line-height:1.7;'>The table below lays out the employer's role at each stage. Most of the deadlines come after you start the job, not before.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Stage</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What the employer does</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Deadline</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Before the offer</td><td class="p-3 border-b border-gray-200">Confirms E-Verify enrollment and an EIN</td><td class="p-3 border-b border-gray-200">Before you file Form I-765</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Training plan</td><td class="p-3 border-b border-gray-200">Completes and signs Form I-983 with you</td><td class="p-3 border-b border-gray-200">Before your DSO recommends the extension</td></tr>
+<tr><td class="p-3 border-b border-gray-200">First 12 months</td><td class="p-3 border-b border-gray-200">Signs your 12-month self-evaluation</td><td class="p-3 border-b border-gray-200">You submit it within 10 days of the period ending</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Any material change</td><td class="p-3 border-b border-gray-200">Signs a new Form I-983</td><td class="p-3 border-b border-gray-200">At the earliest opportunity</td></tr>
+<tr><td class="p-3 border-b border-gray-200">You leave or are let go</td><td class="p-3 border-b border-gray-200">Notifies your DSO</td><td class="p-3 border-b border-gray-200">Within 5 business days</td></tr>
+<tr><td class="p-3 border-b border-gray-200">End of the extension</td><td class="p-3 border-b border-gray-200">Signs your final evaluation</td><td class="p-3 border-b border-gray-200">You submit it within 10 days of the end date</td></tr>
+</tbody>
+</table>
+</div>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Eligibility checks the employer must pass first</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>A STEM OPT employer is any company that offers paid training directly related to your STEM degree and meets the federal rules at 8 CFR 214.2(f)(10)(ii)(C). Your school's DSO and USCIS both check these before your extension moves forward.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">E-Verify enrollment in good standing</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>E-Verify is the USCIS system that checks a new hire's Form I-9 details against Social Security and DHS records. Your employer must be enrolled and stay in good standing for the whole extension. Being enrolled at the start is not enough.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The E-Verify company ID number goes on your Form I-765. An enrollment that is still pending when you file does not count. If HR says "we're signing up," get the company ID before you pay the USCIS fee, not after.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">An EIN and an entity that matches</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>The employer needs an IRS Employer Identification Number. The E-Verify number and the EIN are 2 different identifiers, and students mix them up on Form I-983 all the time.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The company that signs the I-983 must also be the company that employs and trains you. A parent company cannot sign for a subsidiary that runs payroll under a different EIN.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Real training capacity</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>On Form I-983, the employer attests that it has enough resources and trained staff to deliver your training plan. A 3-person startup can meet this. A company with no one in your field to supervise you cannot, whatever its size.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">STEM OPT salary requirements and the commensurate pay rule</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>STEM OPT salary requirements set no dollar minimum. They set a comparison test. Your duties, hours and pay must be commensurate with those of the employer's similarly situated U.S. workers, meaning people in the same role with similar experience at the same company.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">When the company has no comparable U.S. workers</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Some employers do not employ, and have not recently employed, more than 2 similarly situated U.S. workers. That happens often at startups and small labs. In that case the comparison moves outward to similarly situated U.S. workers in the area of employment.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>A practical benchmark for that comparison is local market pay for your title, such as the occupation-level data in the Department of Labor's OEWS wage survey. STEM OPT does not require a prevailing wage determination the way H-1B does. Still, an offer far below what local employers pay for the same title is hard to defend if DHS asks.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Hours, unpaid roles and pay cuts</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>STEM OPT work has to be paid. Volunteer roles and unpaid internships qualify for post-completion OPT, but they never qualify for the STEM extension.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The 20-hours-a-week floor applies to each employer. DHS treats 2 changes as material: a significant drop in weekly hours, and a pay cut that is not tied to fewer hours. Either one requires a new Form I-983. If your employer cuts your salary 15% and leaves your schedule the same, that is a reportable change, not an internal HR decision.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Pay also matters later, because it sets your odds in the H-1B lottery, which is covered further down. If you are still weighing an offer, put the number side by side with market data before you sign. The <a href="https://www.flashfirejobs.com/offer-and-salary" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">offer and salary negotiation</a> guide shows how to anchor that conversation.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">What the employer signs on Form I-983</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Form I-983 is the training plan that you and your employer complete together. It names your supervisor, your learning objectives, how progress gets measured, and your pay. Your school will not issue the STEM OPT recommendation on your I-20 until the employer has signed it.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>An official with signatory authority at the employer certifies 4 things:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>The company has the resources and trained personnel to deliver the plan</li>
+<li>You will not replace a full-time or part-time, temporary or permanent U.S. worker</li>
+<li>The opportunity helps you reach your stated training objectives</li>
+<li>Your duties, hours and pay are commensurate with similarly situated U.S. workers</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>The I-983 is a binding commitment between you and the employer. The 2026 compliance guidance from Arizona State University's international office calls out inflated job duties and false work locations as misreporting with immigration consequences. Write the plan to match the job you will actually do.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Bona fide employment, staffing firms and client sites</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>A bona fide employer is the entity that hires you, pays you, supervises you and delivers the training in your I-983. A company that only places you somewhere else is not one.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Students who choose consulting or IT staffing firms need to look hardest here. The University of Washington's international office states that temp agencies and arrangements that simply assign a student to a client do not qualify. The same goes for sole proprietorships and self-employment.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>A consulting firm can still qualify if it is your direct employer, runs your training, and keeps supervision with its own staff. The test is who trains you, not where your desk sits. Before you accept a consulting offer, ask 3 questions:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Who signs my I-983?</li>
+<li>Who is my supervisor, and are they on your payroll?</li>
+<li>What happens to my training plan if the client ends the contract?</li>
+</ul>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Reporting deadlines the employer owns</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>STEM OPT reporting is split between you and your employer. The employer side is fixed by DHS's <a href="https://studyinthestates.dhs.gov/stem-opt-hub/for-employers/employers-stem-opt-reporting-requirements" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">STEM OPT reporting requirements</a>. The student side usually runs on 10-day windows set by your school.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The table sorts each event by who acts first. That matters most when a job ends suddenly.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Event</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Who reports</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Deadline</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>How</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Termination or departure</td><td class="p-3 border-b border-gray-200">Employer to DSO</td><td class="p-3 border-b border-gray-200">5 business days</td><td class="p-3 border-b border-gray-200">Email with the end date is enough</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Material change to the job</td><td class="p-3 border-b border-gray-200">Employer and student</td><td class="p-3 border-b border-gray-200">Earliest opportunity</td><td class="p-3 border-b border-gray-200">New signed Form I-983</td></tr>
+<tr><td class="p-3 border-b border-gray-200">12-month self-evaluation</td><td class="p-3 border-b border-gray-200">Student, employer signs</td><td class="p-3 border-b border-gray-200">10 days after the period ends</td><td class="p-3 border-b border-gray-200">Through the school's portal</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Final evaluation</td><td class="p-3 border-b border-gray-200">Student, employer signs</td><td class="p-3 border-b border-gray-200">10 days after the extension or job ends</td><td class="p-3 border-b border-gray-200">Through the school's portal</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Address and employer validation</td><td class="p-3 border-b border-gray-200">Student</td><td class="p-3 border-b border-gray-200">Every 6 months</td><td class="p-3 border-b border-gray-200">SEVP Portal or school system</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>One rule surprises people. DHS treats 5 consecutive business days of unreported absence, without the employer's consent, as a departure. That starts the 5-business-day reporting clock even if nobody formally ended the job.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Material changes include a new EIN after a merger or restructuring, the hour and pay changes described above, and changes to the employer's commitments or your learning objectives. A promotion with the same duties and a raise usually needs no new plan. A move from data analyst to product manager does.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">DHS site visits and the 2026 fraud focus</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>DHS can visit any STEM OPT employer to check that the training plan exists in practice. The 2016 STEM OPT rule gives employers 48 hours' notice in most cases. It allows visits without notice when a complaint or other evidence of noncompliance triggers them.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Visitors check whether you are doing the job in your I-983, whether your named supervisor actually supervises you, and whether the training happens where the plan says it does.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Scrutiny went up in 2026. SEVP issued a broadcast message titled "STEM OPT Employer Fraud" on March 23, 2026. It announced a new focus on detecting and preventing fraud in the extension program. MIT's International Students Office posted a <a href="https://iso.mit.edu/news/sevp-issues-broadcast-message-regarding-prevention-of-stem-opt-employer-fraud/" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">summary of the broadcast</a>, which reminds students and employers that the work must relate directly to the degree.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Layoffs, job changes and unemployment days on STEM OPT</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>A layoff during STEM OPT starts 2 clocks at once. Your employer has 5 business days to tell your DSO. Your unemployment days begin to count against a 150-day total across post-completion OPT and STEM OPT combined: 90 days for the initial OPT, plus 60 more for the extension.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>What you control this week:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Confirm your last day of employment in writing, because that date sets your unemployment count</li>
+<li>Line up the next role with an E-Verify employer, since every STEM OPT employer must be enrolled</li>
+<li>Submit a new Form I-983 to your DSO within 10 days of starting the new job</li>
+<li>Report the change through your school's portal within its 10-day window</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>The 60-day grace period begins at the end of your STEM OPT authorization, not on the day you lose the job. Unemployment days are what you have during the extension. Do not go past 150. If you are close to the limit or your situation involves cap-gap, talk to your DSO or an immigration attorney now. This section describes procedure and is not legal advice.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Policy changes in 2026 that affect STEM OPT employers</h2>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">The weighted H-1B lottery and your salary</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>DHS's <a href="https://www.govinfo.gov/content/pkg/FR-2025-12-29/pdf/2025-23853.pdf" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">weighted selection final rule</a>, published December 29, 2025 and effective February 27, 2026, replaced the random H-1B draw starting with the FY 2027 season. The number of lottery entries now depends on which DOL wage level the offered salary reaches. Level I gets 1 entry and Level IV gets 4.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>For a STEM OPT employee, your salary now does 2 jobs. It has to meet the commensurate rule today, and it decides your H-1B odds next March. That makes salary negotiation a visa question, not only a money question.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">The duration of status rule was vacated</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>DHS published a final rule on July 17, 2026 to replace F-1 duration of status with fixed admission periods. Among other changes, it would have cut the 60-day grace period to 30 days for some students. A federal court in Massachusetts blocked the rule on September 14, 2026. NAFSA reports that the court's <a href="https://www.nafsa.org/legal-defense-DS" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">November 16, 2026 judgment</a> vacated it entirely.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>As of December 2026, the duration of status framework and the existing STEM OPT rules stay in place, unless an appeal stays or reverses that judgment. Check with your DSO before travel or a job change if you hear the appeal has moved.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How to check an employer before you accept</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Most STEM OPT problems start at the offer stage. A student accepts a job, then finds out in week 3 that the company is not in E-Verify or will not sign an I-983.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Check these 5 things before you sign:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Search the employer's name in the E-Verify employer search on e-verify.gov</li>
+<li>Ask HR for the company ID number and confirm the legal entity name</li>
+<li>Get a named supervisor who will sign Form I-983</li>
+<li>Compare the salary against local pay for your title</li>
+<li>Confirm in writing that the role is at least 20 paid hours a week</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>When you apply to dozens of roles, filter early instead of screening late. FlashFire's <a href="https://www.flashfirejobs.com/features/precision-targeting" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">precision targeting</a> narrows roles by sponsorship signals and seniority, so fewer of your applications go to employers that cannot support STEM OPT. Note which employers confirmed E-Verify in your <a href="https://www.flashfirejobs.com/features/job-tracker" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">job tracker</a>, so you are not asking the same recruiter twice in the offer round. FlashFire builds job search tools for candidates. It is not an immigration service, and your DSO has the final say on whether an employer qualifies.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>STEM OPT and post-completion OPT place very different obligations on an employer. The table below shows where the extension adds requirements.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Requirement</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Post-completion OPT</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>STEM OPT extension</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">E-Verify enrollment</td><td class="p-3 border-b border-gray-200">Not required</td><td class="p-3 border-b border-gray-200">Required, in good standing</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Paid work</td><td class="p-3 border-b border-gray-200">Unpaid work allowed if related</td><td class="p-3 border-b border-gray-200">Must be paid and commensurate</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Training plan</td><td class="p-3 border-b border-gray-200">None</td><td class="p-3 border-b border-gray-200">Form I-983, signed by the employer</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Employer reporting to DSO</td><td class="p-3 border-b border-gray-200">None</td><td class="p-3 border-b border-gray-200">Termination within 5 business days, plus material changes</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Unemployment limit</td><td class="p-3 border-b border-gray-200">90 days</td><td class="p-3 border-b border-gray-200">150 days total</td></tr>
+</tbody>
+</table>
+</div>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Frequently asked questions</h2>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Can a startup hire me on STEM OPT?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A startup can host a STEM OPT student if it meets the same rules as any other employer. It needs E-Verify enrollment, an EIN, paid work of at least 20 hours a week, and enough trained staff to deliver your I-983 training plan. Early-stage startups usually fail on supervision, not on size. If the only person in your field is you, the plan is hard to support.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Can I work for two employers at the same time on STEM OPT?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Working for 2 employers on STEM OPT is allowed. Each employer must be enrolled in E-Verify, offer at least 20 paid hours a week, and sign its own Form I-983. Your DSO receives both plans, and each employer carries its own reporting duties. A paid side role with an employer outside E-Verify does not count toward your STEM OPT employment.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Can my employer pay me less than the H-1B prevailing wage while I'm on STEM OPT?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>An employer can pay below the H-1B prevailing wage on STEM OPT, because the extension uses a commensurate-pay test rather than a prevailing wage. The pay still has to match similarly situated U.S. workers at that employer or in your area. If the company plans to file an H-1B for you, the petition will need a wage that meets the labor condition application, and a higher wage level now improves your lottery odds.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Does my employer have to sponsor my H-1B to hire me on STEM OPT?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>STEM OPT employers have no obligation to file an H-1B or a green card petition. The extension covers up to 24 months of training on its own. Many employers use those 2 years to register you for the H-1B lottery more than once, so ask about their sponsorship policy during the offer stage instead of assuming it.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Do I need a new I-983 if I get promoted on STEM OPT?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A promotion needs a new Form I-983 when your duties, learning objectives or employer commitments change in a meaningful way. A title bump with the same work and a raise usually does not. A move into a different function, a new supervisor who changes the training, or a new EIN after a reorganization does. Ask your DSO when you are unsure, because a missed update is harder to fix later.</p>`,
+  },
+  {
+    id: 661,
+    slug: "cost-of-h1b-visa-sponsorship",
+    title: "Cost of H1B visa sponsorship, fee by fee and who pays",
+    metaTitle: "Cost of H1B Visa Sponsorship Isn't Really $100,000",
+    metaDescription: "The cost of h1b visa sponsorship runs $960 to $10,560 in government fees, before legal costs. See who pays each fee and where $100,000 stands.",
+    excerpt: "The cost of H1B visa sponsorship runs $960 to $10,560 in government fees per petition as of December 2026. The total depends on employer size and on whether the employer pays for premium processing. Legal fees come on top, and the employer pays almost all of it. Courts have blocked the $100,000 proclamation payment, and the $103,265 DHS fee is still only a proposal.",
+    date: "Dec 31, 2026",
+    lastUpdated: "Dec 31, 2026",
+    readTime: "11 min",
+    category: "Visa & Immigration",
+    tags: ["Visa & Immigration", "H1B", "H1B Sponsorship", "Employer Costs"],
+    author: {
+      name: "Pragya Pal",
+      bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
+    },
+    image: "/images/blog/cost-of-h1b-visa-sponsorship.webp",
+    categoryColor: "bg-purple-100 text-purple-600",
+    content: `<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">The cost of H1B visa sponsorship by employer size</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Employer size decides the government bill. A 20-person startup pays $2,225 on a standard new cap case. A 500-person company pays $3,595.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>These totals are for a new petition, filed on paper, in December 2026. Legal fees are not included.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Employer type</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Registration, filing and asylum fees (USD)</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Fraud, training and surcharge fees (USD)</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Total (USD)</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>With premium processing (USD)</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">University or affiliated nonprofit, cap-exempt</td><td class="p-3 border-b border-gray-200">460</td><td class="p-3 border-b border-gray-200">500</td><td class="p-3 border-b border-gray-200">960</td><td class="p-3 border-b border-gray-200">3,925</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Small employer, 25 or fewer full-time employees</td><td class="p-3 border-b border-gray-200">975</td><td class="p-3 border-b border-gray-200">1,250</td><td class="p-3 border-b border-gray-200">2,225</td><td class="p-3 border-b border-gray-200">5,190</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Employer with 26 or more full-time employees</td><td class="p-3 border-b border-gray-200">1,595</td><td class="p-3 border-b border-gray-200">2,000</td><td class="p-3 border-b border-gray-200">3,595</td><td class="p-3 border-b border-gray-200">6,560</td></tr>
+<tr><td class="p-3 border-b border-gray-200">50+ employees, more than half on H-1B or L-1</td><td class="p-3 border-b border-gray-200">1,595</td><td class="p-3 border-b border-gray-200">6,000</td><td class="p-3 border-b border-gray-200">7,595</td><td class="p-3 border-b border-gray-200">10,560</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>Filing Form I-129 online takes $50 off the $780 standard fee. The small employer and nonprofit rate gets no online discount.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Small employers pay roughly half</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>USCIS sets a lower fee tier for small employers, meaning those with 25 or fewer full-time equivalent employees. They pay $460 instead of $780 for Form I-129, $300 instead of $600 for the Asylum Program Fee, and $750 instead of $1,500 for the ACWIA training fee. The fraud fee stays at $500 whatever the company's size.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">The surcharge for H-1B-heavy employers</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Under Public Law 114-113, covered employers pay a $4,000 surcharge on top of the standard fees. A covered employer has 50 or more US employees, and more than half of them hold H-1B or L-1 status. This mostly hits IT staffing and consulting firms. A DHS final rule published August 10, 2026 extended the surcharge to every extension petition these employers file, starting September 9, 2026. The surcharge expires September 30, 2027 unless Congress extends it again.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Universities and cap-exempt employers</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Universities, their affiliated nonprofits and nonprofit research organizations are cap-exempt. They file outside the lottery, so they never pay the registration fee. They are also exempt from the ACWIA fee and pay $0 for the Asylum Program Fee. That leaves $960 in government fees for a new hire.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Each fee inside the H1 visa sponsorship cost</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>The H1 visa sponsorship cost is built from up to 7 separate charges. Each has its own trigger. The amounts for registration, Form I-129 and the Asylum Program Fee come from the <a href="https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-106/section-106.2" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">8 CFR 106.2 fee schedule</a>, the regulation USCIS fees are set in.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Fee</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Amount (USD)</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>When it applies</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">H-1B registration</td><td class="p-3 border-b border-gray-200">215</td><td class="p-3 border-b border-gray-200">Each lottery entry, cap-subject employers only</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Form I-129 filing</td><td class="p-3 border-b border-gray-200">780, or 460 for small employers and nonprofits</td><td class="p-3 border-b border-gray-200">Every H-1B petition</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Asylum Program Fee</td><td class="p-3 border-b border-gray-200">600, or 300 small, 0 nonprofit</td><td class="p-3 border-b border-gray-200">Every Form I-129</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Fraud Prevention and Detection</td><td class="p-3 border-b border-gray-200">500</td><td class="p-3 border-b border-gray-200">Initial H-1B and change of employer</td></tr>
+<tr><td class="p-3 border-b border-gray-200">ACWIA training</td><td class="p-3 border-b border-gray-200">1,500, or 750 for 25 or fewer employees</td><td class="p-3 border-b border-gray-200">Initial, first extension, change of employer</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Public Law 114-113 surcharge</td><td class="p-3 border-b border-gray-200">4,000</td><td class="p-3 border-b border-gray-200">Covered H-1B-heavy employers only</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Premium processing</td><td class="p-3 border-b border-gray-200">2,965</td><td class="p-3 border-b border-gray-200">Optional, for a decision in 15 business days</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>The registration fee is the $215 an employer pays for each lottery entry submitted in March. The Fraud Prevention and Detection Fee is a $500 charge that funds USCIS site visits and fraud checks. The ACWIA fee is a training levy created by the American Competitiveness and Workforce Improvement Act. The money pays for training programs for US workers.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Premium processing went from $2,805 to $2,965 on March 1, 2026, as part of a statutory inflation adjustment.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Legal fees are the biggest cost that varies. UNLV's cost sheet, updated June 2026, budgets <a href="https://www.unlv.edu/international-student-scholar-compliance/scholars/h1b-cost" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">$2,500 for outside counsel</a> on a new case. It also budgets $1,800 for its own internal processing. Private-sector legal quotes vary by firm and by how complex the case is.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Who legally pays each H1B fee</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>The employer pays almost every H1B sponsorship cost, and some of those fees the worker is barred from covering. The rules below come from Labor Department regulations, and they bind every employer that signs a Labor Condition Application. This is a summary of the regulations, not legal advice for your case.</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>ACWIA fee.</strong> Under 20 CFR 655.731(c)(10)(ii), the employer may not collect this fee from the worker, directly or indirectly.</li>
+<li><strong>Fraud fee.</strong> The statute puts it on the petitioning employer.</li>
+<li><strong>Filing and attorney fees.</strong> The Labor Department treats these as the employer's business expense. Taking them out of your pay is a violation if it drops your wage below the wage on the Labor Condition Application.</li>
+<li><strong>Premium processing.</strong> Labor Department guidance allows the worker to pay when the speed is for the worker's own benefit, such as needing to travel. When the employer needs the start date, the employer pays.</li>
+<li><strong>Consular visa fees.</strong> Workers who go abroad for stamping usually pay the appointment fee themselves.</li>
+<li><strong>Return transportation.</strong> An employer that dismisses an H-1B worker before the petition ends owes the reasonable cost of travel home. Workers who resign are not owed it.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>Paying the wage during idle time is part of the cost too. When work runs dry, an H-1B employer still owes the full required wage, a practice called benching that the rules forbid. A worker who has been asked to pay a barred fee can file a complaint with the Labor Department's Wage and Hour Division.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Where the six-figure proclamation payment stands</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>As of December 2026, USCIS is not collecting the $100,000 H-1B payment. Two federal court orders block it. The government has appealed, and DHS has said it will start collecting again if the orders are lifted.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The <a href="https://travel.state.gov/content/travel/en/News/visas-news/restriction-on-entry-of-certain-nonimmigrant-workers.html" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">State Department notice</a> describes the September 19, 2025 proclamation as a restriction on entry. It applies only to H-1B workers whose petitions do not come with the payment. USCIS guidance from October 20, 2025 limited it to new petitions for workers outside the US, to consular notification requests, and to cases where a change of status is denied. Inside-US change of status and extension filings were exempt from the start, and that included F-1 students on OPT.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The court fight has moved in both directions.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Date</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Event</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Effect on employers</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">September 19, 2025</td><td class="p-3 border-b border-gray-200">Proclamation signed</td><td class="p-3 border-b border-gray-200">$100,000 due on covered petitions filed from September 21, 2025</td></tr>
+<tr><td class="p-3 border-b border-gray-200">December 23, 2025</td><td class="p-3 border-b border-gray-200">D.C. federal court rules for the government in the Chamber of Commerce case</td><td class="p-3 border-b border-gray-200">Ruling now on appeal at the D.C. Circuit</td></tr>
+<tr><td class="p-3 border-b border-gray-200">June 8, 2026</td><td class="p-3 border-b border-gray-200">Massachusetts federal court vacates the implementing guidance</td><td class="p-3 border-b border-gray-200">USCIS stops requiring the payment</td></tr>
+<tr><td class="p-3 border-b border-gray-200">July 24, 2026</td><td class="p-3 border-b border-gray-200">First Circuit denies the government's stay request</td><td class="p-3 border-b border-gray-200">Vacatur stays in force during the appeal</td></tr>
+<tr><td class="p-3 border-b border-gray-200">September 18, 2026</td><td class="p-3 border-b border-gray-200">Proclamation extended to September 21, 2027</td><td class="p-3 border-b border-gray-200">Court orders still block collection</td></tr>
+<tr><td class="p-3 border-b border-gray-200">September 30, 2026</td><td class="p-3 border-b border-gray-200">Northern District of California blocks enforcement</td><td class="p-3 border-b border-gray-200">A second, independent block</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>Employers hiring from abroad face one risk. If an appeals court reverses these rulings, the payment could come back on new consular cases with little warning. Some immigration counsel advise filing for workers abroad while the orders stand.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">The proposed DHS fee for cap-subject petitions</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>The $103,265 fee is a DHS proposal, not a charge any employer pays today. It would apply to every cap-subject H-1B petition, including master's cap cases, and small employers and nonprofits would not be exempt.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>DHS published the <a href="https://www.federalregister.gov/documents/2026/08/25/2026-17324/fee-for-certain-h-1b-petitions" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">proposed $103,265 fee</a> in the Federal Register on August 25, 2026. The comment period closed September 24, 2026. No final rule had been published by mid-December 2026. DHS calculated the figure to recover immigration costs it attributes to its own agencies and to other federal agencies, and it projects 85,000 cap-subject petitions a year at that price.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>This proposal reaches people the $100,000 payment left alone. An F-1 student moving from OPT to H-1B is a cap-subject case, so the proposed fee would apply even with no travel abroad. For an employer with 26 or more employees, a standard cap case would go from $3,595 to $106,860.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Cap-exempt employers are left out of the proposal, and so are extensions and transfers of workers already counted against the cap. A final rule could change any of these terms, and it would have to be published with an effective date before anyone owes the fee.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Extensions and transfers cost less than a new case</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>A worker already in H-1B status has been counted against the cap. Later filings skip the lottery, the registration fee and both proclamation measures. For an employer with 26 or more employees, these are the totals:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>First extension, same employer.</strong> $2,880: Form I-129, the Asylum Program Fee and ACWIA, with no fraud fee.</li>
+<li><strong>Second and later extensions.</strong> $1,380, because ACWIA applies only to the first extension.</li>
+<li><strong>Transfer to a new employer.</strong> $3,380: Form I-129, the Asylum Program Fee, the fraud fee and ACWIA. A small employer pays $2,010.</li>
+<li><strong>Covered H-1B-heavy employers.</strong> Add $4,000 to every extension filed since September 9, 2026.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>An H-1B transfer costs the new employer less than a cap case, and the new employer avoids lottery risk entirely. That gives workers already on H-1B more room to move than most of them assume.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">What sponsorship cost means for your job search</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>For most F-1 graduates, the real H1B sponsorship cost is $2,225 to $3,595 plus legal fees. That is a fraction of the six-figure numbers in the headlines, and you can say so when a recruiter hesitates.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Small companies are cheaper to sponsor than headlines suggest</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A 15-person startup pays $2,225 in government fees for a cap case, less than one month of a junior engineer's salary. Many founders turn down sponsorship because they heard the $100,000 figure and did not check whether it applies to them. When a hiring manager raises cost, tell them three things: your current status, the exact filing type, and that inside-US change of status filings were exempt from the $100,000 payment.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Narrowing your list to sponsors stops you spending applications on roles that were never open to you. For international students, FlashFire's <a href="https://www.flashfirejobs.com/features/precision-targeting" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">precision targeting</a> sends applications only to companies that sponsor or consider visa holders.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Cap-exempt employers skip the lottery</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Universities, affiliated teaching hospitals and nonprofit research institutes can file at any time of year, with no lottery odds against you. Their government cost is $960. For STEM OPT holders who keep losing the March lottery, research roles at these employers are the most reliable path. DHS's December 2025 final rule weights lottery selection toward higher wage levels, which makes the odds worse for entry-level salaries. You can scan <a href="https://www.flashfirejobs.com/recent-job-openings" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">recent job openings</a> for university and hospital research roles.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Repayment clauses in your offer letter</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Some employers add a clause that makes you repay sponsorship costs if you leave early. Labor Department rules bar penalties for leaving early. Liquidated damages are allowed only where state law permits them, and the ACWIA fee can never be recovered from you. Read the clause before you sign. Then treat it as one more term to negotiate in your <a href="https://www.flashfirejobs.com/offer-and-salary" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">offer and salary</a> discussion, alongside the base salary.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Frequently asked questions</h2>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Is the H1B registration fee refunded if I am not selected in the lottery?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>The H1B registration fee is not refunded when a registration is not selected. The employer pays $215 per beneficiary in March, and USCIS keeps it whatever the lottery result. Under the weighted selection rule, one beneficiary still has one chance, no matter how many employers register them. Two employers registering you means two fees but no better odds.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How long does the H1B sponsorship process take from start to approval?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>An H1B sponsorship for a new hire usually takes 3 to 8 months. UNLV advises departments to start 6 months before the target start date. Regular USCIS processing takes several months. Premium processing guarantees action within 15 business days for $2,965, and that action can be an approval, a request for evidence or a denial. Cap cases cannot start work before October 1.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Can a startup with only a few employees sponsor an H1B visa?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A startup with only a few employees can sponsor an H1B visa and pays the small employer rates, $2,225 in government fees for a cap case. USCIS still checks that the company is real, can pay the required wage and has a genuine specialty occupation role. Founders who want to sponsor themselves through their own startup face extra scrutiny of the employer-employee relationship.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Does green card sponsorship cost more than H1B sponsorship?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Green card sponsorship costs more than H1B sponsorship. It takes 3 filings: the PERM labor certification, the Form I-140 petition and the final adjustment of status. PERM carries no government filing fee, but it requires recruitment advertising and a lot of attorney time. Form I-140 has its own fee plus the Asylum Program Fee. Unlike H1B fees, the adjustment of status filing can legally be paid by the worker.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Will the cost of H1B visa sponsorship go up in 2027?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>The cost of H1B visa sponsorship goes up in 2027 only if DHS finalizes its $103,265 proposal or an appeals court revives the $100,000 payment. As of December 2026, neither has happened. The Public Law 114-113 surcharge expires September 30, 2027 unless Congress renews it. Premium processing is adjusted for inflation every 2 years, and the last change was March 2026.</p>`,
+  },
+  {
+    id: 660,
+    slug: "asking-for-feedback-after-rejection",
+    title: "Asking for feedback after rejection, with email templates",
+    metaTitle: "Asking for Feedback After Rejection? 5 Proven Emails",
+    metaDescription: "Asking for feedback after rejection works best as one specific question sent within 48 hours. Get 5 copy-paste email templates.",
+    excerpt: "Asking for feedback after rejection works best as one short email sent within 48 hours. It should thank the recruiter, ask a single specific question and make it easy for them to say no. Copy this one and fill in the brackets.",
+    date: "Dec 31, 2026",
+    lastUpdated: "Dec 31, 2026",
+    readTime: "12 min",
+    category: "Career Advice",
+    tags: ["Interview Tips", "Job Rejection", "Follow-up Email", "Career Advice"],
+    author: {
+      name: "Pragya Pal",
+      bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
+    },
+    image: "/images/blog/asking-for-feedback-after-rejection.webp",
+    categoryColor: "bg-blue-100 text-blue-600",
+    content: `<p style='margin-bottom:12px; line-height:1.7;'>Subject: Thank you, and one quick question about the [Role title] role</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Hi [First name],</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Thank you for letting me know, and for the time you and the team spent with me during [Round name]. I enjoyed learning about [Specific project or team detail], and I would be glad to be considered for future roles at [Company].</p>
+<p style='margin-bottom:12px; line-height:1.7;'>If you have two minutes, I would value one piece of feedback: what is the one thing I could have done differently in the [Round name] that would have made me a stronger candidate?</p>
+<p style='margin-bottom:12px; line-height:1.7;'>I completely understand if company policy or your schedule does not allow a reply. Thank you again either way.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Best,</p>
+<p style='margin-bottom:12px; line-height:1.7;'>[Your name]</p>
+<p style='margin-bottom:12px; line-height:1.7;'>[LinkedIn profile URL]</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Why the feedback after rejection email is built this way</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Each line of the template does one specific job. Recruiters at mid-size companies often close out dozens of candidates in a week, and a request that looks like work gets archived.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">The thank-you line keeps the door open</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>The opening line accepts the decision without arguing with it. Naming one real detail from the interview, such as the data migration the team described or the onboarding redesign the hiring manager mentioned, tells the recruiter the message was written for them. The line about future roles marks you as someone worth keeping in their pipeline in Greenhouse or Lever.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">One question gets answered, five do not</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A single question can be answered in one sentence from memory. Five questions need someone to reopen the scorecards, and that is the point where most requests die.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The phrase "the one thing I could have done differently" works because it asks for something concrete. "Any feedback you have" invites a polite non-answer.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">The release valve lowers the cost of replying</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>The closing line gives the recruiter permission not to reply. That sounds backward, but it removes the guilt that makes people avoid an awkward email. If their legal team bans feedback, they can ignore the message without feeling rude, and you stay on good terms.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">When to send the request and when to skip it</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Send the email within 24 to 48 hours of the rejection, while the interviewers still remember you. A week later, the recruiter has moved on to the next requisition and the scorecard details have faded.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">The 24 to 48 hour window</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Reply to the rejection email itself when it came from a named person, so the context sits in the same thread. If the rejection arrived on a Friday afternoon, send on Monday morning instead. Requests sent late on a Friday tend to sink under the weekend's inbox.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Rejections where asking wastes the effort</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Skip the request when the rejection email says no feedback will be given. Asking anyway reads as not having read the email.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Skip it too when you never spoke to a human. An automated rejection from a Workday or iCIMS portal two days after you applied comes from a filter, and nobody at the company has an opinion of you to share.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Asking for feedback after rejection by interview stage</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>The further you got in the process, the more useful the answer tends to be. The table shows what to expect at each stage.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Stage you reached</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Worth asking</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Who to email</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What feedback usually looks like</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Application only, no human contact</td><td class="p-3 border-b border-gray-200">Rarely</td><td class="p-3 border-b border-gray-200">The recruiter, only if you have a name</td><td class="p-3 border-b border-gray-200">Silence or a templated line</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Recruiter phone screen</td><td class="p-3 border-b border-gray-200">Sometimes</td><td class="p-3 border-b border-gray-200">The recruiter</td><td class="p-3 border-b border-gray-200">One line on level, location or salary range</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Hiring manager or technical round</td><td class="p-3 border-b border-gray-200">Yes</td><td class="p-3 border-b border-gray-200">The recruiter</td><td class="p-3 border-b border-gray-200">A named skill or seniority gap</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Take-home assignment or case study</td><td class="p-3 border-b border-gray-200">Yes</td><td class="p-3 border-b border-gray-200">The recruiter, naming the assignment</td><td class="p-3 border-b border-gray-200">Specific notes on the submitted work</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Final round or onsite loop</td><td class="p-3 border-b border-gray-200">Yes, the highest return</td><td class="p-3 border-b border-gray-200">The recruiter, or the hiring manager if you had direct contact</td><td class="p-3 border-b border-gray-200">A comparison with the person they hired</td></tr>
+</tbody>
+</table>
+</div>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Feedback after interview rejection, with four more templates</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>The main template covers most cases. These four variants handle the situations where the context changes what you should ask.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Final-round rejection email</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>After a final round, the gap between you and the hire is often narrow, and the hiring manager knows exactly what it was. Ask about the comparison directly.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Subject: Thank you for the final round, [Role title]</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Hi [First name],</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Thank you for telling me personally, and please pass my thanks to [Interviewer names] for the time they spent with me on [Day of onsite]. I came away even more interested in [Company], and I would welcome the chance to be considered when a similar role opens.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Since I reached the final stage, I would find it especially useful to know where the selected candidate stood out compared with me. Even one sentence would help me prepare for my next final round.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>I understand if that is not something you can share.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Best,</p>
+<p style='margin-bottom:12px; line-height:1.7;'>[Your name]</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Recruiter screen rejection on LinkedIn</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A LinkedIn message suits the case where you only had a 20-minute phone screen and the recruiter reached out to you on LinkedIn in the first place. Keep it under 300 characters so the whole message shows in the preview.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Hi [First name], thanks for letting me know about the [Role title] role, and for the call last [Day]. If there was one thing that made my background a weaker fit, such as level, domain or location, I would appreciate knowing. Either way, I would be glad to stay in touch for future roles.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Technical or take-home rejection</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Take-home assignments and HackerRank or CodeSignal assessments leave a written record, so the reviewer can often point to a specific choice. Name the assignment so the recruiter can forward the request to the engineer who graded it.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Subject: Feedback on the [Assignment name] for [Role title]</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Hi [First name],</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Thank you for the update, and for the chance to work on the [Assignment name]. I enjoyed the problem, especially [Specific part of the task].</p>
+<p style='margin-bottom:12px; line-height:1.7;'>If the reviewer has a minute, I would value one note on the submission: was there a part of my approach, such as test coverage, structure or the trade-offs I explained, that fell short of what the team was looking for?</p>
+<p style='margin-bottom:12px; line-height:1.7;'>No worries if that is not possible to share.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Best,</p>
+<p style='margin-bottom:12px; line-height:1.7;'>[Your name]</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Follow-up when nobody replies</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Wait 7 business days after the first request, then send one follow-up in the same thread. If that gets no reply, stop. A third message turns a good impression into an annoying one.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Hi [First name], I wanted to bring this back to the top of your inbox once in case it got buried. If a quick note on my [Round name] is possible, I would appreciate it. If not, no reply needed, and thank you again for considering me.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Log the date you sent each request so the follow-up goes out on day 7 rather than day 3 or day 20. FlashFire's <a href="https://www.flashfirejobs.com/features/job-tracker" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">job tracker</a> stores recruiter contacts, interview notes and follow-ups against each application, which helps when five rejections arrive in the same week.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Who should receive the request</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Send the request to the recruiter who managed your process. That is usually the person whose name was on your interview invites.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Many Greenhouse and Lever rejections go out from a recruiting coordinator or a no-reply address. Workday rejections usually come from a notification address on the employer's Workday site, and nobody reads replies sent there. In either case, find the recruiter on LinkedIn or reuse the address from your scheduling emails.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Write to the hiring manager only if you spoke with them directly by email during the process. Do not email every interviewer separately. Five identical requests landing on one team look like a campaign, and they put the recruiter in an awkward spot.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Why most companies decline to give feedback</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Most US employers keep rejection feedback vague or give none, and the main reason is legal exposure rather than indifference. A specific reason put in writing can become evidence in a discrimination charge filed with the Equal Employment Opportunity Commission under Title VII of the Civil Rights Act or the Age Discrimination in Employment Act. Many legal teams therefore tell recruiters to say nothing beyond "we went another direction."</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Volume is the second reason. A recruiter carrying 25 open requisitions cannot write individual debriefs for every rejected finalist, and the people who do get answers usually asked for something small.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The third reason is that the decision was comparative. Often you did nothing wrong, and another finalist simply had a closer match on domain, seniority or start date. That kind of answer is hard to phrase as advice.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Reading the feedback you get</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Rejection feedback usually comes in stock phrases, and each one tends to point to a fixable gap. The table maps the common ones to a next step.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What the recruiter says</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What it usually means</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What to change</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">We went with someone with more experience</td><td class="p-3 border-b border-gray-200">A finalist matched the level or domain more closely</td><td class="p-3 border-b border-gray-200">Apply one level down, or lead with domain-specific results</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Your technical skills were strong, but</td><td class="p-3 border-b border-gray-200">Your communication during problem-solving lagged</td><td class="p-3 border-b border-gray-200">Narrate your reasoning out loud in mock interviews</td></tr>
+<tr><td class="p-3 border-b border-gray-200">We did not see enough depth in [Skill]</td><td class="p-3 border-b border-gray-200">A concrete skill gap</td><td class="p-3 border-b border-gray-200">Build one project or STAR story that proves [Skill]</td></tr>
+<tr><td class="p-3 border-b border-gray-200">We are looking for a stronger fit</td><td class="p-3 border-b border-gray-200">A vague concern, often motivation or why-this-company answers</td><td class="p-3 border-b border-gray-200">Prepare company-specific reasons with real product details</td></tr>
+<tr><td class="p-3 border-b border-gray-200">The role was filled internally</td><td class="p-3 border-b border-gray-200">The decision had nothing to do with your performance</td><td class="p-3 border-b border-gray-200">Nothing, apply to the next opening</td></tr>
+<tr><td class="p-3 border-b border-gray-200">We are not moving forward with the role</td><td class="p-3 border-b border-gray-200">The headcount was frozen or cut</td><td class="p-3 border-b border-gray-200">Ask to be contacted if the role reopens</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>Reply to any feedback with two lines of thanks and nothing else. Do not argue the point, explain what you meant, or ask a follow-up question. The recruiter took a small risk by answering, and pushing back confirms they should not have.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Turning one answer into a pattern</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>One person's feedback is a single data point. Three rejections at the same stage that give the same reason amount to a diagnosis.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Group your outcomes by the stage where each process ended. Several rejections after hiring manager rounds point to how you answer, and several after recruiter screens point to level or salary targeting. A <a href="https://www.flashfirejobs.com/features/dashboard-analytics" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">response-rate dashboard</a> makes that split visible faster than a spreadsheet you update twice a month.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>If most processes end before any human contact, interview feedback will never come, because nobody interviewed you. Check whether your resume parses and matches the posting's language with a <a href="https://www.flashfirejobs.com/features/resume-optimizer" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">resume optimizer</a> before you change anything about your interviewing.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>For F-1 students on OPT or STEM OPT, the unemployment clock keeps running while you wait for a recruiter to reply. Send the request, then keep applying the same day. Waiting on feedback should never pause your pipeline. A rejection that arrives right after you answered the sponsorship question in a Workday application is usually a policy screen, and a feedback request will tell you little that the timing has not already shown.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>When companies give you nothing, get the feedback elsewhere. A former manager, a university career center that serves alumni, or a technical mock interview on interviewing.io will tell you what a recruiter's legal team will not.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Frequently asked questions</h2>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Is asking for feedback after rejection unprofessional?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Asking for feedback after rejection is professional as long as you ask once, politely and briefly. Recruiters see these requests regularly, and a gracious one often makes you more memorable for the next opening. It becomes unprofessional only if you dispute the decision, send more than one follow-up, or ignore a rejection email that already said no feedback would be given.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Can asking for feedback change the hiring decision?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A feedback request almost never reverses a decision, and you should not write it as an appeal. The real upside is longer term. Sometimes the chosen candidate turns down the offer or leaves within 90 days, and a recruiter who remembers a gracious finalist calls them first. Treat the request as relationship maintenance, not as a second chance at this role.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Should I call the recruiter instead of emailing?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>An email is better than a phone call for most feedback requests, because the recruiter can answer when it suits them and can check the wording with HR first. A call puts them on the spot, and people on the spot give vaguer answers. Call only if the recruiter rejected you by phone and offered to talk through the decision.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How long should I wait before reapplying to the same company?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>The wait before reapplying to the same company is commonly 6 to 12 months for the same role, and many large employers set a cooldown in their applicant tracking system. You can usually apply sooner to a different role or team. Mention the earlier process in your note and say briefly what you have built or learned since then.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What should I do if a recruiter promised feedback and then never sent it?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>If a recruiter promised feedback and then never sent it, send one reminder about a week after the promise, quoting their offer back to them politely. Plans change and legal teams intervene, so a missing debrief rarely reflects on you. If the reminder gets no answer, let it go and record the company in your tracker as no response.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What if the feedback I received sounds discriminatory?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Feedback that refers to your age, pregnancy, national origin, accent, religion, disability or another protected characteristic may be grounds for a charge with the Equal Employment Opportunity Commission. Save the email, note the date, and contact the EEOC or an employment attorney soon, because filing deadlines apply. This is general information, not legal advice, and the outcome depends on your specific facts.</p>`,
+  },
+  {
     id: 659,
     slug: "what-are-your-career-aspirations",
     title: "What are your career aspirations? A sample answer for every stage",
