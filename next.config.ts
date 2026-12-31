@@ -163,6 +163,11 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/author/rachna",
+        destination: "/author/pragya-pal",
+        permanent: true,
+      },
+      {
         source: "/en-ca/blogs",
         destination: "/en-ca/blog",
         permanent: true,
