@@ -70,6 +70,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly' as const,
       priority: 0.6,
     },
+    { url: `${baseUrl}/news`, lastModified: new Date('2027-01-02'), changeFrequency: 'monthly' as const, priority: 0.6 },
     {
       url: `${baseUrl}/testimonials`,
       lastModified: new Date('2025-11-01'),
