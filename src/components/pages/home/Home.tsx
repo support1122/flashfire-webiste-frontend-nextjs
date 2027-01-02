@@ -10,6 +10,7 @@ import HomePageDemoCTA from "@/src/components/homePageDemoCTA/homePageDemoCTA";
 import HomePageFAQ from "@/src/components/homePageFAQ/homePageFAQ";
 import HomePageFoundersNote from "@/src/components/homePageFoundersNote/homePageFoundersNote";
 import HomePageHappyUsers from "@/src/components/homePageHappyUsers/homePageHappyUsers";
+import HomePageNews from "@/src/components/homePageNews/homePageNews";
 import HomePageMilestones from "@/src/components/homePageMilestones/homePageMilestones";
 import HomePageOfferLetters from "@/src/components/homePageOfferLetters/homePageOfferLetters";
 import HomePagePTNote from "@/src/components/homePagePTNote/homePagePTNote";
@@ -72,6 +73,7 @@ const Home = () => {
       <HomePageBeforeAfter />
       <HomePageWhyChooseFF />
       <HomePageHappyUsers includeFeaturedStories />
+      <HomePageNews />
       <HomePagePTNote />
       <HomePageFAQ />
       <HomePageDemoCTA />
